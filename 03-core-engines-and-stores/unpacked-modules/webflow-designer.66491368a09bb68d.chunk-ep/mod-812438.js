@@ -1,0 +1,2 @@
+// Webpack Module ID: 812438 | Imports: 64705, 632735
+function(e,t,n){"use strict";n.d(t,{h:function(){return TableHeadProvider},t:function(){return i}});var r=n(64705),a=n(632735);let i=a.createContext({isChildOfTableHead:!1,shouldHaveBorderTop:!1}),TableHeadProvider=e=>{let t,n;let o=(0,r.c)(6),{children:l,isChildOfTableHead:s,shouldHaveBorderTop:c}=e;o[0]!==s||o[1]!==c?(t={isChildOfTableHead:s,shouldHaveBorderTop:c},o[0]=s,o[1]=c,o[2]=t):t=o[2];let u=t;return o[3]!==l||o[4]!==u?(n=a.createElement(i.Provider,{value:u},l),o[3]=l,o[4]=u,o[5]=n):n=o[5],n}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 140382 | Imports: 64705, 632735
+function(e,t,n){"use strict";n.d(t,{v:function(){return a}});var r=n(64705),i=n(632735);let a=(0,i.forwardRef)((e,t)=>{let n,a;let o=(0,r.c)(5);return o[0]!==e?({...n}=e,o[0]=e,o[1]=n):n=o[1],o[2]!==n||o[3]!==t?(a=i.createElement("div",{...n,ref:t}),o[2]=n,o[3]=t,o[4]=a):a=o[4],a});a.displayName="StackItem"}

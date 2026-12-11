@@ -1,0 +1,2 @@
+// Webpack Module ID: 804871 | Imports: 632735
+function(e,t,n){"use strict";n.d(t,{S:function(){return ErrorBoundary}});var r=n(632735);let ErrorBoundary=class ErrorBoundary extends r.Component{static getDerivedStateFromError;constructor(e){super(e),this.state={hasError:!1}}componentDidCatch(e,t){let{onError:n}=this.props;n&&n(e,t)}render(){let{hasError:e}=this.state,{FallbackComponent:t=r.Fragment,children:n}=this.props;return e?r.createElement(t,null):n}};ErrorBoundary.getDerivedStateFromError=()=>({hasError:!0})}

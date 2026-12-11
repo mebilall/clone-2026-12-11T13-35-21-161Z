@@ -1,0 +1,2 @@
+// Webpack Module ID: 489060 | Imports: 821874, 104812, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=lastDayOfMonth;var eg=eb(ep(104812)),ey=eb(ep(584064));function lastDayOfMonth(ef){(0,ey.default)(1,arguments);var eh=(0,eg.default)(ef),ep=eh.getMonth();return eh.setFullYear(eh.getFullYear(),ep+1,0),eh.setHours(0,0,0,0),eh}ef.exports=eh.default}

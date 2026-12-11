@@ -1,0 +1,2 @@
+// Webpack Module ID: 517211 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.trackConsoleError=trackConsoleError;let eu=es(653641);function trackConsoleError(er){let eo=(0,eu.initConsoleObservable)([eu.ConsoleApiName.error]).subscribe(eo=>er.notify(eo.error));return{stop:()=>{eo.unsubscribe()}}}}

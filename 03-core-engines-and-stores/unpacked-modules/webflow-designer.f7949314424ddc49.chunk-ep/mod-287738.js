@@ -1,0 +1,2 @@
+// Webpack Module ID: 287738 | Imports: 632735
+function(ef,eh,ep){"use strict";ep.d(eh,{L:function(){return ev}});var eb,eg=ep(632735),ey=!!(eb||(eb=ep.t(eg,2))).useInsertionEffect&&(eb||(eb=ep.t(eg,2))).useInsertionEffect,ev=ey||function(ef){return ef()};ey||eg.useLayoutEffect}

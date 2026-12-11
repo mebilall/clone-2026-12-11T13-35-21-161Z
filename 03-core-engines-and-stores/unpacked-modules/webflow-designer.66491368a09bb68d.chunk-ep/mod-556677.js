@@ -1,0 +1,2 @@
+// Webpack Module ID: 556677 | Imports: 64705, 632735, 756220
+function(e,t,n){"use strict";n.d(t,{Q:function(){return AvatarCircleOutline}});var r=n(64705),a=n(632735),i=n(756220);let AvatarCircleOutline=e=>{let t,n;let o=(0,r.c)(5),{colorVariant:l,isAnimated:s}=e;return o[0]!==s?(t=a.createElement(i.a,{isAnimated:s}),o[0]=s,o[1]=t):t=o[1],o[2]!==l||o[3]!==t?(n=a.createElement(i.y,{colorVariant:l,"data-automation-id":"avatar-outline",fill:"none",viewBox:"0 0 30 30",xmlns:"http://www.w3.org/2000/svg"},t),o[2]=l,o[3]=t,o[4]=n):n=o[4],n}}

@@ -1,0 +1,443 @@
+{
+  "detectedEditorKind": "visual_dom_builder_with_iframe_canvas",
+  "isClientHeavyVisualEditor": true,
+  "confidenceScore": 95,
+  "viewportGeometry": {
+    "width": 1280,
+    "height": 632,
+    "panels": [
+      {
+        "region": "center_canvas",
+        "selector": "html.wf-doc.avoid-canvas-bar",
+        "rect": {
+          "x": 40,
+          "y": 0,
+          "width": 999,
+          "height": 632
+        },
+        "layoutMode": "block",
+        "discoveredControls": [
+          "Generate a layout",
+          "File menu button",
+          "Design",
+          "CMS",
+          "Insights",
+          "Select a locale",
+          "Home",
+          "Users and agents currently viewing this site",
+          "Bilal Bill (active) on page Home",
+          "Comments (C)",
+          "Preview (Alt + P)",
+          "Share",
+          "Publish",
+          "Add Elements (A)",
+          "Pages (P)",
+          "Navigator (Z)",
+          "Components (Shift A)",
+          "Variables (V)",
+          "Style selectors (G)",
+          "Interactions (X)",
+          "Assets (J)",
+          "Libraries (L)",
+          "Instructions",
+          "Apps (E)"
+        ]
+      },
+      {
+        "region": "center_canvas",
+        "selector": "body.wf-control.wf-iy6ndq",
+        "rect": {
+          "x": 40,
+          "y": 72,
+          "width": 999,
+          "height": 559
+        },
+        "layoutMode": "block",
+        "discoveredControls": [
+          "Generate a layout",
+          "File menu button",
+          "Design",
+          "CMS",
+          "Insights",
+          "Select a locale",
+          "Home",
+          "Users and agents currently viewing this site",
+          "Bilal Bill (active) on page Home",
+          "Comments (C)",
+          "Preview (Alt + P)",
+          "Share",
+          "Publish",
+          "Add Elements (A)",
+          "Pages (P)",
+          "Navigator (Z)",
+          "Components (Shift A)",
+          "Variables (V)",
+          "Style selectors (G)",
+          "Interactions (X)",
+          "Assets (J)",
+          "Libraries (L)",
+          "Instructions",
+          "Apps (E)"
+        ]
+      },
+      {
+        "region": "center_canvas",
+        "selector": "div.wf-1rzwxxs.wf-lkwk4z",
+        "rect": {
+          "x": 49,
+          "y": 72,
+          "width": 981,
+          "height": 559
+        },
+        "layoutMode": "block",
+        "discoveredControls": [
+          "Generate a layout"
+        ]
+      },
+      {
+        "region": "center_canvas",
+        "selector": "iframe#site-iframe-next",
+        "rect": {
+          "x": 49,
+          "y": 72,
+          "width": 981,
+          "height": 560
+        },
+        "layoutMode": "inline",
+        "discoveredControls": []
+      },
+      {
+        "region": "left_drawer",
+        "selector": "iframe#responsive-images-iframe",
+        "rect": {
+          "x": 40,
+          "y": -2000,
+          "width": 240,
+          "height": 2000
+        },
+        "layoutMode": "block",
+        "discoveredControls": []
+      },
+      {
+        "region": "left_rail",
+        "selector": "div.left-sidebar-links",
+        "rect": {
+          "x": 0,
+          "y": 40,
+          "width": 40,
+          "height": 592
+        },
+        "layoutMode": "flex (column)",
+        "discoveredControls": [
+          "Add Elements (A)",
+          "Pages (P)",
+          "Navigator (Z)",
+          "Components (Shift A)",
+          "Variables (V)",
+          "Style selectors (G)",
+          "Interactions (X)",
+          "Assets (J)",
+          "Libraries (L)",
+          "Instructions",
+          "Apps (E)",
+          "Localize",
+          "Settings",
+          "Learning Assistant",
+          "Audits (U)",
+          "Find anything (CTRL + E)",
+          "Video tutorials"
+        ]
+      },
+      {
+        "region": "right_inspector",
+        "selector": "div#right-sidebar",
+        "rect": {
+          "x": 1039,
+          "y": 40,
+          "width": 241,
+          "height": 592
+        },
+        "layoutMode": "block",
+        "discoveredControls": [
+          "Copilot Toggle",
+          "Triggers",
+          "Click interaction 4Custom Animation",
+          "Actions",
+          "New interaction",
+          "Interactions with GSAP (new)",
+          "Rename",
+          "Interaction options",
+          "Close",
+          "New trigger",
+          "Add an action..."
+        ]
+      }
+    ]
+  },
+  "canvasEngineSpec": {
+    "isolationModel": "iframe_artboard",
+    "iframeArtboards": [
+      {
+        "frameId": "site-iframe-next",
+        "nameOrId": "site-iframe-next",
+        "rect": {
+          "x": 49,
+          "y": 72,
+          "width": 981,
+          "height": 560
+        },
+        "nodeCount": 126,
+        "savedSnapshotFile": "02-ui-and-design-system/canvas-iframes/artboard-1-site-iframe-next.html"
+      },
+      {
+        "frameId": "responsive-images-iframe",
+        "nameOrId": "responsive-images-iframe",
+        "rect": {
+          "x": 40,
+          "y": -2000,
+          "width": 240,
+          "height": 2000
+        },
+        "nodeCount": 113,
+        "savedSnapshotFile": "02-ui-and-design-system/canvas-iframes/artboard-2-responsive-images-iframe.html"
+      },
+      {
+        "frameId": "q7k2m8010129",
+        "nameOrId": "q7k2m8010129",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "nodeCount": 3,
+        "savedSnapshotFile": "02-ui-and-design-system/canvas-iframes/artboard-3-q7k2m8010129.html"
+      },
+      {
+        "frameId": "89220DE907391E7D5FC016A451E154EA",
+        "nameOrId": "oop-canvas-89220DE9",
+        "rect": {
+          "x": 260,
+          "y": 48,
+          "width": 960,
+          "height": 720
+        },
+        "nodeCount": 6,
+        "savedSnapshotFile": "02-ui-and-design-system/canvas-iframes/artboard-4-oop-canvas-89220DE9.html"
+      },
+      {
+        "frameId": "B1164D0DE4D9822A4D7B2D4B7A6DB531",
+        "nameOrId": "oop-canvas-B1164D0D",
+        "rect": {
+          "x": 260,
+          "y": 48,
+          "width": 960,
+          "height": 720
+        },
+        "nodeCount": 9,
+        "savedSnapshotFile": "02-ui-and-design-system/canvas-iframes/artboard-5-oop-canvas-B1164D0D.html"
+      },
+      {
+        "frameId": "D3B735A791F956CCD3E6BB79E5710A39",
+        "nameOrId": "oop-canvas-D3B735A7",
+        "rect": {
+          "x": 260,
+          "y": 48,
+          "width": 960,
+          "height": 720
+        },
+        "nodeCount": 6,
+        "savedSnapshotFile": "02-ui-and-design-system/canvas-iframes/artboard-6-oop-canvas-D3B735A7.html"
+      },
+      {
+        "frameId": "DB449CA65660CA3C18FC002BA2423CE7",
+        "nameOrId": "oop-canvas-DB449CA6",
+        "rect": {
+          "x": 260,
+          "y": 48,
+          "width": 960,
+          "height": 720
+        },
+        "nodeCount": 6,
+        "savedSnapshotFile": "02-ui-and-design-system/canvas-iframes/artboard-7-oop-canvas-DB449CA6.html"
+      }
+    ],
+    "canvasSurfaces": [],
+    "responsiveBreakpointsRecommended": [
+      {
+        "id": "desktop",
+        "label": "Desktop (Base)",
+        "widthPx": 1280,
+        "mediaQuery": "@media all"
+      },
+      {
+        "id": "tablet",
+        "label": "Tablet",
+        "widthPx": 768,
+        "mediaQuery": "@media (max-width: 991px)"
+      },
+      {
+        "id": "mobileLandscape",
+        "label": "Mobile Landscape",
+        "widthPx": 568,
+        "mediaQuery": "@media (max-width: 767px)"
+      },
+      {
+        "id": "mobilePortrait",
+        "label": "Mobile Portrait",
+        "widthPx": 375,
+        "mediaQuery": "@media (max-width: 479px)"
+      }
+    ],
+    "overlayGizmosRequired": [
+      "Hover bounding-box outline + element tag/class badge",
+      "Selected element crisp outline + top action toolbar (parent, duplicate, delete) + 8-point resize handles",
+      "Drag-and-drop insertion indicator line (before / inside / after target container)",
+      "Double-click inline rich-text editing cursor inside canvas node",
+      "Bottom DOM hierarchy breadcrumb trail (Body > Section > Container > Selected Node)"
+    ]
+  },
+  "clientDocumentSceneGraphSchema": {
+    "rootNodeType": "PageDocumentRoot",
+    "nodeProperties": {
+      "id": "string (UUID / shortId)",
+      "type": "'body' | 'section' | 'container' | 'div' | 'grid' | 'heading' | 'paragraph' | 'button' | 'link' | 'image' | 'input' | 'form' | 'navbar' | 'custom_component'",
+      "tagName": "string (HTML tag)",
+      "name": "string (Navigator layer label)",
+      "classNames": "string[] (reusable CSS classes)",
+      "attributes": "Record<string, string> (href, src, alt, placeholder, id)",
+      "textContent": "string | undefined",
+      "inlineStylesByBreakpoint": "Record<'desktop' | 'tablet' | 'mobileLandscape' | 'mobilePortrait', Record<string, string>>",
+      "children": "EditorNodeId[]",
+      "parentId": "EditorNodeId | null",
+      "locked": "boolean",
+      "hidden": "boolean"
+    },
+    "styleCascadeLevels": [
+      "1. Element tag reset defaults",
+      "2. Primary CSS Class rules (`stylesByClassName[cls][breakpoint][pseudoState]`)",
+      "3. Combo Class overrides",
+      "4. Node-specific inline overrides (when editing without a class)"
+    ],
+    "historyTransactionModel": {
+      "maxStackDepth": 100,
+      "commands": [
+        "INSERT_NODE",
+        "DELETE_NODE",
+        "MOVE_REPARENT_NODE",
+        "DUPLICATE_SUBTREE",
+        "UPDATE_STYLE_PROPERTY",
+        "CREATE_OR_ASSIGN_CLASS",
+        "UPDATE_TEXT_CONTENT",
+        "UPDATE_ELEMENT_ATTRIBUTES",
+        "SWITCH_PAGE_OR_BREAKPOINT"
+      ],
+      "shortcuts": [
+        "Alt+Alt",
+        "Ctrl+Control",
+        "Ctrl+z",
+        "Ctrl/Meta+Z (Undo)",
+        "Ctrl/Meta+Shift+Z (Redo)",
+        "Delete / Backspace (Remove Selected Element)",
+        "Ctrl/Meta+D (Duplicate Subtree)",
+        "Ctrl/Meta+C / Ctrl/Meta+V (Copy & Paste Element Subtree)",
+        "Escape (Select Parent Element / Exit Inline Text Edit)",
+        "Ctrl/Meta+Shift+P (Toggle Live Preview Mode)"
+      ]
+    }
+  },
+  "inspectorStyleGroups": [
+    {
+      "groupName": "Selector & Class Cascade",
+      "cssProperties": [
+        "className",
+        "comboClasses",
+        "pseudoState (:hover, :focus, :active)"
+      ],
+      "observedControls": []
+    },
+    {
+      "groupName": "Layout (Display, Flexbox & CSS Grid)",
+      "cssProperties": [
+        "display",
+        "flexDirection",
+        "justifyContent",
+        "alignItems",
+        "flexWrap",
+        "gap",
+        "gridTemplateColumns",
+        "gridTemplateRows"
+      ],
+      "observedControls": []
+    },
+    {
+      "groupName": "Spacing (Interactive Margin & Padding Box Model)",
+      "cssProperties": [
+        "marginTop",
+        "marginRight",
+        "marginBottom",
+        "marginLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "paddingLeft"
+      ],
+      "observedControls": []
+    },
+    {
+      "groupName": "Size & Position",
+      "cssProperties": [
+        "width",
+        "height",
+        "minWidth",
+        "maxWidth",
+        "minHeight",
+        "overflow",
+        "position",
+        "top",
+        "right",
+        "bottom",
+        "left",
+        "zIndex"
+      ],
+      "observedControls": []
+    },
+    {
+      "groupName": "Typography",
+      "cssProperties": [
+        "fontFamily",
+        "fontWeight",
+        "fontSize",
+        "lineHeight",
+        "color",
+        "textAlign",
+        "letterSpacing",
+        "textDecoration"
+      ],
+      "observedControls": []
+    },
+    {
+      "groupName": "Backgrounds, Borders & Effects",
+      "cssProperties": [
+        "backgroundColor",
+        "backgroundImage",
+        "borderRadius",
+        "borderWidth",
+        "borderStyle",
+        "borderColor",
+        "boxShadow",
+        "opacity",
+        "transform",
+        "transition"
+      ],
+      "observedControls": []
+    }
+  ],
+  "discoveredEditorCapabilities": [
+    "Live Isolated Artboard Iframe Renderer (1:1 CSS Cascade & Media Queries)",
+    "Responsive Breakpoint Switching (Desktop/Tablet/Mobile)",
+    "Flexbox & CSS Grid Layout Visual Controls",
+    "Navigator / DOM Hierarchy Layer Tree"
+  ],
+  "recordedCanvasInteractionsSummary": []
+}

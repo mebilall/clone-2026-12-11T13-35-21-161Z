@@ -1,0 +1,2 @@
+// Webpack Module ID: 616638 | Imports: 821874, 192415, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=isToday;var eg=eb(ep(192415)),ey=eb(ep(584064));function isToday(ef){return(0,ey.default)(1,arguments),(0,eg.default)(ef,Date.now())}ef.exports=eh.default}

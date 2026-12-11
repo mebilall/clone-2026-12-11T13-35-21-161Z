@@ -1,0 +1,2 @@
+// Webpack Module ID: 231839 | Imports: none
+function(er,eo){"use strict";function getNumberOfSamples(er){let eo=0;for(let es of er)void 0!==es.stackId&&eo++;return eo}Object.defineProperty(eo,"__esModule",{value:!0}),eo.getNumberOfSamples=getNumberOfSamples}

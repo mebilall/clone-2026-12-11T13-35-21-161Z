@@ -1,0 +1,2 @@
+// Webpack Module ID: 157922 | Imports: none
+function(ef,eh){"use strict";function getTimezoneOffsetInMilliseconds(ef){var eh=new Date(Date.UTC(ef.getFullYear(),ef.getMonth(),ef.getDate(),ef.getHours(),ef.getMinutes(),ef.getSeconds(),ef.getMilliseconds()));return eh.setUTCFullYear(ef.getFullYear()),ef.getTime()-eh.getTime()}Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=getTimezoneOffsetInMilliseconds,ef.exports=eh.default}

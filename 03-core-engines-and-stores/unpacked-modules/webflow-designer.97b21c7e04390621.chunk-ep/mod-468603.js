@@ -1,0 +1,2 @@
+// Webpack Module ID: 468603 | Imports: 810841
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.getConnectivity=getConnectivity;let eu=es(810841);function getConnectivity(){var er;let eo=eu.globalObject.navigator;return{status:eo.onLine?"connected":"not_connected",interfaces:eo.connection&&eo.connection.type?[eo.connection.type]:void 0,effective_type:null===(er=eo.connection)||void 0===er?void 0:er.effectiveType}}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 342254 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.createPreStartStrategy=createPreStartStrategy;let eu=es(653641);function createPreStartStrategy(){let er=0;return{strategy:{start(){er=1},stop(){er=2},isRecording:()=>!1,getSessionReplayLink:eu.noop},shouldStartImmediately(eo){return 1===er||0===er&&!eo.startSessionReplayRecordingManually}}}}

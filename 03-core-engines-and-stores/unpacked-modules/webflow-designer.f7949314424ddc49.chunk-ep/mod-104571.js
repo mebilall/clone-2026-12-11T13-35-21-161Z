@@ -1,0 +1,2 @@
+// Webpack Module ID: 104571 | Imports: 821874, 265134, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=formatDistanceToNow;var eg=eb(ep(265134)),ey=eb(ep(584064));function formatDistanceToNow(ef,eh){return(0,ey.default)(1,arguments),(0,eg.default)(ef,Date.now(),eh)}ef.exports=eh.default}

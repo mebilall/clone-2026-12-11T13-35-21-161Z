@@ -1,0 +1,2 @@
+// Webpack Module ID: 276287 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startRumEventBridge=startRumEventBridge;let eu=es(653641);function startRumEventBridge(er){let eo=(0,eu.getEventBridge)();er.subscribe(13,er=>{eo.send("rum",er)})}}

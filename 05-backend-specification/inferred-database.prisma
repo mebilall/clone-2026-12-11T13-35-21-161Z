@@ -1,0 +1,126 @@
+// Deterministically Inferred Relational Database Schema (ExactApp Cloner Desktop v3.0)
+// Synthesized from live API entity payloads, foreign-key references, and IndexedDB object stores.
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+/// Evidence: GET /v1/users/69413e5035fdf9cdb9543360/feeds/65b56fa7-2278-4321-9d24-47eb395c06ad
+model Feed {
+  meta                 Json
+  vars                 Json
+  entries              Entry[]
+  page_info            Json
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: GET /v1/users/69413e5035fdf9cdb9543360/feeds/65b56fa7-2278-4321-9d24-47eb395c06ad -> entries[]
+model Entry {
+  data                 Json
+  id                   String @id @default(cuid())
+  blocks               Json
+  source               Json
+  inserted_at          DateTime
+  updated_at           DateTime @updatedAt
+  tenant               String?
+  seen_at              String?
+  read_at              String?
+  link_clicked_at      String?
+  interacted_at        String?
+  archived_at          String?
+  total_actors         Int
+  clicked_at           String?
+  actors               Actor[]
+}
+
+/// Evidence: GET /v1/users/69413e5035fdf9cdb9543360/feeds/65b56fa7-2278-4321-9d24-47eb395c06ad -> entries[] -> actors[]
+model Actor {
+  id                   String @id @default(cuid())
+  updated_at           DateTime @updatedAt
+  created_at           String?
+  email                String @unique
+  name                 String
+}
+
+/// Evidence: POST /api/v2/rum
+model Rum {
+  request_id           String
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: POST /v1/rgstr
+model Rgstr {
+  success              Boolean
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: PUT /api/user/designer-active-time
+model DesignerActiveTime {
+  success              Boolean
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: PUT /api/sites/bilals-dynamite-site-223c81/uistate
+model Uistate {
+  state                Json
+  errors               Json
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: POST /v1/t
+model T {
+  success              Boolean
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: POST /v1/m
+model M {
+  success              Boolean
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: GET /api/workspaces/69413e5135fdf9cdb9543386
+model Workspace {
+  workspace            Json
+  profileSlug          String?
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: GET /api/v1/marketplace/integration-apps
+model IntegrationApp {
+  id                   String @id @default(cuid())
+  name                 String
+  slug                 String @unique
+  thumbnailImage       Json
+  categories           Json
+  status               String
+  visibility           String
+  requiredPlans        Json
+  languages            String[]
+  termsOfServiceUrl    String
+  privacyPolicyUrl     String
+  numViews             Int
+  integrationMetadata  Json
+  authorWorkspace      Json
+  resource             Json
+  features             String[]
+  usedCount            Int
+  createdOn            DateTime
+  publishedOn          DateTime
+  metrics              Json
+  app                  Json
+  resources            Json
+  id                   String @id @default(cuid())
+}
+
+/// Evidence: POST /api/v2/collector
+model Collector {
+  do                   String?
+  ob                   String
+  id                   String @id @default(cuid())
+}

@@ -1,0 +1,1 @@
+if (typeof Preloader !== 'undefined') Preloader.update(1);

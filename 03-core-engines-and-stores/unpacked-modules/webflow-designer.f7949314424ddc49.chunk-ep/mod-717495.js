@@ -1,0 +1,2 @@
+// Webpack Module ID: 717495 | Imports: 821874, 739920, 732218, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=endOfISOWeekYear;var eg=eb(ep(739920)),ey=eb(ep(732218)),ev=eb(ep(584064));function endOfISOWeekYear(ef){(0,ev.default)(1,arguments);var eh=(0,eg.default)(ef),ep=new Date(0);ep.setFullYear(eh+1,0,4),ep.setHours(0,0,0,0);var eb=(0,ey.default)(ep);return eb.setMilliseconds(eb.getMilliseconds()-1),eb}ef.exports=eh.default}

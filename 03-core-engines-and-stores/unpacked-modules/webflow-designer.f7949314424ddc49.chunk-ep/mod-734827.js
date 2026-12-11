@@ -1,0 +1,2 @@
+// Webpack Module ID: 734827 | Imports: 821874, 104812, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=differenceInCalendarMonths;var eg=eb(ep(104812)),ey=eb(ep(584064));function differenceInCalendarMonths(ef,eh){(0,ey.default)(2,arguments);var ep=(0,eg.default)(ef),eb=(0,eg.default)(eh);return 12*(ep.getFullYear()-eb.getFullYear())+(ep.getMonth()-eb.getMonth())}ef.exports=eh.default}

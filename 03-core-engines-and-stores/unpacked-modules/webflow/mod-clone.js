@@ -1,0 +1,2 @@
+// Webpack Module ID: clone | Imports: none
+function(){if(this.m.u||eg(this),this.m.ga)return this.m.count.value+=1,this;var e=eu,t=Object,n=t.create,r=Object.getPrototypeOf(this),i=this.m;return e=e(n.call(t,r,{m:{value:{count:i.count,la:i.la,ga:i.ga,u:i.u,v:i.v,D:i.D,K:i.K}}})),e.m.count.value+=1,e.m.la=!1,e}

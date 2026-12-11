@@ -1,0 +1,2 @@
+// Webpack Module ID: 241657 | Imports: 537788, 162460
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.readBytesFromStream=readBytesFromStream;let eu=es(537788),ec=es(162460);async function readBytesFromStream(er,eo){let es=er.getReader(),ep=[];for(;;){let er=await es.read();if(er.done)break;eo.collectStreamBody&&ep.push(er.value)}return es.cancel().catch(ec.noop),eo.collectStreamBody?(0,eu.concatBuffers)(ep):void 0}}

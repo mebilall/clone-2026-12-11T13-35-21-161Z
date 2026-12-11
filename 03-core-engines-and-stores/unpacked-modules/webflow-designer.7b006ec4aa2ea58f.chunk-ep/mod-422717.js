@@ -1,0 +1,2 @@
+// Webpack Module ID: 422717 | Imports: 611443, 783759
+function(e,t,n){var l=n(611443),i=n(783759);t.Z=(0,i.zo)(l.Zh)(e=>{let{theme:{gutters:t}}=e;return{marginRight:t.normal,color:"rgb(235, 235, 235)",whiteSpace:"nowrap",textAlign:"right"}})}

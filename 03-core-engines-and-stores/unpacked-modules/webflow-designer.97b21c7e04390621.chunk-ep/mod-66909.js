@@ -1,0 +1,2 @@
+// Webpack Module ID: 66909 | Imports: 162460, 427857
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.runOnReadyState=runOnReadyState,eo.asyncRunOnReadyState=asyncRunOnReadyState;let eu=es(162460),ec=es(427857);function runOnReadyState(er,eo,es){if(document.readyState===eo||"complete"===document.readyState)return es(),{stop:eu.noop};let ep="complete"===eo?"load":"DOMContentLoaded";return(0,ec.addEventListener)(er,window,ep,es,{once:!0})}function asyncRunOnReadyState(er,eo){return new Promise(es=>{runOnReadyState(er,eo,es)})}}

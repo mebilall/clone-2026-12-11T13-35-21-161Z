@@ -1,0 +1,2 @@
+// Webpack Module ID: 55872 | Imports: none
+function(e,t,n){"use strict";n.d(t,{K:function(){return a}});var a=function(){return(window.navigator.languages||[])[0]||window.navigator.userLanguage||window.navigator.language||""}}

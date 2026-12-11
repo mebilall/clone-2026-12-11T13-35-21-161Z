@@ -1,0 +1,2 @@
+// Webpack Module ID: 536341 | Imports: 653641, 871850
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startEventCollection=startEventCollection;let eu=es(653641),ec=es(871850),ep=[ec.RumEventType.ACTION,ec.RumEventType.ERROR,ec.RumEventType.LONG_TASK,ec.RumEventType.RESOURCE,ec.RumEventType.VITAL];function startEventCollection(er){return{addEvent:(eo,es,ec,ef)=>{ep.includes(es.type)&&er.notify(12,{startClocks:(0,eu.relativeToClocks)(eo),rawRumEvent:es,domainContext:ec,duration:ef})}}}}

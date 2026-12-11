@@ -1,0 +1,2 @@
+// Webpack Module ID: 893768 | Imports: 64705, 632735, 558905
+function(e,t,n){"use strict";n.d(t,{_:function(){return o}});var r=n(64705),i=n(632735),a=n(558905);let o=(0,i.forwardRef)((e,t)=>{let n,o,l;let s=(0,r.c)(7);return s[0]!==e?({children:n,...o}=e,s[0]=e,s[1]=n,s[2]=o):(n=s[1],o=s[2]),s[3]!==n||s[4]!==o||s[5]!==t?(l=i.createElement(a.NM,{...o,ref:t},n),s[3]=n,s[4]=o,s[5]=t,s[6]=l):l=s[6],l});o.displayName="NoteLink",o.toString=a.NM.toString}

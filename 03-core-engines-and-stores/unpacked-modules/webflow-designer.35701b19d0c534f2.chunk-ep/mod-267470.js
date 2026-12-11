@@ -1,0 +1,2 @@
+// Webpack Module ID: 267470 | Imports: 632735, 777698, 108643, 561275, 624256
+function(e,t,n){n.d(t,{f:function(){return useAppGenLocationHandler}});var a=n(632735),r=n(777698),o=n(108643),l=n(561275),i=n(624256);let useAppGenLocationHandler=()=>{let e=(0,r.Yx)((0,i.selectDesignerAbility)("canAccessCodeMode")),t=(0,r.oW)();return a.useCallback(n=>{if(!e){(0,o.s)(t,n.name);return}t((0,l.Pp)({workflow:l.TU.CODE_MODE,source:"presence topbar"}))},[e,t])}}

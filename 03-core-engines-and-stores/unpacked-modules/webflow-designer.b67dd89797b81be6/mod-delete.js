@@ -1,0 +1,2 @@
+// Webpack Module ID: delete | Imports: none
+function(e){var n=h(this),t=getEntry(this,e);if(t){var r=t.next,a=t.previous;delete n.index[t.index],t.removed=!0,a&&(a.next=r),r&&(r.previous=a),n.first==t&&(n.first=r),n.last==t&&(n.last=a),d?n.size--:this.size--}return!!t}

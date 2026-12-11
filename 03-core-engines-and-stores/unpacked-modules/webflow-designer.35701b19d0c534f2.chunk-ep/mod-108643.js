@@ -1,0 +1,2 @@
+// Webpack Module ID: 108643 | Imports: 593354, 691145, 927031
+function(e,t,n){n.d(t,{s:function(){return showErrorNotification}});var a=n(593354),r=n(691145),o=n(927031);let showErrorNotification=(e,t,n)=>{e((0,o.BX)((0,a.Z)({type:"info",timestamp:Date.now(),delay:3e3,message:n??r.K7.t("designer.presence.multiplayer-presence.error.cannot-access-location",{name:t})})))}}

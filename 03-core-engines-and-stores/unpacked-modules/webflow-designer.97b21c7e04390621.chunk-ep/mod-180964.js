@@ -1,0 +1,2 @@
+// Webpack Module ID: 180964 | Imports: 246929
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.trackViewEventCounts=trackViewEventCounts;let eu=es(246929);function trackViewEventCounts(er,eo,es){let{stop:ec,eventCounts:ep}=(0,eu.trackEventCounts)({lifeCycle:er,isChildEvent:er=>er.view.id===eo,onChange:es});return{stop:ec,eventCounts:ep}}}

@@ -1,0 +1,1 @@
+window.isMainTabHidden = Boolean(window.document && window.document.hidden);

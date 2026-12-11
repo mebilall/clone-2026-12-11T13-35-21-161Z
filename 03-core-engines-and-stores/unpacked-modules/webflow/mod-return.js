@@ -1,0 +1,2 @@
+// Webpack Module ID: return | Imports: none
+function(e){var t=b(this).iterator,n=!!arguments.length;return new u(function(o,s){var c=a(t,"return");if(void 0===c)return o({done:!0,value:e});M(i(r(c,t,n?[e]:[])),o,s)})}

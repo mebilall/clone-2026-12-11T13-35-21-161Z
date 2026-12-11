@@ -1,0 +1,2 @@
+// Webpack Module ID: 398650 | Imports: 510431
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.catchUserErrors=catchUserErrors;let eu=es(510431);function catchUserErrors(er,eo){return(...es)=>{try{return er(...es)}catch(er){eu.display.error(eo,er)}}}}

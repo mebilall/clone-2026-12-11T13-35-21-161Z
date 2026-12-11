@@ -1,0 +1,2 @@
+// Webpack Module ID: of | Imports: none
+function(){for(var e=l(this)?this:$Observable,n=arguments.length,t=I(n),r=0;r<n;)t[r]=arguments[r++];return new e(function(e){for(var r=0;r<n;r++)if(e.next(t[r]),e.closed)return;e.complete()})}

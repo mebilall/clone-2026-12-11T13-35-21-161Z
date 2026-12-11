@@ -1,0 +1,2 @@
+// Webpack Module ID: return | Imports: none
+function(e){var n=p(this).iterator,t=!!arguments.length;return new d(function(i,c){var s=o(n,"return");if(void 0===s)return i({done:!0,value:e});asyncFromSyncIteratorContinuation(a(r(s,n,t?[e]:[])),i,c)})}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 809427 | Imports: 294826, 481334
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.defineContextMethod=defineContextMethod,eo.bufferContextCalls=bufferContextCalls;let eu=es(294826),ec=es(481334);function defineContextMethod(er,eo,es,ep){return(0,ec.monitor)((...ec)=>(ep&&(0,eu.addTelemetryUsage)({feature:ep}),er()[eo][es](...ec)))}function bufferContextCalls(er,eo,es){er.changeObservable.subscribe(()=>{let eu=er.getContext();es.add(er=>er[eo].setContext(eu))})}}

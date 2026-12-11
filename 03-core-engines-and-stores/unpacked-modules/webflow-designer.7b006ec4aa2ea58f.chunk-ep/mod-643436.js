@@ -1,0 +1,2 @@
+// Webpack Module ID: 643436 | Imports: 632735, 333367, 750577, 777698
+function(e,t,n){n.d(t,{U:function(){return useSlotRestrictionAnalyticsEvents}});var l=n(632735),i=n(333367),a=n(750577),o=n(777698);function useSlotRestrictionAnalyticsEvents(){let e=(0,o.Ke)({userData:!0});return{trackSlotRestrictionSpecified:(0,l.useCallback)(t=>{let{parentId:n,slotId:l,numCurrentRestrictions:o,numNewRestrictions:r}=t;e(i.dW.SLOT_RESTRICTION_SPECIFIED,{"slot type":a.Xe.ComponentSlot,"parent id":n,"slot id":l,"num current restrictions":o,"num new restrictions":r})},[e])}}}

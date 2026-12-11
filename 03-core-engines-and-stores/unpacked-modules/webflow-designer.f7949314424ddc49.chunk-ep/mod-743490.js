@@ -1,0 +1,2 @@
+// Webpack Module ID: 743490 | Imports: none
+function(ef,eh){"use strict";Object.defineProperty(eh,"__esModule",{value:!0}),eh.getDefaultOptions=getDefaultOptions,eh.setDefaultOptions=setDefaultOptions;var ep={};function getDefaultOptions(){return ep}function setDefaultOptions(ef){ep=ef}}

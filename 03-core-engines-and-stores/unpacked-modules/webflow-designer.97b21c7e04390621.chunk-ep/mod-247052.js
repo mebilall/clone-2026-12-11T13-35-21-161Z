@@ -1,0 +1,2 @@
+// Webpack Module ID: 247052 | Imports: none
+function(er,eo){"use strict";function mockable(er){return er}Object.defineProperty(eo,"__esModule",{value:!0}),eo.mockableReplacements=void 0,eo.mockable=mockable,eo.mockableReplacements=new Map}

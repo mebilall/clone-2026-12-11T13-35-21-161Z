@@ -1,0 +1,500 @@
+{
+  "archetypes": {
+    "isVisualDomBuilderWithIframe": false,
+    "isCanvas2dOrWebglEditor": false,
+    "isNodeGraphBuilder": false,
+    "iframeCount": 5,
+    "canvasCount": 0,
+    "inspectorControlCount": 1,
+    "draggablePaletteItemCount": 0
+  },
+  "inspectorAndBindings": {
+    "ipcMessages": [
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"c5b92cb0-05a7-41c6-884d-ab3fe900087d\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995896362
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"d037478a-4ad4-4f90-b73a-dbe00cf58772\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995897164
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"efad41bc-a5ce-484c-8c8e-dfc86100d596\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995924692
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"4ea098de-0fdd-4728-bb95-95618280118f\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995926898
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"67751409-d28c-4903-8295-7a5d0763ac5a\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995927421
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"0b400525-0b03-4846-aa01-0e5888a7a076\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995930092
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"d5dc1170-cfe9-4dea-8762-8277ee278d0b\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995930899
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"59597168-165e-4fbf-92d0-96fb8d7f9d05\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995931527
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"0d441f7c-e07b-41db-befc-77a4963a0667\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995933072
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"a2372566-f405-469d-8c56-1cfbd0386a5c\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995933640
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"d0a8aa73-5ca8-4ec1-b297-84c20788195d\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995941528
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"87df5234-1abc-4808-a9ad-300ca1cfb4fe\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995943104
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"de0deb01-b2ec-4005-8acc-5794e7bfbc66\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995943513
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"a9ba2d7a-2a09-4128-bada-d736124eb618\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995944888
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"e61c7577-24e3-4651-8198-b64f6481c409\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995949752
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"d6361aa5-acf2-4760-8952-04596073ef5c\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995951104
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"3027fbf4-0ca6-4a8c-a644-d79eb6f97f87\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995951437
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"51e5939b-9ec9-4099-8e70-baba30505bd9\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995952133
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"39b0d07b-4217-4eb9-a603-560fc76128b8\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995952695
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"6d6cbe73-ac8f-4716-be96-3c08912aea72\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995953397
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"e93bdc83-bbe5-431d-9b67-262ec45136c1\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995955342
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"e4a2d72b-f7c5-4557-9f68-22030a296f3c\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995958634
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"d929a309-75d2-483c-8ff1-413a517d0cba\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995959225
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"3b336db0-8c1d-4e51-9976-5bcf6c7d19f1\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995960279
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"7f7238a4-60dc-4e0e-b665-57955df1de83\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995960804
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"27435096-0fc9-44fc-a8f7-a70929e1e069\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995962687
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"47fcbc6f-0e85-4147-814e-362f2646a008\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995964645
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"3a7c6c2e-9c1c-42df-9c92-366a3e8c35a6\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995968249
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"5c1279d0-b87d-4cec-9114-dd57eb550c85\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995971166
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"81cec716-4578-41cc-a1a5-3e8761da4816\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995972431
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"448491b1-c817-4798-94ca-064aeba26ae4\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995972928
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"e4b1e0c9-aacf-460f-a659-89f51f24ee38\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995974031
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"89e2cf31-7c4c-4f9b-be90-00affb0b9e3b\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995974295
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"ca30af27-59e6-4fda-9411-daf284b2e150\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995975191
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"5a9f5671-28ac-4ce3-8011-eeab2cffce47\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995976877
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"44ca2fd1-268b-4ca3-9cf6-b6fa79a93cc4\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995977159
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"69452a0e-78ab-444e-9a73-f5c24c77f504\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995981290
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"b2b4a9fc-43ce-4aa6-914b-7648b2089a97\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995983001
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"96890c5a-00f5-4c36-848d-b3272f727eed\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995987942
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"14105038-f8e8-490a-9586-22ad11e18b06\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995988282
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"4fecaf11-98ea-46e5-b5a9-9a1c20bc68bd\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995990320
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"ed8fee5c-2157-470d-90d4-da836d7281b2\"}},\"__stripeJsV3\":true}",
+        "ts": 1796995991361
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"9d89a30d-43f2-400d-950b-254f4355846f\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996002000
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"dae281d6-1226-4637-9057-830c88685155\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996004655
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"1c367568-7a29-4abc-896f-3c94fd6eebc1\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996005748
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"8c4b37ba-775d-436b-b911-6bfe554e36ee\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996018970
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"originatingScript\":\"m2\",\"payload\":{\"guid\":\"fe870d3d-0dc9-4431-832f-d9607d1bbedefd2aef\",\"muid\":\"1e41f2fe-da2a-49bf-9334-c08ae13225ea5813aa\",\"sid\":\"60b87aa4-5398-4573-8c72-9d470a59e84af58407\"}}",
+        "ts": 1796996020265
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"efd9af79-698c-4282-a5ad-3aecefe301eb\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996020292
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"ba52e13b-a781-43ef-a3f6-1c313a78371e\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996024342
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"6c5273ca-afa2-4f11-a113-fbdfb630d7d6\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996025464
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"933c6625-22bc-4559-a3f2-89a76a02482b\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996027829
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"6cacfa99-5b93-4eef-862d-a5f223c7d0fd\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996030151
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"originatingScript\":\"m2\",\"payload\":{\"guid\":\"fe870d3d-0dc9-4431-832f-d9607d1bbedefd2aef\",\"muid\":\"1e41f2fe-da2a-49bf-9334-c08ae13225ea5813aa\",\"sid\":\"60b87aa4-5398-4573-8c72-9d470a59e84af58407\"}}",
+        "ts": 1796996030346
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"c9527082-c6d4-4bf0-bc91-dc283663e082\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996030347
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"2ec71db3-59c8-48af-9ade-345adb95a1df\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996035388
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"3aa962ec-5094-4dff-a1b6-dd71ac346819\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996039025
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"fa8f50fe-5ccc-45aa-90bd-60fa672b6a41\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996040049
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"fb28f4f7-9f23-4a1b-beb9-de68d7b448d5\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996044467
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"77713907-f30b-4022-a2f5-05128a6ed5b0\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996045819
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"e36e0159-36d5-4937-b1b0-25925ebb5c80\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996054367
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"dee861aa-6be6-40e8-aee2-575c8d5a2d31\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996061470
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"dc617d24-93f3-4848-8151-fc4f6a37f0ef\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996066949
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"4496d491-37df-449a-b9a5-35344befef9b\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996069527
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"41352e58-f930-451b-a808-8852e5e3279f\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996070878
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"dca677ba-7be0-4cd3-9656-5950fe816172\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996070997
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"0d6bce86-084f-404f-97f6-fa444faa26e2\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996071756
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"78a4b8a0-2ccb-4692-9058-2d8918d2ff92\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996072696
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"ec6ad857-bb5d-4626-9b07-4708f28ec1fb\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996076791
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"103d3e75-4cd3-47c0-b3fb-e7e910efd6e7\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996078400
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"bc99e787-69ca-45c8-80db-ac5cd482dc70\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996079940
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"2c04e883-41dc-43f0-a0f5-17406d5ebc07\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996081023
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"b9c13a1a-dfd5-4bb4-a5c8-14d9cc1c0e56\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996082245
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"fc3870fa-9c5a-4421-9cd0-08ca2883d0d8\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996085182
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"559e2f5f-128f-4a47-8975-291e634cdba7\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996086655
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"1d1faf1e-8600-4412-aadb-b79781a0ef8b\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996091812
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"f00fc115-ff4e-44aa-a646-a3f9917d1d51\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996093987
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"03d519ff-cb96-4a40-9532-841e8909ba9b\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996118899
+      },
+      {
+        "channel": "window.postMessage",
+        "origin": "https://js.stripe.com",
+        "payloadPreview": "{\"type\":\"parent\",\"sourceFrameId\":\"__privateStripeController1241\",\"controllerAppFrameId\":\"__privateStripeController1241\",\"message\":{\"action\":\"stripe-controller-action-response\",\"payload\":{\"nonce\":\"47556889-dc0a-46c6-8fd5-2be9ab2fe9b7\"}},\"__stripeJsV3\":true}",
+        "ts": 1796996119691
+      }
+    ],
+    "keyboardShortcuts": [
+      "Alt+Alt",
+      "Ctrl+Control",
+      "Ctrl+z"
+    ],
+    "dragDropSchemas": [],
+    "clipboardSchemas": []
+  },
+  "editorBlueprintSummary": {
+    "detectedEditorKind": "visual_dom_builder_with_iframe_canvas",
+    "isolationModel": "iframe_artboard",
+    "discoveredCapabilities": [
+      "Live Isolated Artboard Iframe Renderer (1:1 CSS Cascade & Media Queries)",
+      "Responsive Breakpoint Switching (Desktop/Tablet/Mobile)",
+      "Flexbox & CSS Grid Layout Visual Controls",
+      "Navigator / DOM Hierarchy Layer Tree"
+    ]
+  }
+}

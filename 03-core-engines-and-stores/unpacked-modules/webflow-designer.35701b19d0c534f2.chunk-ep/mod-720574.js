@@ -1,0 +1,2 @@
+// Webpack Module ID: 720574 | Imports: 64705, 632735, 616938
+function(e,t,n){n.d(t,{M:function(){return DisabledUserContent}});var a=n(64705),r=n(632735),o=n(616938);let DisabledUserContent=e=>{let t;let n=(0,a.c)(4),{isDisabled:l,idleSinceText:i,truncationTooltipProps:c}=e;if(!l||!i){let e;return n[0]===Symbol.for("react.memo_cache_sentinel")?(e=r.createElement(r.Fragment,null),n[0]=e):e=n[0],e}return n[1]!==i||n[2]!==c?(t=r.createElement(o.xv,{colorVariant:"secondary",truncateToLines:1,truncationTooltipProps:c},i),n[1]=i,n[2]=c,n[3]=t):t=n[3],t}}

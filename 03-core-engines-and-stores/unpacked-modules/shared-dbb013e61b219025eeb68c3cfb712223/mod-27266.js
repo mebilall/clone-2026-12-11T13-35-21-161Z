@@ -1,0 +1,2 @@
+// Webpack Module ID: 27266 | Imports: 23028
+function(e,t,n){"use strict";n.d(t,{vF:function(){return r}});var a=n(23028),r=function(){var e=(0,a.h)();return{setDefaultPrefix:e.setDefaultPrefix.bind(e),setTransports:e.setTransports.bind(e),updateParams:e.updateParams.bind(e),getParams:e.getParams.bind(e),log:e.log.bind(e),logDangerouslyWithoutSchema:e.logDangerouslyWithoutSchema.bind(e)}}()}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 365413 | Imports: 510431, 810109
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.checkContext=checkContext;let eu=es(510431),ec=es(810109);function checkContext(er){let eo="object"===(0,ec.getType)(er);return eo||eu.display.error("Unsupported context:",er),eo}}

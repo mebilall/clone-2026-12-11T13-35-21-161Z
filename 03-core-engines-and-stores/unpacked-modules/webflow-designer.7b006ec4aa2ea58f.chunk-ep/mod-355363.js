@@ -1,0 +1,2 @@
+// Webpack Module ID: 355363 | Imports: 632735, 748777, 198646
+function(e,t,n){var l=n(632735),i=n(748777),a=n(198646);t.Z=e=>l.createElement(i.Z,{_name:"UnitBox",modifiers:{small:e.small}},l.createElement(a.Z,e))}

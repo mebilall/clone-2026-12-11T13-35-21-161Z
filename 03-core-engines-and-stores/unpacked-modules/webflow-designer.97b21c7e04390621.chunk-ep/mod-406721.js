@@ -1,0 +1,2 @@
+// Webpack Module ID: 406721 | Imports: none
+function(er,eo){"use strict";function createVStyleSheet(er,eo,es){return{renderAsAdoptedStyleSheet(){return{cssRules:"string"==typeof es.rules?[es.rules]:es.rules,disabled:!!es.disabled||void 0,media:es.mediaList.length>0?es.mediaList:void 0}},renderAsCssText(){return"string"==typeof es.rules?es.rules:es.rules.join("")},get data(){return es},get id(){return eo},get ownerDocument(){return er}}}Object.defineProperty(eo,"__esModule",{value:!0}),eo.createVStyleSheet=createVStyleSheet}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 571144 | Imports: 64705, 632735, 558905
+function(e,t,n){"use strict";n.d(t,{x:function(){return o}});var r=n(64705),a=n(632735),i=n(558905);let o=(0,a.forwardRef)((e,t)=>{let n,o,l,s;let c=(0,r.c)(9);c[0]!==e?({children:n,variant:l,...o}=e,c[0]=e,c[1]=n,c[2]=o,c[3]=l):(n=c[1],o=c[2],l=c[3]);let u=void 0===l?"outline":l;return c[4]!==n||c[5]!==o||c[6]!==t||c[7]!==u?(s=a.createElement(i.ZC,{variant:u,...o,ref:t},n),c[4]=n,c[5]=o,c[6]=t,c[7]=u,c[8]=s):s=c[8],s});o.displayName="NoteButton",o.toString=i.ZC.toString}

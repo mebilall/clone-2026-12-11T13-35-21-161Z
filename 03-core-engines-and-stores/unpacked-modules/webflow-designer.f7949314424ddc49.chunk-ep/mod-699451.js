@@ -1,0 +1,2 @@
+// Webpack Module ID: 699451 | Imports: 821874, 570062, 5974, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=startOfUTCISOWeekYear;var eg=eb(ep(570062)),ey=eb(ep(5974)),ev=eb(ep(584064));function startOfUTCISOWeekYear(ef){(0,ev.default)(1,arguments);var eh=(0,eg.default)(ef),ep=new Date(0);return ep.setUTCFullYear(eh,0,4),ep.setUTCHours(0,0,0,0),(0,ey.default)(ep)}ef.exports=eh.default}

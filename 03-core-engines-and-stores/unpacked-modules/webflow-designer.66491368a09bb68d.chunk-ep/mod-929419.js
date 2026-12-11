@@ -1,0 +1,2 @@
+// Webpack Module ID: 929419 | Imports: 64705, 632735, 462890
+function(e,t,n){"use strict";n.d(t,{T:function(){return BrandedButton}});var r=n(64705),a=n(632735),i=n(462890);let BrandedButton=e=>{let t,n,o,l;let s=(0,r.c)(8);return s[0]!==e?({children:n,brandedVariant:t,...o}=e,s[0]=e,s[1]=t,s[2]=n,s[3]=o):(t=s[1],n=s[2],o=s[3]),s[4]!==t||s[5]!==n||s[6]!==o?(l=a.createElement(i.H,{brandedVariant:t,...o},n),s[4]=t,s[5]=n,s[6]=o,s[7]=l):l=s[7],l};BrandedButton.displayName="BrandedButton"}

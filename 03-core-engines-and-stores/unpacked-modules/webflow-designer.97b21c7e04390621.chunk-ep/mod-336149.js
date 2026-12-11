@@ -1,0 +1,2 @@
+// Webpack Module ID: 336149 | Imports: none
+function(er,eo){"use strict";function isBrowserSupported(){return"function"==typeof Array.from&&"function"==typeof CSSSupportsRule&&"function"==typeof URL.createObjectURL&&"forEach"in NodeList.prototype}Object.defineProperty(eo,"__esModule",{value:!0}),eo.isBrowserSupported=isBrowserSupported}

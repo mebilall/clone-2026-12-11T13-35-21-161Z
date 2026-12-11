@@ -1,0 +1,2 @@
+// Webpack Module ID: 837979 | Imports: 821874, 157922, 732218, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=differenceInCalendarISOWeeks;var eg=eb(ep(157922)),ey=eb(ep(732218)),ev=eb(ep(584064));function differenceInCalendarISOWeeks(ef,eh){(0,ev.default)(2,arguments);var ep=(0,ey.default)(ef),eb=(0,ey.default)(eh);return Math.round((ep.getTime()-(0,eg.default)(ep)-(eb.getTime()-(0,eg.default)(eb)))/6048e5)}ef.exports=eh.default}

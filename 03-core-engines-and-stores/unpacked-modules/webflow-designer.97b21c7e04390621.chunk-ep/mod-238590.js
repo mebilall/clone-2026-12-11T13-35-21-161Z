@@ -1,0 +1,2 @@
+// Webpack Module ID: 238590 | Imports: 225139
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.TrackingConsent=void 0,eo.createTrackingConsentState=createTrackingConsentState;let eu=es(225139);function createTrackingConsentState(er){let es=new eu.Observable;return{tryToInit(eo){er||(er=eo)},update(eo){er=eo,es.notify()},isGranted(){return er===eo.TrackingConsent.GRANTED},observable:es}}eo.TrackingConsent={GRANTED:"granted",NOT_GRANTED:"not-granted"}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 436005 | Imports: 821874, 280562, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=isSameSecond;var eg=eb(ep(280562)),ey=eb(ep(584064));function isSameSecond(ef,eh){(0,ey.default)(2,arguments);var ep=(0,eg.default)(ef),eb=(0,eg.default)(eh);return ep.getTime()===eb.getTime()}ef.exports=eh.default}

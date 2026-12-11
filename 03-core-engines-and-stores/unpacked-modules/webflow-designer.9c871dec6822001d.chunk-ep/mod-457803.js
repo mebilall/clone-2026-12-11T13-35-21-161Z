@@ -1,0 +1,2 @@
+// Webpack Module ID: 457803 | Imports: 64705, 632735, 394686, 558905
+function(e,t,n){"use strict";n.d(t,{q:function(){return l}});var r=n(64705),i=n(632735),a=n(394686),o=n(558905);let l=(0,i.forwardRef)((e,t)=>{let n;let l=(0,r.c)(4),{children:s}=e,{isInline:u}=(0,a.L)();return l[0]!==s||l[1]!==u||l[2]!==t?(n=i.createElement(o.Q8,{isInline:u,ref:t},s),l[0]=s,l[1]=u,l[2]=t,l[3]=n):n=l[3],n});l.displayName="NoteActions",l.toString=o.Q8.toString}

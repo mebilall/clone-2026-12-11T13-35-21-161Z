@@ -1,0 +1,2 @@
+// Webpack Module ID: 661406 | Imports: 821874, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=milliseconds;var eg=eb(ep(584064));function milliseconds(ef){var eh=ef.years,ep=ef.months,eb=ef.weeks,ey=ef.days,ev=ef.hours,eA=ef.minutes,ew=ef.seconds;(0,eg.default)(1,arguments);var eS=0;eh&&(eS+=365.2425*eh),ep&&(eS+=30.436875*ep),eb&&(eS+=7*eb),ey&&(eS+=ey);var e_=86400*eS;return ev&&(e_+=3600*ev),eA&&(e_+=60*eA),ew&&(e_+=ew),Math.round(1e3*e_)}ef.exports=eh.default}

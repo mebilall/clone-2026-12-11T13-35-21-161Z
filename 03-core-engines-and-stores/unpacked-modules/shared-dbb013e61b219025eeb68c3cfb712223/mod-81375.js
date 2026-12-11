@@ -1,0 +1,2 @@
+// Webpack Module ID: 81375 | Imports: 26331
+function(e,t,n){"use strict";n.d(t,{JY:function(){return o},LX:function(){return s},ye:function(){return i}});var a=n(26331).K7,r=new Map,o={major:2,minor:0},i=function(e,t){return e.major<t.major?t:e.major>t.major||e.minor>=t.minor?e:t},s=function(e){var t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"__default__",n=r.get(t);return void 0!==n?a.resolve(n):e().then((function(e){return r.set(t,e),e}))}}

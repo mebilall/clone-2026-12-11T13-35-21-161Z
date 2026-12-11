@@ -1,0 +1,2 @@
+// Webpack Module ID: 524870 | Imports: 481334, 810841
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.queueMicrotask=queueMicrotask;let eu=es(481334),ec=es(810841);function queueMicrotask(er){let eo=ec.globalObject.queueMicrotask;"function"==typeof eo?eo((0,eu.monitor)(er)):Promise.resolve().then((0,eu.monitor)(er))}}

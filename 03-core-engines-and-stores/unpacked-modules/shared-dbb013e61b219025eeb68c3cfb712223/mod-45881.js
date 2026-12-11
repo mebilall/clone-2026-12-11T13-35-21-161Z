@@ -1,0 +1,2 @@
+// Webpack Module ID: 45881 | Imports: 15621
+function(e,t,n){"use strict";n.d(t,{q:function(){return r}});var a=n(15621),r=function(e){var t=e.className,n=e.phoneNumber;if(!n)return null;var r=n.slice(0,-2),o=n.slice(-2);return(0,a.jsxs)("span",{className:t,dir:"ltr",children:[(0,a.jsx)("span",{children:r}),(0,a.jsx)("span",{children:o})]})}}

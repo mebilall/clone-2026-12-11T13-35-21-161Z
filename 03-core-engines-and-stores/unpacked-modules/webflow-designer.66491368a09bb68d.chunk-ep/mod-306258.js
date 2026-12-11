@@ -1,0 +1,2 @@
+// Webpack Module ID: 306258 | Imports: 64705, 632735, 459710, 259237
+function(e,t,n){"use strict";n.d(t,{s:function(){return l}});var r=n(64705),a=n(632735),i=n(459710),o=n(259237);let l=a.forwardRef((e,t)=>{let n;let l=(0,r.c)(6),{size:s,colorVariant:c,isTinted:u}=a.useContext(o.De),d="warning"!==c||u?void 0:"black";return l[0]!==u||l[1]!==e||l[2]!==t||l[3]!==s||l[4]!==d?(n=a.createElement(i.JU,{size:s,variant:"outline",...e,colorVariant:d,isTinted:u,ref:t}),l[0]=u,l[1]=e,l[2]=t,l[3]=s,l[4]=d,l[5]=n):n=l[5],n});l.displayName="BannerAction",l.toString=i.JU.toString}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 770045 | Imports: 810841
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.sendToExtension=sendToExtension;let eu=es(810841);function sendToExtension(er,eo){let es=eu.globalObject.__ddBrowserSdkExtensionCallback;es&&es({type:er,payload:eo})}}

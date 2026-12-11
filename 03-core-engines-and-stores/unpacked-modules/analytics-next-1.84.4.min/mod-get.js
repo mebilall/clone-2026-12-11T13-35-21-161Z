@@ -1,0 +1,2 @@
+// Webpack Module ID: get | Imports: none
+function(t){if("undefined"!=typeof document&&(!arguments.length||t)){for(var n=document.cookie?document.cookie.split("; "):[],r={},i=0;i<n.length;i++){var o=n[i].split("="),a=o.slice(1).join("=");try{var s=decodeURIComponent(o[0]);if(s in r||(r[s]=e.read(a,s)),t===s)break}catch(t){}}return t?r[t]:r}}

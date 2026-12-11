@@ -1,0 +1,2833 @@
+{
+  "stores": {
+    "detectedFrameworks": [
+      "React (Fiber Tree Introspected)"
+    ],
+    "stores": {
+      "global.cookieStore": {},
+      "global.CodeIslandCustomElementStore": {
+        "listeners": [],
+        "state": {},
+        "refreshCounters": {},
+        "lastKnownSizes": {},
+        "mountedLoaderTypes": {},
+        "localDevOverrides": {},
+        "localDevOverrideOnlyPropDefaults": {},
+        "scenarioBindings": {}
+      },
+      "global.__SJS_PERF_STATE__": {
+        "isObservingActive": true
+      },
+      "contextStore.redux": {
+        "UndoRedoStore": {
+          "designer": {
+            "past": {
+              "size": 22,
+              "_origin": 0,
+              "_capacity": 22,
+              "_level": 5,
+              "_root": null,
+              "_tail": {
+                "array": "[MaxDepth]",
+                "ownerID": "[MaxDepth]"
+              },
+              "__altered": true
+            },
+            "future": {
+              "size": 0,
+              "_origin": 0,
+              "_capacity": 0,
+              "_level": 5,
+              "__altered": false
+            }
+          },
+          "cms": {
+            "past": {
+              "size": 0,
+              "_origin": 0,
+              "_capacity": 0,
+              "_level": 5,
+              "__altered": false
+            },
+            "future": {
+              "size": 0,
+              "_origin": 0,
+              "_capacity": 0,
+              "_level": 5,
+              "__altered": false
+            }
+          }
+        },
+        "ContentEditorStore": {
+          "_map": {
+            "size": 3,
+            "_root": {
+              "ownerID": {},
+              "entries": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "IX2UiStore": {
+          "_map": {
+            "size": 5,
+            "_root": {
+              "entries": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "DebugStore": {
+          "debugLogic": false,
+          "visible": false,
+          "data": {
+            "bounds": {
+              "width": 0,
+              "height": 0,
+              "left": 0,
+              "top": 0
+            },
+            "mouse": {
+              "x": 0,
+              "y": 0,
+              "label": "-ERR-"
+            },
+            "childNodes": [],
+            "hotzones": []
+          }
+        },
+        "NotificationStore": {
+          "_map": {
+            "size": 1,
+            "_root": {
+              "entries": [
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "StylePeekStore": {
+          "transitionStyles": [],
+          "viewport": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        "StylePanelSpacingHoverStore": {
+          "hoveredSpacing": null,
+          "openPopoverSide": null,
+          "draggingSpacing": null
+        },
+        "StyleBlockStore": {
+          "_map": {
+            "size": 10,
+            "_root": {
+              "bitmap": 1350633844,
+              "nodes": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "DesignerStore": {
+          "_map": {
+            "size": 21,
+            "_root": {
+              "bitmap": -1722994657,
+              "nodes": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "DesignerLogoStore": {
+          "loadingDashboard": false,
+          "loadingSettings": false,
+          "linkOnlyMode": false,
+          "isLeavingApp": false
+        },
+        "AssetStore": {
+          "_map": {
+            "size": 1,
+            "_root": {
+              "entries": [
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "ResponsiveImageStore": {
+          "_map": {
+            "size": 3,
+            "_root": {
+              "entries": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "PluginAssetStore": {
+          "_map": {
+            "size": 2,
+            "_root": {
+              "entries": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "AssetManagerUIStore": {
+          "assetManagerFolders": [],
+          "mode": "grid",
+          "sort": "createdOn",
+          "order": "desc",
+          "filter": "all",
+          "query": "",
+          "hotSelecting": false,
+          "hotSelectMode": null,
+          "hotSelectSpec": null,
+          "dropzones": {
+            "leftSidebar": false,
+            "rightSidebar": false,
+            "fullWindow": false
+          },
+          "view": "SIDE",
+          "assetDetailsState": {
+            "unsavedChanges": false,
+            "assetDetailsLoading": false,
+            "assetMoveLoading": false
+          },
+          "assetDetailsConfirmation": {
+            "show": false
+          },
+          "assetLibrariesCollapseStatus": {},
+          "hasMore": false,
+          "isFirstFetchFetching": false,
+          "isNextFetchFetching": false,
+          "isItemFetching": false,
+          "fetchError": null,
+          "nextCursor": null,
+          "totalCount": null
+        },
+        "NavigatorStore": {
+          "fakeSortElement": null,
+          "expandedNodes": {
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16e6\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16d3\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1721\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1720\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e171f\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e171e\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e171d\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e171c\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1719\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1718\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e170e\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1709\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1708\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1707\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1706\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1705\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1703\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e1700\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16fe\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16fb\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16f9\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16f6\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16f5\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16f0\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16ef\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16ed\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16ec\"]": true,
+            "[\"997c8af4-98bb-63ea-9fd9-aee8754e16e7\"]": true
+          },
+          "sorting": false,
+          "sort": null,
+          "potentialParent": null,
+          "invalidSort": false,
+          "scrollView": {
+            "scrollTop": 0,
+            "scrollLeft": 12
+          },
+          "root": {
+            "getId": "[Function getId]",
+            "nodes": [
+              [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            ]
+          },
+          "isShowingDefaultLabels": true,
+          "containerHeight": 552
+        },
+        "KeyboardStore": {
+          "shift": false,
+          "ctrl": false,
+          "alt": true,
+          "meta": false
+        },
+        "ExternalStore": {
+          "applicationLoaded": true,
+          "rule": {
+            "styleBlock": "5a41fb3b-4000-361f-759e-00de68f33ea0",
+            "mediaQuery": "main",
+            "customNodeState": null,
+            "pseudoState": null,
+            "variantState": null,
+            "score": 10,
+            "chunks": [
+              {
+                "tokens": "[MaxDepth]",
+                "combinator": "[MaxDepth]"
+              }
+            ],
+            "inherited": false,
+            "inheritedDistance": 0,
+            "foreign": false,
+            "mint": false,
+            "type": "STYLE_BLOCK_STYLE_RULE",
+            "styles": {
+              "position": "relative",
+              "display": "flex",
+              "overflow": "clip",
+              "height": "100%",
+              "flex-direction": "column",
+              "justify-content": "space-between",
+              "flex-wrap": "nowrap",
+              "flex-grow": "1",
+              "flex-shrink": "1",
+              "flex-basis": "0%",
+              "background-color": "black"
+            },
+            "origin": null
+          },
+          "rules": [
+            {
+              "styleBlock": "default-body",
+              "mediaQuery": "main",
+              "customNodeState": null,
+              "pseudoState": null,
+              "variantState": null,
+              "score": 1,
+              "chunks": [
+                "[MaxDepth]"
+              ],
+              "inherited": true,
+              "inheritedDistance": 6,
+              "foreign": false,
+              "mint": false,
+              "type": "STYLE_BLOCK_STYLE_RULE",
+              "styles": {
+                "font-family": "[MaxDepth]",
+                "color": "[MaxDepth]",
+                "font-size": "[MaxDepth]",
+                "line-height": "[MaxDepth]"
+              },
+              "origin": null
+            },
+            {
+              "styleBlock": "5a41fb3b-4000-361f-759e-00de68f33e91",
+              "mediaQuery": "main",
+              "customNodeState": null,
+              "pseudoState": null,
+              "variantState": null,
+              "score": 10,
+              "chunks": [
+                "[MaxDepth]"
+              ],
+              "inherited": true,
+              "inheritedDistance": 3,
+              "foreign": false,
+              "mint": false,
+              "type": "STYLE_BLOCK_STYLE_RULE",
+              "styles": {
+                "color": "[MaxDepth]",
+                "overflow-x": "[MaxDepth]"
+              },
+              "origin": null
+            },
+            {
+              "styleBlock": "default-div",
+              "mediaQuery": "main",
+              "customNodeState": null,
+              "pseudoState": null,
+              "variantState": null,
+              "score": 1,
+              "chunks": [
+                "[MaxDepth]"
+              ],
+              "inherited": false,
+              "inheritedDistance": 0,
+              "foreign": false,
+              "mint": false,
+              "type": "STYLE_BLOCK_STYLE_RULE",
+              "styles": {},
+              "origin": null
+            },
+            {
+              "styleBlock": "5a41fb3b-4000-361f-759e-00de68f33ea0",
+              "mediaQuery": "main",
+              "customNodeState": null,
+              "pseudoState": null,
+              "variantState": null,
+              "score": 10,
+              "chunks": [
+                "[MaxDepth]"
+              ],
+              "inherited": false,
+              "inheritedDistance": 0,
+              "foreign": false,
+              "mint": false,
+              "type": "STYLE_BLOCK_STYLE_RULE",
+              "styles": {
+                "position": "[MaxDepth]",
+                "display": "[MaxDepth]",
+                "overflow": "[MaxDepth]",
+                "height": "[MaxDepth]",
+                "flex-direction": "[MaxDepth]",
+                "justify-content": "[MaxDepth]",
+                "flex-wrap": "[MaxDepth]",
+                "flex-grow": "[MaxDepth]",
+                "flex-shrink": "[MaxDepth]",
+                "flex-basis": "[MaxDepth]",
+                "background-color": "[MaxDepth]"
+              },
+              "origin": null
+            }
+          ],
+          "mediaQuery": "main",
+          "oldMediaQuery": "main",
+          "pseudoMode": null,
+          "customNodeState": null,
+          "variantState": null,
+          "parentRuleMode": false,
+          "mediaQueryDimensions": {
+            "minWidth": 992,
+            "maxWidth": 999
+          },
+          "settingsSectionFlags": {},
+          "showAffected": false,
+          "scrollBarDetails": {
+            "enabled": true,
+            "width": 9
+          }
+        },
+        "HudStore": null,
+        "SiteDataStore": {
+          "siteId": "6a6f356505e7bbc2db8a11ac",
+          "pageId": "6a6f356605e7bbc2db8a11b9",
+          "userId": "69413e5035fdf9cdb9543360",
+          "siteName": "Bilal's Dynamite Site",
+          "shortName": "bilals-dynamite-site-223c81",
+          "kind": "webflow",
+          "siteProfileSlug": null,
+          "accessKey": "<REDACTED_API_SECRET>",
+          "s3bucket": "webflow-prod-assets",
+          "csrfToken": "O8OxWE1V-UkLn0nebq9cuNuFgG03UhGRKr5M",
+          "createdOn": "2026-08-02T12:17:41.602Z",
+          "maxPages": 2,
+          "maxFields": 60,
+          "maxItems": 50,
+          "maxItemRefs": 10,
+          "maxCollections": 20,
+          "maxEcomItems": 50,
+          "maxLocales": 1,
+          "preferredUrl": "bilals-dynamite-site-223c81.webflow.io",
+          "allowCustomCode": false,
+          "allowFormFileUpload": false,
+          "allowDocumentUploads": false
+        },
+        "SiteVersionsStore": {
+          "versions": {},
+          "hasMore": true
+        },
+        "CommerceStore": {
+          "settings": {
+            "_map": {
+              "size": 38,
+              "_root": {
+                "ownerID": "[MaxDepth]",
+                "count": "[MaxDepth]",
+                "nodes": "[MaxDepth]"
+              },
+              "__altered": false
+            }
+          },
+          "status": {
+            "_map": {
+              "size": 3,
+              "_root": {
+                "ownerID": "[MaxDepth]",
+                "entries": "[MaxDepth]"
+              },
+              "__altered": false
+            }
+          },
+          "connect": {
+            "_map": {
+              "size": 0,
+              "__altered": false
+            }
+          },
+          "orders": {
+            "fetchResult": {
+              "pageCount": 0,
+              "page": 0,
+              "resultCount": 0
+            },
+            "entities": {
+              "size": 0,
+              "__altered": false
+            },
+            "summary": {
+              "numUnfulfilled": null
+            }
+          },
+          "stripe": {
+            "_map": {
+              "size": 0,
+              "__altered": false
+            }
+          },
+          "paypal": {
+            "_map": {
+              "size": 0,
+              "__altered": false
+            }
+          },
+          "editorOrdersPane": {
+            "_map": {
+              "size": 0,
+              "__altered": false
+            }
+          },
+          "orderStateModal": {
+            "activeModal": null,
+            "errors": null
+          },
+          "orderExportModal": {
+            "validationErrorMessage": "",
+            "errorMessage": "",
+            "visible": false,
+            "options": {
+              "status": "all",
+              "dateFilter": {
+                "type": "[MaxDepth]",
+                "value": "[MaxDepth]"
+              },
+              "includeLineItems": false,
+              "includeAdditionalInfo": false
+            },
+            "isExporting": false
+          },
+          "gettingStartedStatus": {
+            "_map": {
+              "size": 1,
+              "_root": {
+                "ownerID": "[MaxDepth]",
+                "entries": "[MaxDepth]"
+              },
+              "__altered": false
+            }
+          },
+          "discounts": {
+            "_map": {
+              "size": 0,
+              "__altered": false
+            }
+          }
+        },
+        "UiStore": {
+          "_map": {
+            "size": 11,
+            "_root": {
+              "bitmap": 67173936,
+              "nodes": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        },
+        "StyleStore": {
+          "__DEPRECATED__computedStyle": {
+            "---mode--collection-aa7a2145-ff09-de60-9353-17ea29c14666": "",
+            "-webkit-text-fill-color": "rgb(255, 255, 255)",
+            "-webkit-text-stroke-color": "rgb(255, 255, 255)",
+            "-webkit-text-stroke-width": "0px",
+            "accent-color": "auto",
+            "align-content": "normal",
+            "align-items": "normal",
+            "align-self": "auto",
+            "align-tracks": "",
+            "all": "",
+            "anchor-name": "none",
+            "anchor-scope": "none",
+            "animation": "none",
+            "animation-composition": "replace",
+            "animation-delay": "0s",
+            "animation-direction": "normal",
+            "animation-duration": "0s",
+            "animation-fill-mode": "none",
+            "animation-iteration-count": "1",
+            "animation-name": "none",
+            "animation-play-state": "running",
+            "animation-range": "normal",
+            "animation-range-end": "normal",
+            "animation-range-start": "normal",
+            "animation-timing-function": "ease",
+            "animation-timeline": "auto",
+            "appearance": "none",
+            "aspect-ratio": "auto"
+          },
+          "lastSyncedNodeNativeId": "997c8af4-98bb-63ea-9fd9-aee8754e16b9",
+          "WebkitTextFillColor": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "rgb(255, 255, 255)",
+              "raw": "rgb(255, 255, 255)",
+              "unit": null
+            },
+            "default": {
+              "value": "currentcolor",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "textStrokeColor": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "rgb(255, 255, 255)",
+              "raw": "rgb(255, 255, 255)",
+              "unit": null
+            },
+            "default": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": "Transparent",
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "textStrokeWidth": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "raw": "0px",
+              "value": 0,
+              "unit": "px"
+            },
+            "default": {
+              "value": null,
+              "unit": "px",
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "accentColor": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "auto",
+              "raw": "auto",
+              "unit": null
+            },
+            "default": {
+              "value": "auto",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "alignContent": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "normal",
+              "raw": "normal",
+              "unit": null
+            },
+            "default": {
+              "value": "stretch",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "alignItems": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "normal",
+              "raw": "normal",
+              "unit": null
+            },
+            "default": {
+              "value": "stretch",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "alignSelf": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "auto",
+              "raw": "auto",
+              "unit": null
+            },
+            "default": {
+              "value": "auto",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "alignTracks": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "",
+              "raw": "",
+              "unit": null
+            },
+            "default": {
+              "value": "normal",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "all": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "",
+              "raw": "",
+              "unit": null
+            },
+            "default": {
+              "value": "noPracticalInitialValue",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "anchorName": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "none",
+              "raw": "none",
+              "unit": null
+            },
+            "default": {
+              "value": "none",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "anchorScope": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "none",
+              "raw": "none",
+              "unit": null
+            },
+            "default": {
+              "value": "none",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animation": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "none",
+              "raw": "none",
+              "unit": null
+            },
+            "default": {
+              "value": "none 0s ease 0s 1 normal none running auto",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationComposition": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "replace",
+              "raw": "replace",
+              "unit": null
+            },
+            "default": {
+              "value": "replace",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationDelay": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "raw": "0s",
+              "value": 0,
+              "unit": "s"
+            },
+            "default": {
+              "value": "0s",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationDirection": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "normal",
+              "raw": "normal",
+              "unit": null
+            },
+            "default": {
+              "value": "normal",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationDuration": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "raw": "0s",
+              "value": 0,
+              "unit": "s"
+            },
+            "default": {
+              "value": "0s",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationFillMode": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "none",
+              "raw": "none",
+              "unit": null
+            },
+            "default": {
+              "value": "none",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationIterationCount": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "raw": "1",
+              "value": 1,
+              "unit": null
+            },
+            "default": {
+              "value": "1",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationName": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "none",
+              "raw": "none",
+              "unit": null
+            },
+            "default": {
+              "value": "none",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationPlayState": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "running",
+              "raw": "running",
+              "unit": null
+            },
+            "default": {
+              "value": "running",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationRange": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "normal",
+              "raw": "normal",
+              "unit": null
+            },
+            "default": {
+              "value": "normal normal",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationRangeEnd": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "normal",
+              "raw": "normal",
+              "unit": null
+            },
+            "default": {
+              "value": "normal",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationRangeStart": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "normal",
+              "raw": "normal",
+              "unit": null
+            },
+            "default": {
+              "value": "normal",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationTimingFunction": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "ease",
+              "raw": "ease",
+              "unit": null
+            },
+            "default": {
+              "value": "ease",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "animationTimeline": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "auto",
+              "raw": "auto",
+              "unit": null
+            },
+            "default": {
+              "value": "auto",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          },
+          "appearance": {
+            "local": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "upstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "downstream": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "browser": {
+              "value": "none",
+              "raw": "none",
+              "unit": null
+            },
+            "default": {
+              "value": "none",
+              "unit": null,
+              "raw": null
+            },
+            "placeholder": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "id": {
+              "value": null,
+              "unit": null,
+              "raw": null
+            },
+            "valueFrom": null,
+            "valueOverride": null
+          }
+        },
+        "CssVariablesStore": {
+          "swatches": [],
+          "variables": {
+            "data": {
+              "size": 0,
+              "_map": {
+                "size": "[MaxDepth]",
+                "_root": "[MaxDepth]",
+                "__ownerID": "[MaxDepth]",
+                "__hash": "[MaxDepth]",
+                "__altered": "[MaxDepth]"
+              },
+              "_list": {
+                "size": "[MaxDepth]",
+                "_origin": "[MaxDepth]",
+                "_capacity": "[MaxDepth]",
+                "_level": "[MaxDepth]",
+                "_root": "[MaxDepth]",
+                "_tail": "[MaxDepth]",
+                "__ownerID": "[MaxDepth]",
+                "__hash": "[MaxDepth]",
+                "__altered": "[MaxDepth]"
+              },
+              "__hash": -943827830
+            },
+            "sorted": true
+          },
+          "variableCollections": {
+            "size": 1,
+            "_map": {
+              "size": 1,
+              "_root": {
+                "ownerID": "[MaxDepth]",
+                "entries": "[MaxDepth]"
+              },
+              "__altered": false
+            },
+            "_list": {
+              "size": 1,
+              "_origin": 0,
+              "_capacity": 1,
+              "_level": 5,
+              "_root": null,
+              "_tail": {
+                "array": "[MaxDepth]",
+                "ownerID": "[MaxDepth]"
+              },
+              "__altered": true
+            }
+          },
+          "ephemeralVariables": null,
+          "sync": "IN_SYNC",
+          "syncRetryCount": 0
+        },
+        "SyncStore": {
+          "_map": {
+            "size": 0,
+            "__altered": false
+          }
+        },
+        "ClipboardStore": {},
+        "TabStore": {
+          "tab": "interactions",
+          "previousTab": "interactions",
+          "showHighlight": false
+        },
+        "UserStore": {
+          "_map": {
+            "size": 18,
+            "_root": {
+              "bitmap": 1010995046,
+              "nodes": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            "__altered": false
+          }
+        }
+      },
+      "reactComponent.StylePropEditorsProvider": [
+        [
+          [
+            {
+              "$$typeof": "Symbol(react.element)",
+              "type": "[Function TranslationProvider]",
+              "key": null,
+              "ref": null,
+              "props": {
+                "translations": "[MaxDepth]",
+                "children": "[MaxDepth]"
+              }
+            },
+            {
+              "$$typeof": "Symbol(react.element)",
+              "type": {
+                "$$typeof": "[MaxDepth]",
+                "_context": "[MaxDepth]"
+              },
+              "key": null,
+              "ref": null,
+              "props": {
+                "value": "[MaxDepth]",
+                "children": "[MaxDepth]"
+              }
+            }
+          ],
+          []
+        ]
+      ],
+      "reactComponent.TranslationProvider": [
+        [
+          "[Function anonymous]",
+          [
+            {
+              "designer.assets.compress-modal.compress": "Compress",
+              "designer.assets.compress-modal.main-text": "This will compress and convert the selected assets. We’ll create a site backup and let you know when they’re done so you can republish. You can continue to work on your site while you wait.",
+              "designer.assets.compress-modal.select-a-file-format": "Select a file format:",
+              "designer.assets.compress-modal.recommended-for-most": "Recommended for most assets",
+              "designer.assets.compress-model.uncompressible-asset-info": "{{quantity}} {{unit}} won't be compressed: only .jpg, .jpeg, or .png assets can be compressed.",
+              "designer.assets.compress-modal.compressing-one-og-asset": "This image is used in open graph settings. If you compress this image, you'll need to add a new PNG or JPG in open graph settings to keep link previews working.",
+              "designer.assets.compress-modal.compressing-multiple-og-assets": "These images are used in open graph settings. If you compress these images, you'll need to add a new PNG or JPG in open graph settings to keep link previews working. Select images you want to include for compression.",
+              "designer.assets.settings-popover.title": "Asset settings",
+              "designer.assets.settings-popover.large-assets-warning": "Large assets may hurt page performance",
+              "designer.assets.settings-popover.file-name": "Name",
+              "designer.assets.settings-popover.alt-text": "Alt text",
+              "designer.assets.settings-popover.translate-tooltip": "Translate",
+              "designer.assets.settings-popover.descriptive-alt-type-tooltip": "Alt text is used by screen readers and provides a fallback to display if an image fails to load.",
+              "designer.assets.settings-popover.decorative-alt-type-tooltip": "Decorative images don't convey meaning and don't require alt text.",
+              "designer.assets.settings-popover.descriptive": "Descriptive",
+              "designer.assets.settings-popover.decorative": "Decorative",
+              "designer.assets.settings-popover.descriptive-alt-type-placeholder": "A cute hedgehog curled into a ball.",
+              "designer.assets.settings-popover.cancel": "Cancel",
+              "designer.assets.settings-popover.save": "Save",
+              "designer.assets.settings-popover.validations.name-required": "File name is required",
+              "designer.assets.settings-popover.validations.name-too-long": "File name is too long",
+              "designer.assets.settings-popover.error.failed-to-translate-alt-text": "Unable to translate alt text, please try again.",
+              "designer.assets.settings-popover.error.failed-to-update-metadata": "Unable to update asset details, please try again.",
+              "designer.assets.settings-popover.error.failed-to-update-file-folder": "Unable to move asset, please try again.",
+              "designer.assets.unexpected-error": "Unexpected error, please try again.",
+              "designer.assets.grid-item-menu.open-menu": "Open asset settings",
+              "designer.assets.grid-item-menu.view-settings": "View settings",
+              "designer.assets.grid-item-menu.edit-settings": "Edit settings"
+            }
+          ]
+        ]
+      ],
+      "reactComponent.FeatureConfigProvider": [
+        {
+          "userUpdated": 0,
+          "overrides": {}
+        }
+      ],
+      "reactComponent.OSThemePreferenceSync": [
+        [
+          [
+            "site",
+            "[Function anonymous]",
+            true,
+            true,
+            true,
+            "[Function e]",
+            [
+              "site",
+              "[Function anonymous]",
+              true,
+              true,
+              true
+            ]
+          ],
+          []
+        ],
+        true,
+        {
+          "current": true
+        },
+        "site",
+        {
+          "current": "site"
+        }
+      ],
+      "reactComponent.DesignerFonts": [
+        [
+          [
+            [
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              }
+            ],
+            "[Function e]",
+            [
+              [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            ],
+            [],
+            null,
+            {
+              "$$typeof": "Symbol(react.element)",
+              "type": {
+                "$$typeof": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "compare": "[MaxDepth]"
+              },
+              "key": null,
+              "ref": null,
+              "props": {
+                "fonts": "[MaxDepth]",
+                "typeKitId": "[MaxDepth]"
+              }
+            }
+          ],
+          []
+        ],
+        {
+          "fonts": [
+            {
+              "family": "Arial",
+              "source": "Websafe",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            {
+              "family": "Bitter",
+              "source": "Google",
+              "type": "serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": [
+                "[MaxDepth]"
+              ],
+              "fallback": []
+            },
+            {
+              "family": "Changa One",
+              "source": "Google",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": [
+                "[MaxDepth]"
+              ]
+            },
+            {
+              "family": "Droid Sans",
+              "source": "Google",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": [],
+              "fallback": []
+            },
+            {
+              "family": "Droid Serif",
+              "source": "Google",
+              "type": "serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": []
+            },
+            {
+              "family": "Exo",
+              "source": "Google",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": []
+            },
+            {
+              "family": "Georgia",
+              "source": "Websafe",
+              "type": "serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            {
+              "family": "Great Vibes",
+              "source": "Google",
+              "type": "cursive",
+              "weights": [
+                "[MaxDepth]"
+              ],
+              "italic": [],
+              "fallback": []
+            },
+            {
+              "family": "Impact",
+              "source": "Websafe",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ]
+            },
+            {
+              "family": "Inconsolata",
+              "source": "Google",
+              "type": "monospace",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": [],
+              "fallback": []
+            },
+            {
+              "family": "Lato",
+              "source": "Google",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": []
+            },
+            {
+              "family": "Merriweather",
+              "source": "Google",
+              "type": "serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": []
+            },
+            {
+              "family": "Montserrat",
+              "source": "Google",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": []
+            },
+            {
+              "family": "Open Sans",
+              "source": "Google",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": "same",
+              "fallback": []
+            },
+            {
+              "family": "Oswald",
+              "source": "Google",
+              "type": "sans-serif",
+              "weights": [
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]",
+                "[MaxDepth]"
+              ],
+              "italic": [],
+              "fallback": []
+            }
+          ],
+          "typeKitFonts": []
+        },
+        {
+          "current": {
+            "fonts": [
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              },
+              {
+                "family": "[MaxDepth]",
+                "source": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "weights": "[MaxDepth]",
+                "italic": "[MaxDepth]",
+                "fallback": "[MaxDepth]"
+              }
+            ],
+            "typeKitFonts": []
+          }
+        }
+      ],
+      "reactComponent.LocalDevOverrideSync": [
+        false,
+        {
+          "current": false
+        },
+        {},
+        {
+          "current": {}
+        },
+        {
+          "current": {}
+        },
+        {
+          "current": {}
+        }
+      ],
+      "reactComponent.DesignerNotificationsProvider": [
+        [
+          [
+            [
+              {
+                "id": "[MaxDepth]",
+                "name": "[MaxDepth]",
+                "description": "[MaxDepth]",
+                "image": "[MaxDepth]",
+                "resources": "[MaxDepth]",
+                "homepageUrl": "[MaxDepth]",
+                "extension": "[MaxDepth]",
+                "manifest": "[MaxDepth]",
+                "targetType": "[MaxDepth]",
+                "installedAt": "[MaxDepth]",
+                "ownerId": "[MaxDepth]",
+                "clientId": "[MaxDepth]",
+                "devUrl": "[MaxDepth]",
+                "launchDevByDefault": "[MaxDepth]"
+              },
+              {
+                "id": "[MaxDepth]",
+                "name": "[MaxDepth]",
+                "description": "[MaxDepth]",
+                "image": "[MaxDepth]",
+                "resources": "[MaxDepth]",
+                "homepageUrl": "[MaxDepth]",
+                "extension": "[MaxDepth]",
+                "manifest": "[MaxDepth]",
+                "targetType": "[MaxDepth]",
+                "installedAt": "[MaxDepth]",
+                "ownerId": "[MaxDepth]",
+                "clientId": "[MaxDepth]",
+                "devUrl": "[MaxDepth]",
+                "launchDevByDefault": "[MaxDepth]"
+              }
+            ],
+            [
+              "dc8209c65e3ec02254d15275ca056539c89f6d15741893a0adf29ad6f381eb99",
+              "6b05835acb745ca638d2b0d091ee578442a79330278323dfe0a1da7af17b3e69"
+            ],
+            {
+              "userID": "69413e5035fdf9cdb9543360",
+              "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+              "ip": "122.129.95.45",
+              "custom": {
+                "app": "[MaxDepth]",
+                "serviceName": "[MaxDepth]",
+                "path": "[MaxDepth]",
+                "pathWithParams": "[MaxDepth]",
+                "siteCreated": "[MaxDepth]",
+                "siteShortName": "[MaxDepth]",
+                "cloneOf": "[MaxDepth]",
+                "templateOf": "[MaxDepth]",
+                "siteKind": "[MaxDepth]",
+                "sitePnp42Holdout": "[MaxDepth]",
+                "userCreated": "[MaxDepth]",
+                "userVerified": "[MaxDepth]",
+                "userPendoAudience": "[MaxDepth]",
+                "workspaceCreated": "[MaxDepth]",
+                "workspaceSlug": "[MaxDepth]",
+                "isOveragesEnabled": "[MaxDepth]",
+                "isOnAIDADenylist": "[MaxDepth]",
+                "ruleCacheUpdated": "[MaxDepth]",
+                "hydrationDataCreated": "[MaxDepth]",
+                "procedureCall": "[MaxDepth]",
+                "webflowNextEnrolledFeatures": "[MaxDepth]",
+                "isEnterpriseWorkspace": "[MaxDepth]",
+                "isEnterpriseSite": "[MaxDepth]",
+                "webflowCloudAuthorization": "[MaxDepth]",
+                "sessionReplayConsent": "[MaxDepth]",
+                "isRealtimeEnabled": "[MaxDepth]",
+                "isInRealtimeRollout": "[MaxDepth]",
+                "partnerSandboxFor": "[MaxDepth]"
+              },
+              "customIDs": {
+                "stableID": "[MaxDepth]",
+                "anonymousId": "[MaxDepth]",
+                "customId": "[MaxDepth]",
+                "githubId": "[MaxDepth]",
+                "siteId": "[MaxDepth]",
+                "workspaceId": "[MaxDepth]"
+              },
+              "privateAttributes": {
+                "email": "[MaxDepth]"
+              }
+            },
+            false,
+            null,
+            null,
+            [],
+            false,
+            false,
+            true,
+            "[Function v]",
+            [
+              true,
+              false,
+              false
+            ],
+            [],
+            [
+              "dc8209c65e3ec02254d15275ca056539c89f6d15741893a0adf29ad6f381eb99",
+              "6b05835acb745ca638d2b0d091ee578442a79330278323dfe0a1da7af17b3e69"
+            ],
+            false
+          ],
+          []
+        ],
+        "<REDACTED_JWT>",
+        {
+          "current": "<REDACTED_JWT>..."
+        },
+        "69413e5035fdf9cdb9543360",
+        {
+          "current": "69413e5035fdf9cdb9543360"
+        },
+        "69413e5135fdf9cdb9543386"
+      ],
+      "reactComponent.NotificationATCProvider": [
+        [],
+        [
+          "[Function anonymous]",
+          [
+            "designer",
+            {
+              "observeAll": "[Function anonymous]",
+              "observeEvents": "[Function anonymous]",
+              "observeErrors": "[Function anonymous]",
+              "observeContext": "[Function anonymous]",
+              "sendEvent": "[Function anonymous]",
+              "sendDatadogEvent": "[Function anonymous]",
+              "sendError": "[Function anonymous]",
+              "setContext": "[Function anonymous]",
+              "getContext": "[Function anonymous]",
+              "lazyLoadProvider": "[Function anonymous]",
+              "sendIpnEvent": "[Function anonymous]"
+            }
+          ]
+        ],
+        [
+          "[Function anonymous]",
+          []
+        ],
+        [
+          {
+            "register": "[Function anonymous]",
+            "unregister": "[Function anonymous]"
+          },
+          [
+            "[Function anonymous]",
+            "[Function anonymous]"
+          ]
+        ]
+      ],
+      "reactComponent.NotificationsProvider": [
+        [
+          {
+            "ff-struct-2896-library-push-updates": true,
+            "ff-struct-2133-component-canvas": true,
+            "ff-work-1339-single-page-publishing": true,
+            "ff-col-7036-legacy-editor-migration-ftu": true,
+            "ff-pymt-5955-sp-client-ai-credit-usage": true,
+            "ff-ds-895-designer-light-mode": true,
+            "ff-ds-3759-global-interface-settings": true,
+            "ff-rea-61-realtime-agent-presence": true,
+            "ff-dsys-7107-popovers": true
+          },
+          [
+            [
+              "ff-struct-2896-library-push-updates",
+              "ff-struct-2133-component-canvas",
+              "ff-work-1339-single-page-publishing",
+              "ff-col-7036-legacy-editor-migration-ftu",
+              "ff-pymt-5955-sp-client-ai-credit-usage",
+              "ff-ds-895-designer-light-mode",
+              "ff-ds-3759-global-interface-settings",
+              "ff-rea-61-realtime-agent-presence",
+              "ff-dsys-7107-popovers"
+            ],
+            {},
+            {
+              "shouldLogExposure": false
+            }
+          ]
+        ]
+      ],
+      "reactComponent.IdentifyGatedKnockGuideProvider": [
+        true,
+        {
+          "current": {
+            "observeAll": "[Function anonymous]",
+            "observeEvents": "[Function anonymous]",
+            "observeErrors": "[Function anonymous]",
+            "observeContext": "[Function anonymous]",
+            "sendEvent": "[Function anonymous]",
+            "sendDatadogEvent": "[Function anonymous]",
+            "sendError": "[Function anonymous]",
+            "setContext": "[Function anonymous]",
+            "getContext": "[Function anonymous]",
+            "lazyLoadProvider": "[Function anonymous]",
+            "sendIpnEvent": "[Function anonymous]"
+          }
+        }
+      ],
+      "reactComponent.SpringProvider": [
+        [
+          [
+            {
+              "theme": "darkDefault",
+              "setRoot": true,
+              "shouldNotMountOverlay": true,
+              "size": "medium",
+              "children": {
+                "$$typeof": "[MaxDepth]",
+                "type": "[MaxDepth]",
+                "key": "[MaxDepth]",
+                "ref": "[MaxDepth]",
+                "props": "[MaxDepth]"
+              }
+            },
+            {
+              "$$typeof": "Symbol(react.element)",
+              "type": "[Function anonymous]",
+              "key": null,
+              "ref": null,
+              "props": {
+                "value": "[MaxDepth]",
+                "children": "[MaxDepth]"
+              }
+            },
+            {
+              "theme": "darkDefault",
+              "setRoot": true
+            },
+            "medium",
+            null,
+            true,
+            null,
+            null,
+            {
+              "$$typeof": "Symbol(react.element)",
+              "type": "[Function anonymous]",
+              "key": null,
+              "ref": null,
+              "props": {
+                "value": "[MaxDepth]",
+                "children": "[MaxDepth]"
+              }
+            },
+            true,
+            null,
+            null,
+            {
+              "$$typeof": "Symbol(react.element)",
+              "type": "[Function ToastProvider]",
+              "key": null,
+              "ref": null,
+              "props": {
+                "toastOffsetRight": "[MaxDepth]",
+                "toastOffsetTop": "[MaxDepth]",
+                "children": "[MaxDepth]"
+              }
+            },
+            true,
+            {
+              "$$typeof": "Symbol(react.element)",
+              "type": "[Function PresenceOutlineGradients]",
+              "key": null,
+              "ref": null,
+              "props": {}
+            }
+          ],
+          []
+        ]
+      ],
+      "reactComponent.he": [
+        "only-active",
+        {
+          "isVisible": false
+        },
+        false,
+        false,
+        {
+          "current": null
+        },
+        {
+          "current": null
+        }
+      ],
+      "canvasIframe.site-iframe-next": {
+        "elementCount": 99,
+        "selectedSelectors": [],
+        "rootChildrenTags": [
+          "div.page-wrapper-2",
+          "div#lightbox-mountpoint",
+          "iframe"
+        ]
+      },
+      "canvasIframe.responsive-images-iframe": {
+        "elementCount": 99,
+        "selectedSelectors": [],
+        "rootChildrenTags": [
+          "div.page-wrapper-2",
+          "div#lightbox-mountpoint",
+          "iframe"
+        ]
+      },
+      "canvasIframe.frame_2": {
+        "elementCount": 0,
+        "selectedSelectors": [],
+        "rootChildrenTags": []
+      },
+      "iframe(89220DE9).global.cookieStore": {},
+      "iframe(B1164D0D).global.cookieStore": {},
+      "iframe(B1164D0D).global.__SJS_PERF_STATE__": {
+        "isObservingActive": true
+      },
+      "iframe(D3B735A7).global.cookieStore": {},
+      "iframe(DB449CA6).global.cookieStore": {}
+    },
+    "componentTree": [
+      {
+        "name": "DragDropContext(FluxContainer(Component))",
+        "depth": 3,
+        "propKeys": [
+          "error",
+          "lastAction"
+        ],
+        "hooksCount": 0
+      },
+      {
+        "name": "FluxContainer(Component)",
+        "depth": 5,
+        "propKeys": [
+          "error",
+          "lastAction"
+        ],
+        "hooksCount": 0
+      },
+      {
+        "name": "AnonymousComponent",
+        "depth": 7,
+        "propKeys": [
+          "flux",
+          "error",
+          "lastAction",
+          "appearanceSettingsSelectedOption",
+          "sizeOption",
+          "showAssetDropZone",
+          "isReadOnly",
+          "plugins"
+        ],
+        "hooksCount": 19
+      },
+      {
+        "name": "StylePropEditorsProvider",
+        "depth": 9,
+        "propKeys": [],
+        "hooksCount": 1
+      },
+      {
+        "name": "TranslationProvider",
+        "depth": 11,
+        "propKeys": [
+          "translations"
+        ],
+        "hooksCount": 1
+      },
+      {
+        "name": "FeatureConfigProvider",
+        "depth": 13,
+        "propKeys": [],
+        "hooksCount": 2
+      },
+      {
+        "name": "OSThemePreferenceSync",
+        "depth": 15,
+        "propKeys": [],
+        "hooksCount": 8
+      },
+      {
+        "name": "CopyIdentityToClipboard",
+        "depth": 15,
+        "propKeys": [],
+        "hooksCount": 1
+      },
+      {
+        "name": "DesignerFonts",
+        "depth": 15,
+        "propKeys": [],
+        "hooksCount": 5
+      },
+      {
+        "name": "AnonymousComponent",
+        "depth": 16,
+        "propKeys": [
+          "fonts",
+          "typeKitId"
+        ],
+        "hooksCount": 0
+      },
+      {
+        "name": "LocalDevOverrideSync",
+        "depth": 15,
+        "propKeys": [],
+        "hooksCount": 19
+      },
+      {
+        "name": "DesignerNotificationsProvider",
+        "depth": 15,
+        "propKeys": [],
+        "hooksCount": 19
+      },
+      {
+        "name": "NotificationATCProvider",
+        "depth": 16,
+        "propKeys": [
+          "app",
+          "telemetry"
+        ],
+        "hooksCount": 4
+      },
+      {
+        "name": "NotificationsProvider",
+        "depth": 18,
+        "propKeys": [
+          "apiKey",
+          "channelId",
+          "telemetry",
+          "userId",
+          "userToken",
+          "workspaceId",
+          "additionalTargetData",
+          "readyToTarget"
+        ],
+        "hooksCount": 1
+      },
+      {
+        "name": "IdentifyGatedKnockGuideProvider",
+        "depth": 24,
+        "propKeys": [
+          "channelId",
+          "readyToTarget",
+          "listenForUpdates",
+          "targetParams"
+        ],
+        "hooksCount": 3
+      },
+      {
+        "name": "SpringProvider",
+        "depth": 28,
+        "propKeys": [
+          "theme",
+          "setRoot",
+          "shouldNotMountOverlay",
+          "size"
+        ],
+        "hooksCount": 1
+      },
+      {
+        "name": "he",
+        "depth": 28,
+        "propKeys": [
+          "readyToTarget"
+        ],
+        "hooksCount": 19
+      }
+    ]
+  },
+  "indexedDbSchemas": []
+}

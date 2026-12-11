@@ -1,0 +1,2 @@
+// Webpack Module ID: 244936 | Imports: none
+function(er,eo){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.getDefaultViewName=getDefaultViewName;let es=/\/(?![vV]\d{1,2}\/)([^/\d?]*\d+[^/?]*)/g;function getDefaultViewName(er){return er?er.replace(es,"/?"):"/"}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 342574 | Imports: 821874, 104812, 584064, 808567
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=setUTCISODay;var eg=eb(ep(104812)),ey=eb(ep(584064)),ev=eb(ep(808567));function setUTCISODay(ef,eh){(0,ey.default)(2,arguments);var ep=(0,ev.default)(eh);ep%7==0&&(ep-=7);var eb=(0,eg.default)(ef),eA=((ep%7+7)%7<1?7:0)+ep-eb.getUTCDay();return eb.setUTCDate(eb.getUTCDate()+eA),eb}ef.exports=eh.default}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 12039 | Imports: none
+function(ef,eh){"use strict";Object.defineProperty(eh,"__esModule",{value:!0}),eh.getRoundingMethod=getRoundingMethod;var ep={ceil:Math.ceil,round:Math.round,floor:Math.floor,trunc:function(ef){return ef<0?Math.ceil(ef):Math.floor(ef)}};function getRoundingMethod(ef){return ef?ep[ef]:ep.trunc}}

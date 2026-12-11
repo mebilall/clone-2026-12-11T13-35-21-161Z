@@ -1,0 +1,2 @@
+// Webpack Module ID: 816147 | Imports: 632735, 312788, 500365, 420128
+function(e,t,n){"use strict";n.d(t,{g:function(){return RowItemActions}});var r=n(632735),i=n(312788),a=n(500365),o=n(420128);let RowItemActions=e=>{let{children:t}=e,{rowActionsPortalRef:n,isRenaming:l}=(0,o.t)(),[s,u]=r.useState(!1),c=!l&&!!t,d=c&&!n.current;return((0,a.LI)(()=>{d&&u(!0)},[d]),c&&n.current)?i.createPortal(t,n.current):null}}

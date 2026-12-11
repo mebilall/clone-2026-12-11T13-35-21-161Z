@@ -1,0 +1,2 @@
+// Webpack Module ID: 605205 | Imports: none
+function(er,eo){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.RequestType=eo.ResourceType=void 0,eo.ResourceType={DOCUMENT:"document",XHR:"xhr",BEACON:"beacon",FETCH:"fetch",CSS:"css",JS:"js",IMAGE:"image",FONT:"font",MEDIA:"media",OTHER:"other"},eo.RequestType={FETCH:eo.ResourceType.FETCH,XHR:eo.ResourceType.XHR}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 168361 | Imports: none
+function(ef,eh){"use strict";function buildMatchPatternFn(ef){return function(eh){var ep=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},eb=eh.match(ef.matchPattern);if(!eb)return null;var eg=eb[0],ey=eh.match(ef.parsePattern);if(!ey)return null;var ev=ef.valueCallback?ef.valueCallback(ey[0]):ey[0];return{value:ev=ep.valueCallback?ep.valueCallback(ev):ev,rest:eh.slice(eg.length)}}}Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=buildMatchPatternFn,ef.exports=eh.default}

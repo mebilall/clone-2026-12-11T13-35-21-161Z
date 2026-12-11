@@ -1,0 +1,2 @@
+// Webpack Module ID: 436538 | Imports: 537788
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.createIdentityEncoder=createIdentityEncoder;let eu=es(537788);function createIdentityEncoder(){let er="",eo=0;return{isAsync:!1,get isEmpty(){return!er},write(es,ec){let ep=(0,eu.computeBytesCount)(es);eo+=ep,er+=es,ec&&ec(ep)},finish(er){er(this.finishSync())},finishSync(){let es={output:er,outputBytesCount:eo,rawBytesCount:eo,pendingData:""};return er="",eo=0,es},estimateEncodedBytesCount(er){return er.length}}}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 874381 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startConnectivityContext=startConnectivityContext;let eu=es(653641);function startConnectivityContext(er){er.register(0,({eventType:er})=>({type:er,connectivity:(0,eu.getConnectivity)()}))}}

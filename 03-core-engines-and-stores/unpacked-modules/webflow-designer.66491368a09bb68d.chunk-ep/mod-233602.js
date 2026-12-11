@@ -1,0 +1,2 @@
+// Webpack Module ID: 233602 | Imports: 64705, 632735
+function(e,t,n){"use strict";n.d(t,{N:function(){return TableRowProvider},T:function(){return i}});var r=n(64705),a=n(632735);let i=a.createContext({isLoading:!1}),TableRowProvider=e=>{let t,n;let o=(0,r.c)(5),{children:l,isLoading:s}=e,c=void 0!==s&&s;o[0]!==c?(t={isLoading:c},o[0]=c,o[1]=t):t=o[1];let u=t;return o[2]!==l||o[3]!==u?(n=a.createElement(i.Provider,{value:u},l),o[2]=l,o[3]=u,o[4]=n):n=o[4],n}}

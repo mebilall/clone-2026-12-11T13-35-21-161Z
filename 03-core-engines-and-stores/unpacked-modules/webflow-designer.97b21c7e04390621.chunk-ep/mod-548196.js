@@ -1,0 +1,2 @@
+// Webpack Module ID: 548196 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.createWindowOpenObservable=createWindowOpenObservable;let eu=es(653641);function createWindowOpenObservable(){let er=new eu.Observable,{stop:eo}=(0,eu.instrumentMethod)(window,"open",()=>er.notify());return{observable:er,stop:eo}}}

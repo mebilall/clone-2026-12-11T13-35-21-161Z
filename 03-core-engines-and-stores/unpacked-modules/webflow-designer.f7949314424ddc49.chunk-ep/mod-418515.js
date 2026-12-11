@@ -1,0 +1,2 @@
+// Webpack Module ID: 418515 | Imports: 821874, 959017, 104812, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=differenceInCalendarQuarters;var eg=eb(ep(959017)),ey=eb(ep(104812)),ev=eb(ep(584064));function differenceInCalendarQuarters(ef,eh){(0,ev.default)(2,arguments);var ep=(0,ey.default)(ef),eb=(0,ey.default)(eh);return 4*(ep.getFullYear()-eb.getFullYear())+((0,eg.default)(ep)-(0,eg.default)(eb))}ef.exports=eh.default}

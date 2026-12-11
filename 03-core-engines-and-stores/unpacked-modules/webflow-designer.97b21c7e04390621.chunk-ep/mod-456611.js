@@ -1,0 +1,2 @@
+// Webpack Module ID: 456611 | Imports: none
+function(er,eo){"use strict";function startInternalContext(er,eo,es,eu,ec){return{get:ep=>{let ef=es.findView(ep),em=ec.findUrl(ep),eg=eo.findTrackedSession(ep);if(eg&&ef&&em){let eo=eu.findActionId(ep);return{application_id:er,session_id:eg.id,user_action:eo?{id:eo}:void 0,view:{id:ef.id,name:ef.name,referrer:em.referrer,url:em.url}}}}}}Object.defineProperty(eo,"__esModule",{value:!0}),eo.startInternalContext=startInternalContext}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 402862 | Imports: 64705, 632735, 748777
+function(e,t,n){n.d(t,{Z:function(){return Island}});var l=n(64705),i=n(632735),a=n(748777);function Island(e){let t;let n=(0,l.c)(2);return n[0]!==e?(t=i.createElement(a.Z,{_name:"Island",...e}),n[0]=e,n[1]=t):t=n[1],t}}

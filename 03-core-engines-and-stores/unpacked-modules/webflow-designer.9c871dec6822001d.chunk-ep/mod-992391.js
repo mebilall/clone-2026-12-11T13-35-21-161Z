@@ -1,0 +1,2 @@
+// Webpack Module ID: 992391 | Imports: 64705, 632735, 442202, 285178
+function(e,t,n){"use strict";n.d(t,{P:function(){return l}});var r=n(64705),i=n(632735),a=n(442202),o=n(285178);let l=i.forwardRef((e,t)=>{let n,l,s;let u=(0,r.c)(7);u[0]!==e?({label:l,...n}=e,u[0]=e,u[1]=n,u[2]=l):(n=u[1],l=u[2]);let c=void 0===l?"Close":l;return u[3]!==c||u[4]!==n||u[5]!==t?(s=i.createElement(o.z,{density:"compact",label:c,...n,Icon:a.O,ref:t,variant:"ghost"}),u[3]=c,u[4]=n,u[5]=t,u[6]=s):s=u[6],s});l.displayName="CloseButton",l.toString=o.z.toString}

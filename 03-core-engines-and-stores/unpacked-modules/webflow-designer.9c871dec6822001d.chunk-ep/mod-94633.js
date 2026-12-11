@@ -1,0 +1,2 @@
+// Webpack Module ID: 94633 | Imports: 64705, 632735, 500365, 500496, 943909
+function(e,t,n){"use strict";n.d(t,{i:function(){return s}});var r=n(64705),i=n(632735),a=n(500365),o=n(500496),l=n(943909);let s=i.forwardRef((e,t)=>{let n,s,u,c;let d=(0,r.c)(9);d[0]!==e?({shouldTrapFocus:s,...n}=e,d[0]=e,d[1]=n,d[2]=s):(n=d[1],s=d[2]);let m=void 0===s||s,p=(0,a.P5)(m);d[3]!==p||d[4]!==t?(u=(0,l.l)([t,p]),d[3]=p,d[4]=t,d[5]=u):u=d[5];let f=u;return d[6]!==n||d[7]!==f?(c=i.createElement(o.n,{tabIndex:-1,...n,ref:f}),d[6]=n,d[7]=f,d[8]=c):c=d[8],c})}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 9229 | Imports: 720727, 810841
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.fetch=fetch;let eu=es(720727),ec=es(810841);function fetch(er,eo){return(0,eu.getZoneJsOriginalValue)((0,ec.getGlobalObject)(),"fetch")(er,eo)}}

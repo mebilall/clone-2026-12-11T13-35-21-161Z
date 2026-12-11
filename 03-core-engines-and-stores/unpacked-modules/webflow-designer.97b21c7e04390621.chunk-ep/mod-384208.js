@@ -1,0 +1,2 @@
+// Webpack Module ID: 384208 | Imports: none
+function(er,eo){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.ContextManagerMethod=eo.CustomerContextKey=void 0,eo.CustomerContextKey={userContext:"userContext",globalContext:"globalContext",accountContext:"accountContext"},eo.ContextManagerMethod={getContext:"getContext",setContext:"setContext",setContextProperty:"setContextProperty",removeContextProperty:"removeContextProperty",clearContext:"clearContext"}}

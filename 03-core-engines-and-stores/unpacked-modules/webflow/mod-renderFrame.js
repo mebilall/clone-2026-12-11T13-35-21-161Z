@@ -1,0 +1,2 @@
+// Webpack Module ID: renderFrame | Imports: none
+function(){this.data.hd||this.hidden||(this.renderTransform(),this.renderRenderable(),this.renderLocalTransform(),this.renderElement(),this.renderInnerContent(),this._isFirstFrame&&(this._isFirstFrame=!1))}

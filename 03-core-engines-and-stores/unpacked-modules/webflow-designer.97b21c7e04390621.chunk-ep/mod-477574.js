@@ -1,0 +1,2 @@
+// Webpack Module ID: 477574 | Imports: none
+function(er,eo){"use strict";function getTimeZone(){try{return new Intl.DateTimeFormat().resolvedOptions().timeZone}catch(er){return}}Object.defineProperty(eo,"__esModule",{value:!0}),eo.getTimeZone=getTimeZone}

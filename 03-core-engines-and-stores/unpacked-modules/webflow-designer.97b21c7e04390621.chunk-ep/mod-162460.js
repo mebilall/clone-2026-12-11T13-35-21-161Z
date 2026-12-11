@@ -1,0 +1,2 @@
+// Webpack Module ID: 162460 | Imports: 493307
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.throttle=throttle,eo.noop=noop;let eu=es(493307);function throttle(er,eo,es){let ec,ep;let ef=!es||void 0===es.leading||es.leading,em=!es||void 0===es.trailing||es.trailing,eg=!1;return{throttled:(...es)=>{if(eg){ec=es;return}ef?er(...es):ec=es,eg=!0,ep=(0,eu.setTimeout)(()=>{em&&ec&&er(...ec),eg=!1,ec=void 0},eo)},cancel:()=>{(0,eu.clearTimeout)(ep),eg=!1,ec=void 0}}}function noop(){}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 771245 | Imports: none
+function(ef,eh){"use strict";function assign(ef,eh){if(null==ef)throw TypeError("assign requires that input parameter not be null or undefined");for(var ep in eh)Object.prototype.hasOwnProperty.call(eh,ep)&&(ef[ep]=eh[ep]);return ef}Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=assign,ef.exports=eh.default}

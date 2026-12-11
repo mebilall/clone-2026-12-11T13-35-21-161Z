@@ -1,0 +1,2 @@
+// Webpack Module ID: 64010 | Imports: 26331
+function(e,t,n){"use strict";n.d(t,{u:function(){return r}});var a=new(0,n(26331).K7)((function(e){if(document.body)e();else{document.addEventListener("DOMContentLoaded",(function(){document.body&&e()})),window.addEventListener("load",(function(){document.body&&e()}));var t=1,n=setInterval((function(){(document.body||t>=600)&&(clearInterval(n),e()),t++}),100)}})),r=function(){return a.then((function(){return document.body}))}}

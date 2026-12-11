@@ -1,0 +1,2 @@
+// Webpack Module ID: 368303 | Imports: none
+function(er,eo){"use strict";function performDraw(er){return 0!==er&&100*Math.random()<=er}function round(er,eo){return+er.toFixed(eo)}function isPercentage(er){return isNumber(er)&&er>=0&&er<=100}function isNumber(er){return"number"==typeof er}Object.defineProperty(eo,"__esModule",{value:!0}),eo.performDraw=performDraw,eo.round=round,eo.isPercentage=isPercentage,eo.isNumber=isNumber}

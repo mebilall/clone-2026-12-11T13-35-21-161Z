@@ -1,0 +1,2 @@
+// Webpack Module ID: 393189 | Imports: none
+function(er,eo){"use strict";function isActionChildEvent(er){return eo=>void 0!==eo.action&&void 0!==eo.action.id&&eo.action.id.includes(er)}Object.defineProperty(eo,"__esModule",{value:!0}),eo.isActionChildEvent=isActionChildEvent}

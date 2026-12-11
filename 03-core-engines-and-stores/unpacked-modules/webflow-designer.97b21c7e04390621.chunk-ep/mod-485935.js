@@ -1,0 +1,2 @@
+// Webpack Module ID: 485935 | Imports: 653641, 417318
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.assembleIncrementalSnapshot=assembleIncrementalSnapshot;let eu=es(653641),ec=es(417318);function assembleIncrementalSnapshot(er,eo,es=(0,eu.timeStampNow)()){return{data:{source:er,...eo},type:ec.RecordType.IncrementalSnapshot,timestamp:es}}}

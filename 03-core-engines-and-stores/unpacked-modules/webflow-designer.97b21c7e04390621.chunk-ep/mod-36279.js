@@ -1,0 +1,2 @@
+// Webpack Module ID: 36279 | Imports: 942754
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.createBoundedBuffer=createBoundedBuffer;let eu=es(942754),ec=500;function createBoundedBuffer(){let er=[];return{add:eo=>{er.push(eo)>ec&&er.splice(0,1)},remove:eo=>{(0,eu.removeItem)(er,eo)},drain:eo=>{er.forEach(er=>er(eo)),er.length=0}}}}

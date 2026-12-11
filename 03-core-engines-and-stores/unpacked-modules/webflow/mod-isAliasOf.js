@@ -1,0 +1,2 @@
+// Webpack Module ID: isAliasOf | Imports: none
+function(e){if(!(this instanceof ev&&e instanceof ev))return!1;var t=this.m.v.o,n=this.m.u;e.m=e.m;var r=e.m.v.o;for(e=e.m.u;t.C;)n=t.ta(n),t=t.C;for(;r.C;)e=r.ta(e),r=r.C;return t===r&&n===e}

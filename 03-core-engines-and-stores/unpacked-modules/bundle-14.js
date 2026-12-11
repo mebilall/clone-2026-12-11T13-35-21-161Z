@@ -1,0 +1,1 @@
+window.performance && typeof performance.mark === 'function' && performance.mark('end js:execute-app');

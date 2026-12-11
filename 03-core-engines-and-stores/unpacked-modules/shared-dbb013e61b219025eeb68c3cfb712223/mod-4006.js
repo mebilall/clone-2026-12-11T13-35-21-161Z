@@ -1,0 +1,2 @@
+// Webpack Module ID: 4006 | Imports: none
+function(e,t,n){"use strict";n.d(t,{S:function(){return r},c:function(){return a}});var a=function(){try{var e,t,n;return(null===(e=window)||void 0===e||null===(t=e.navigator)||void 0===t||null===(n=t.connection)||void 0===n?void 0:n.type)||"unknown"}catch(e){return"unknown"}},r=function(){try{var e,t,n=null===(e=window)||void 0===e||null===(t=e.navigator)||void 0===t?void 0:t.connection;return{effectiveType:n.effectiveType,rtt:n.rtt,downlink:n.downlink}}catch(e){return{}}}}

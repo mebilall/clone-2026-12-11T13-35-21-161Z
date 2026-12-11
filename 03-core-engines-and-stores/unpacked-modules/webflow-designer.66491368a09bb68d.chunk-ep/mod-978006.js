@@ -1,0 +1,2 @@
+// Webpack Module ID: 978006 | Imports: 632735, 312788, 843414, 743692, 273311
+function(e,t,n){"use strict";n.d(t,{m:function(){return s}});var r=n(632735),a=n(312788),i=n(843414),o=n(743692),l=n(273311);let s=r.forwardRef((e,t)=>{let{children:n,...s}=e,[c,u]=r.useState(!1),{adornmentPortalRef:d,setAdornmentWidth:m}=r.useContext(l.M),p=(0,i.qq)([m,t]);return(r.useEffect(()=>{d?.current&&!c&&u(!0)},[d,c]),c&&d?.current)?a.createPortal(r.createElement(o.Gq,{...s,ref:p},n),d.current):null});s.displayName="AccordionAdornment",s.toString=o.Gq.toString}

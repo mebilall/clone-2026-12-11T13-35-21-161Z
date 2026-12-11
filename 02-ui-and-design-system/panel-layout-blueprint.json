@@ -1,0 +1,317 @@
+{
+  "viewport": {
+    "width": 1280,
+    "height": 632,
+    "devicePixelRatio": 1.5
+  },
+  "appShellTopology": {
+    "panels": [
+      {
+        "region": "center_canvas",
+        "selector": "html.wf-doc.avoid-canvas-bar",
+        "tagName": "html",
+        "label": "center_canvas",
+        "rect": {
+          "x": 40,
+          "y": 0,
+          "width": 999,
+          "height": 632
+        },
+        "layoutMode": "block",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderCss": "0px none rgb(0, 0, 0)",
+        "controlLabels": [
+          "Generate a layout",
+          "File menu button",
+          "Design",
+          "CMS",
+          "Insights",
+          "Select a locale",
+          "Home",
+          "Users and agents currently viewing this site",
+          "Bilal Bill (active) on page Home",
+          "Comments (C)",
+          "Preview (Alt + P)",
+          "Share",
+          "Publish",
+          "Add Elements (A)",
+          "Pages (P)",
+          "Navigator (Z)",
+          "Components (Shift A)",
+          "Variables (V)",
+          "Style selectors (G)",
+          "Interactions (X)",
+          "Assets (J)",
+          "Libraries (L)",
+          "Instructions",
+          "Apps (E)"
+        ]
+      },
+      {
+        "region": "center_canvas",
+        "selector": "body.wf-control.wf-iy6ndq",
+        "tagName": "body",
+        "label": "center_canvas",
+        "rect": {
+          "x": 40,
+          "y": 72,
+          "width": 999,
+          "height": 559
+        },
+        "layoutMode": "block",
+        "backgroundColor": "rgb(41, 41, 41)",
+        "borderCss": "0px none rgb(255, 255, 255)",
+        "controlLabels": [
+          "Generate a layout",
+          "File menu button",
+          "Design",
+          "CMS",
+          "Insights",
+          "Select a locale",
+          "Home",
+          "Users and agents currently viewing this site",
+          "Bilal Bill (active) on page Home",
+          "Comments (C)",
+          "Preview (Alt + P)",
+          "Share",
+          "Publish",
+          "Add Elements (A)",
+          "Pages (P)",
+          "Navigator (Z)",
+          "Components (Shift A)",
+          "Variables (V)",
+          "Style selectors (G)",
+          "Interactions (X)",
+          "Assets (J)",
+          "Libraries (L)",
+          "Instructions",
+          "Apps (E)"
+        ]
+      },
+      {
+        "region": "center_canvas",
+        "selector": "div.wf-1rzwxxs.wf-lkwk4z",
+        "tagName": "div",
+        "label": "center_canvas",
+        "rect": {
+          "x": 49,
+          "y": 72,
+          "width": 981,
+          "height": 559
+        },
+        "layoutMode": "block",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderCss": "0px none rgb(255, 255, 255)",
+        "controlLabels": [
+          "Generate a layout"
+        ]
+      },
+      {
+        "region": "center_canvas",
+        "selector": "iframe#site-iframe-next",
+        "tagName": "iframe",
+        "label": "site-iframe-next",
+        "rect": {
+          "x": 49,
+          "y": 72,
+          "width": 981,
+          "height": 560
+        },
+        "layoutMode": "inline",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderCss": "0px none rgb(255, 255, 255)",
+        "controlLabels": []
+      },
+      {
+        "region": "left_drawer",
+        "selector": "iframe#responsive-images-iframe",
+        "tagName": "iframe",
+        "label": "responsive-images-iframe",
+        "rect": {
+          "x": 40,
+          "y": -2000,
+          "width": 240,
+          "height": 2000
+        },
+        "layoutMode": "block",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderCss": "0px none rgb(255, 255, 255)",
+        "controlLabels": []
+      },
+      {
+        "region": "left_rail",
+        "selector": "div.left-sidebar-links",
+        "tagName": "div",
+        "label": "left_rail",
+        "rect": {
+          "x": 0,
+          "y": 40,
+          "width": 40,
+          "height": 592
+        },
+        "layoutMode": "flex (column)",
+        "backgroundColor": "rgb(41, 41, 41)",
+        "borderCss": "0px none rgb(255, 255, 255)",
+        "controlLabels": [
+          "Add Elements (A)",
+          "Pages (P)",
+          "Navigator (Z)",
+          "Components (Shift A)",
+          "Variables (V)",
+          "Style selectors (G)",
+          "Interactions (X)",
+          "Assets (J)",
+          "Libraries (L)",
+          "Instructions",
+          "Apps (E)",
+          "Localize",
+          "Settings",
+          "Learning Assistant",
+          "Audits (U)",
+          "Find anything (CTRL + E)",
+          "Video tutorials"
+        ]
+      },
+      {
+        "region": "right_inspector",
+        "selector": "div#right-sidebar",
+        "tagName": "div",
+        "label": "right-sidebar",
+        "rect": {
+          "x": 1039,
+          "y": 40,
+          "width": 241,
+          "height": 592
+        },
+        "layoutMode": "block",
+        "backgroundColor": "rgb(41, 41, 41)",
+        "borderCss": "0px none rgb(255, 255, 255)",
+        "controlLabels": [
+          "Copilot Toggle",
+          "Triggers",
+          "Click interaction 4Custom Animation",
+          "Actions",
+          "New interaction",
+          "Interactions with GSAP (new)",
+          "Rename",
+          "Interaction options",
+          "Close",
+          "New trigger",
+          "Add an action..."
+        ]
+      }
+    ],
+    "hasIframeArtboard": true,
+    "hasHtml5Canvas": false,
+    "hasSvgCanvas": false,
+    "editorConfidenceScore": 80
+  },
+  "computedPalette": {
+    "surfaces": [
+      "rgba(255, 255, 255, 0.1)",
+      "rgb(41, 41, 41)",
+      "rgb(255, 255, 255)",
+      "rgb(115, 76, 224)",
+      "rgb(64, 64, 64)"
+    ],
+    "foregrounds": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0.67)",
+      "rgb(0, 0, 0)"
+    ],
+    "fontFamilies": [
+      "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", Helvetica, Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif"
+    ],
+    "radii": [
+      "4px",
+      "100%"
+    ]
+  },
+  "iframeArtboardsMeta": [
+    {
+      "frameId": "site-iframe-next",
+      "nameOrId": "site-iframe-next",
+      "rect": {
+        "x": 49,
+        "y": 72,
+        "width": 981,
+        "height": 560
+      },
+      "nodeCount": 126,
+      "isCanvasArtboard": true
+    },
+    {
+      "frameId": "responsive-images-iframe",
+      "nameOrId": "responsive-images-iframe",
+      "rect": {
+        "x": 40,
+        "y": -2000,
+        "width": 240,
+        "height": 2000
+      },
+      "nodeCount": 113,
+      "isCanvasArtboard": true
+    },
+    {
+      "frameId": "q7k2m8010129",
+      "nameOrId": "q7k2m8010129",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "nodeCount": 3,
+      "isCanvasArtboard": false
+    },
+    {
+      "frameId": "89220DE907391E7D5FC016A451E154EA",
+      "nameOrId": "oop-canvas-89220DE9",
+      "rect": {
+        "x": 260,
+        "y": 48,
+        "width": 960,
+        "height": 720
+      },
+      "nodeCount": 6,
+      "isCanvasArtboard": true
+    },
+    {
+      "frameId": "B1164D0DE4D9822A4D7B2D4B7A6DB531",
+      "nameOrId": "oop-canvas-B1164D0D",
+      "rect": {
+        "x": 260,
+        "y": 48,
+        "width": 960,
+        "height": 720
+      },
+      "nodeCount": 9,
+      "isCanvasArtboard": true
+    },
+    {
+      "frameId": "D3B735A791F956CCD3E6BB79E5710A39",
+      "nameOrId": "oop-canvas-D3B735A7",
+      "rect": {
+        "x": 260,
+        "y": 48,
+        "width": 960,
+        "height": 720
+      },
+      "nodeCount": 6,
+      "isCanvasArtboard": true
+    },
+    {
+      "frameId": "DB449CA65660CA3C18FC002BA2423CE7",
+      "nameOrId": "oop-canvas-DB449CA6",
+      "rect": {
+        "x": 260,
+        "y": 48,
+        "width": 960,
+        "height": 720
+      },
+      "nodeCount": 6,
+      "isCanvasArtboard": true
+    }
+  ],
+  "canvasSurfacesMeta": []
+}

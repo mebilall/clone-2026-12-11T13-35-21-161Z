@@ -1,0 +1,2 @@
+// Webpack Module ID: 473776 | Imports: 783759
+function(e,t,n){"use strict";n.d(t,{$:function(){return i}});var r=n(783759);let i=(0,r.r9)("div")({display:"flex",alignItems:"center",background:"$uiInputBackground",borderTop:"$border2",borderBottom:"$border2",borderLeft:"$border2",borderRadius:"$2 0 0 $2",fontSize:"$body",lineHeight:"$body",paddingLeft:r.TV.ui.numberInput.input.withPrefixOrSuffix.paddingX},{componentName:"NumberInputPrefix"})}

@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "4.0.0",
+  "generatedAtIso": "2026-12-11T13:36:51.310Z",
+  "totalObligations": 32,
+  "obligations": [
+    {
+      "id": "EDITOR:multi-panel-shell",
+      "category": "client_canvas_and_editor",
+      "title": "Reconstruct 1:1 multi-panel studio workspace (7 measured regions)",
+      "evidenceRef": "03-core-engines-and-stores/CLIENT-EDITOR-ARCHITECTURE.md",
+      "acceptanceCriteria": "Top breakpoint/action toolbar, Left Add/Navigator drawers, Center Canvas viewport, Right Style/Settings/Interactions inspector, and Bottom Breadcrumb bar match baseline-views & screenshots."
+    },
+    {
+      "id": "EDITOR:live-canvas-engine",
+      "category": "client_canvas_and_editor",
+      "title": "Implement interactive iframe_artboard canvas with selection, hover, drag-drop, resize handles & inline editing",
+      "evidenceRef": "03-core-engines-and-stores/visual-editor-canvas-blueprint.json",
+      "acceptanceCriteria": "Selecting, dragging, reparenting, resizing, and double-click editing elements on the canvas updates the scene graph, Navigator tree, and Right Inspector in real time (<16ms)."
+    },
+    {
+      "id": "EDITOR:bidirectional-style-cascade",
+      "category": "client_canvas_and_editor",
+      "title": "Implement CSS Class selector, responsive breakpoints & 2-way Right Style Inspector",
+      "evidenceRef": "03-core-engines-and-stores/visual-editor-canvas-blueprint.json",
+      "acceptanceCriteria": "Changing Layout (Flex/Grid), Spacing (Margin/Padding), Size, Position, Typography, Background, Border, or Effects immediately compiles live CSS rules into the canvas for the active breakpoint."
+    },
+    {
+      "id": "EDITOR:undo-redo-and-export",
+      "category": "client_canvas_and_editor",
+      "title": "Implement Transaction History (Undo/Redo), Local-First Persistence, Live Preview & Clean Code Export",
+      "evidenceRef": "03-core-engines-and-stores/CLIENT-EDITOR-ARCHITECTURE.md",
+      "acceptanceCriteria": "Ctrl/Cmd+Z and Ctrl/Cmd+Shift+Z undo/redo all canvas & style mutations; Live Preview hides editor gizmos; Code Export outputs valid standalone HTML/CSS/React."
+    },
+    {
+      "id": "DEP:@tanstack/react-query",
+      "category": "dependency",
+      "title": "Install and wire @tanstack/react-query (data_fetching)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package @tanstack/react-query is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:react",
+      "category": "dependency",
+      "title": "Install and wire react (framework)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package react is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:gsap",
+      "category": "dependency",
+      "title": "Install and wire gsap (motion_animation)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package gsap is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:@xyflow/react",
+      "category": "dependency",
+      "title": "Install and wire @xyflow/react (node_graph_canvas)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package @xyflow/react is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:prosemirror-view",
+      "category": "dependency",
+      "title": "Install and wire prosemirror-view (rich_text_editor)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package prosemirror-view is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:slate",
+      "category": "dependency",
+      "title": "Install and wire slate (rich_text_editor)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package slate is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:zustand",
+      "category": "dependency",
+      "title": "Install and wire zustand (state_management)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package zustand is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:@reduxjs/toolkit",
+      "category": "dependency",
+      "title": "Install and wire @reduxjs/toolkit (state_management)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package @reduxjs/toolkit is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:immer",
+      "category": "dependency",
+      "title": "Install and wire immer (state_management)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package immer is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:@radix-ui/react-primitive",
+      "category": "dependency",
+      "title": "Install and wire @radix-ui/react-primitive (ui_primitives)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package @radix-ui/react-primitive is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:zod",
+      "category": "dependency",
+      "title": "Install and wire zod (validation_schema)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package zod is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:yup",
+      "category": "dependency",
+      "title": "Install and wire yup (validation_schema)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package yup is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:grapesjs",
+      "category": "dependency",
+      "title": "Install and wire grapesjs (visual_dom_editor)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package grapesjs is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:@measured/puck",
+      "category": "dependency",
+      "title": "Install and wire @measured/puck (visual_dom_editor)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package @measured/puck is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "DEP:@dnd-kit/core",
+      "category": "dependency",
+      "title": "Install and wire @dnd-kit/core (visual_dom_editor)",
+      "evidenceRef": "01-stack-and-dependencies/detected-packages.json",
+      "acceptanceCriteria": "Package @dnd-kit/core is installed in package.json rather than re-inventing vendor internals."
+    },
+    {
+      "id": "API:GET:/v1/users/69413e5035fdf9cdb9543360/feeds/65b56fa7-2278-4321-9d24-47eb395c06ad",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler GET /v1/users/69413e5035fdf9cdb9543360/feeds/65b56fa7-2278-4321-9d24-47eb395c06ad (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:POST:/api/v2/rum",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler POST /api/v2/rum (HTTP 202)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:POST:/v1/rgstr",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler POST /v1/rgstr (HTTP 202)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:PUT:/api/user/designer-active-time",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler PUT /api/user/designer-active-time (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:POST:/b",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler POST /b (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:PUT:/api/sites/bilals-dynamite-site-223c81/uistate",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler PUT /api/sites/bilals-dynamite-site-223c81/uistate (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:OPTIONS:/v1/t",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler OPTIONS /v1/t (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:POST:/v1/t",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler POST /v1/t (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:POST:/v1/m",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler POST /v1/m (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:GET:/api/workspaces/69413e5135fdf9cdb9543386",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler GET /api/workspaces/69413e5135fdf9cdb9543386 (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:GET:/api/v1/marketplace/integration-apps",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler GET /api/v1/marketplace/integration-apps (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:POST:/api/v2/collector",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler POST /api/v2/collector (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    },
+    {
+      "id": "API:GET:/api/notifications",
+      "category": "backend_endpoint",
+      "title": "Implement backend handler GET /api/notifications (HTTP 200)",
+      "evidenceRef": "05-backend-specification/openapi.yaml",
+      "acceptanceCriteria": "Endpoint accepts recorded request schema, persists state, and passes verify-contracts.mjs."
+    }
+  ]
+}

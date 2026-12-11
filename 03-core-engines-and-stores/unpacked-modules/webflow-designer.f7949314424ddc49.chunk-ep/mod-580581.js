@@ -1,0 +1,2 @@
+// Webpack Module ID: 580581 | Imports: 821874, 267618, 42444, 948610, 850054, 493089
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=void 0;var eg=eb(ep(267618)),ey=eb(ep(42444)),ev=eb(ep(948610)),eA=eb(ep(850054)),ew=eb(ep(493089)),eS={code:"en-US",formatDistance:eg.default,formatLong:ey.default,formatRelative:ev.default,localize:eA.default,match:ew.default,options:{weekStartsOn:0,firstWeekContainsDate:1}};eh.default=eS,ef.exports=eh.default}

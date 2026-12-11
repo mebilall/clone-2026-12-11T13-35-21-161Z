@@ -1,0 +1,2 @@
+// Webpack Module ID: 31201 | Imports: none
+function(e,t,n){"use strict";n.d(t,{q:function(){return a}});var a=function(e){"complete"===document.readyState||"interactive"===document.readyState?setTimeout(e,1):document.addEventListener("DOMContentLoaded",e)}}

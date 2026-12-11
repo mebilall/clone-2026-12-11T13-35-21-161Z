@@ -1,0 +1,58 @@
+{
+  "generator": "ExactApp Cloner Desktop v4.0 (Self-Contained Multi-Frame Visual Editor & Full-Stack Engine)",
+  "generatedAtIso": "2026-12-11T13:36:51.311Z",
+  "targetApplication": {
+    "title": "Webflow - Bilal's Dynamite Site",
+    "url": "https://bilals-dynamite-site-223c81.design.webflow.com/?workflow=canvas",
+    "detectedEditorKind": "visual_dom_builder_with_iframe_canvas",
+    "canvasIsolationModel": "iframe_artboard"
+  },
+  "authMechanismsObserved": [
+    {
+      "kind": "bearer_opaque",
+      "headerOrCookieName": "Authorization",
+      "observedOnOrigin": "https://api.knock.app"
+    },
+    {
+      "kind": "api_key_header",
+      "headerOrCookieName": "X-Knock-User-Token",
+      "observedOnOrigin": "https://api.knock.app"
+    },
+    {
+      "kind": "csrf_header",
+      "headerOrCookieName": "X-XSRF-Token",
+      "observedOnOrigin": "https://bilals-dynamite-site-223c81.design.webflow.com"
+    },
+    {
+      "kind": "basic",
+      "headerOrCookieName": "Authorization",
+      "observedOnOrigin": "https://analytics-api.webflow.com"
+    }
+  ],
+  "counts": {
+    "scriptsCaptured": 43,
+    "stylesheetsCaptured": 48,
+    "iframeArtboardsCaptured": 7,
+    "canvasSurfacesCaptured": 0,
+    "screenshotsCaptured": 1,
+    "unpackedModules": 2401,
+    "recoveredSourceMapFiles": 5,
+    "wasmModulesDecompiled": 0,
+    "workerTargetsCaptured": 0,
+    "detectedNpmPackages": 15,
+    "featureSlices": 0,
+    "restEndpoints": 13,
+    "graphQlOperations": 0,
+    "webSocketFrames": 138,
+    "prismaModels": 12,
+    "obligationsTotal": 32,
+    "contractFixturesTotal": 140,
+    "secretsRedacted": 211
+  },
+  "verification": {
+    "mockReplayEnvGenerated": true,
+    "networkEvidenceGenerated": true,
+    "obligationsCount": 32,
+    "contractFixturesCount": 140
+  }
+}

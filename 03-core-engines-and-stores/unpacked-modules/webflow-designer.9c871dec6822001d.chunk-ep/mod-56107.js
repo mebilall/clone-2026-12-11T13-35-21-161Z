@@ -1,0 +1,2 @@
+// Webpack Module ID: 56107 | Imports: 64705, 632735, 648589, 616938
+function(e,t,n){"use strict";n.d(t,{n:function(){return AutocompleteEmptyState}});var r=n(64705),i=n(632735),a=n(648589),o=n(616938);let defaultRenderEmptyStateLabel=()=>"No results",AutocompleteEmptyState=e=>{let t,n;let l=(0,r.c)(4),{renderEmptyStateLabel:s}=e,u=void 0===s?defaultRenderEmptyStateLabel:s;return l[0]!==u?(t=u(),l[0]=u,l[1]=t):t=l[1],l[2]!==t?(n=i.createElement(a.$c,null,i.createElement(o.xv,{colorVariant:"secondary"},t)),l[2]=t,l[3]=n):n=l[3],n}}

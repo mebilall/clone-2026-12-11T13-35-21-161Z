@@ -1,0 +1,2 @@
+// Webpack Module ID: 903195 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.isProfilingSupported=isProfilingSupported;let eu=es(653641);function isProfilingSupported(){return void 0!==(0,eu.getGlobalObject)().Profiler}}

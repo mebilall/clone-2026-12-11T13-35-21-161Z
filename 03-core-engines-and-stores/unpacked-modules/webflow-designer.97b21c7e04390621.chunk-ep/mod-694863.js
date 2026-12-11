@@ -1,0 +1,2 @@
+// Webpack Module ID: 694863 | Imports: 528369
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.createV1RenderOptions=createV1RenderOptions;let eu=es(528369);function createV1RenderOptions(er={}){var eo,es;return{nodeIdRemapper:null!==(eo=er.nodeIdRemapper)&&void 0!==eo?eo:(0,eu.createIdentityNodeIdRemapper)(),timestamp:null!==(es=er.timestamp)&&void 0!==es?es:0}}}

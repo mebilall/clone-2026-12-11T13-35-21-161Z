@@ -1,0 +1,2 @@
+// Webpack Module ID: 262452 | Imports: 632735, 539841
+function(e,t,n){"use strict";n.d(t,{B:function(){return renderDefaultOption}});var r=n(632735),i=n(539841);let renderDefaultOption=e=>{let{description:t,label:n,isDisabled:a,isMultiline:o,prefix:l,value:s}=e;return r.createElement(i.Ri,{isDisabled:a,key:s,prefix:l},r.createElement(i.y4,{description:t,isMultiline:o},n))}}

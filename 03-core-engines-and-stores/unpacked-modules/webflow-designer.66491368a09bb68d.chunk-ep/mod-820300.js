@@ -1,0 +1,2 @@
+// Webpack Module ID: 820300 | Imports: 64705, 632735, 76477, 353279
+function(e,t,n){"use strict";n.d(t,{J:function(){return l}});var r=n(64705),a=n(632735),i=n(76477),o=n(353279);let l=a.forwardRef((e,t)=>{let n,l,s,c;let u=(0,r.c)(9);u[0]!==e?({Icon:l,label:s,...n}=e,u[0]=e,u[1]=n,u[2]=l,u[3]=s):(n=u[1],l=u[2],s=u[3]);let d=void 0===l?o.C:l,m=void 0===s?"More":s;return u[4]!==d||u[5]!==m||u[6]!==n||u[7]!==t?(c=a.createElement(i.h,{...n,Icon:d,label:m,ref:t}),u[4]=d,u[5]=m,u[6]=n,u[7]=t,u[8]=c):c=u[8],c});l.displayName="SplitButtonMenu",l.toString=i.h.toString}

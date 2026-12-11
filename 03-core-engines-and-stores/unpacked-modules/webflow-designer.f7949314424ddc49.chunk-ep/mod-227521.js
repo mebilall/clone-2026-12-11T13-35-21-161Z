@@ -1,0 +1,2 @@
+// Webpack Module ID: 227521 | Imports: 821874, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=intlFormat;var eg=eb(ep(584064));function intlFormat(ef,eh,ep){var eb,ey;return(0,eg.default)(1,arguments),isFormatOptions(eh)?ey=eh:ep=eh,new Intl.DateTimeFormat(null===(eb=ep)||void 0===eb?void 0:eb.locale,ey).format(ef)}function isFormatOptions(ef){return void 0!==ef&&!("locale"in ef)}ef.exports=eh.default}

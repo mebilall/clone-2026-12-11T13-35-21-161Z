@@ -1,0 +1,3938 @@
+openapi: 3.1.0
+info:
+  title: Webflow - Bilal's Dynamite Site — Behavioral Backend Specification
+  version: 1.0.0
+  description: Deterministically synthesized from live CDP network exchanges by
+    ExactApp Cloner Desktop v3.0
+servers:
+  - url: https://api.knock.app
+  - url: https://browser-intake-datadoghq.com
+  - url: https://prodregistryv2.org
+  - url: https://bilals-dynamite-site-223c81.design.webflow.com
+  - url: https://r.stripe.com
+  - url: https://analytics-api.webflow.com
+  - url: https://collector-pxtg2vkiqj.px-cloud.net
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+    Header_X_Knock_User_Token:
+      type: apiKey
+      in: header
+      name: X-Knock-User-Token
+    Header_X_XSRF_Token:
+      type: apiKey
+      in: header
+      name: X-XSRF-Token
+paths:
+  /v1/users/{userId}/feeds/{feedId}:
+    get:
+      operationId: get_v1_users_By_userIdBy__feeds_By_feedIdBy_
+      summary: GET /v1/users/{userId}/feeds/{feedId} (24 recorded call(s))
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: feedId
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: archived
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: mode
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Observed HTTP 200 response (24 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  meta:
+                    type: object
+                    properties:
+                      total_count:
+                        type: integer
+                      __typename:
+                        type: string
+                      unread_count:
+                        type: integer
+                      unseen_count:
+                        type: integer
+                    required:
+                      - total_count
+                      - __typename
+                      - unread_count
+                      - unseen_count
+                  vars:
+                    type: object
+                    properties:
+                      _non_production:
+                        type: string
+                      branding:
+                        type: object
+                        properties:
+                          icon_url:
+                            type: string
+                            format: uri
+                          logo_url:
+                            type: string
+                            format: uri
+                          primary_color:
+                            type: string
+                          primary_color_contrast:
+                            type: string
+                        required:
+                          - icon_url
+                          - logo_url
+                          - primary_color
+                          - primary_color_contrast
+                      commercial_unsubscribe_url:
+                        type: string
+                        format: uri
+                    required:
+                      - _non_production
+                      - branding
+                      - commercial_unsubscribe_url
+                  entries:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        data:
+                          type: object
+                          properties: {}
+                        id:
+                          type: string
+                        blocks:
+                          type: array
+                          items:
+                            type: object
+                            properties:
+                              content:
+                                type: string
+                              name:
+                                type: string
+                              rendered:
+                                type: string
+                              type:
+                                type: string
+                            required:
+                              - content
+                              - name
+                              - rendered
+                              - type
+                        source:
+                          type: object
+                          properties:
+                            type:
+                              type: string
+                            key:
+                              type: string
+                            version_id:
+                              type: string
+                              format: uuid
+                            categories:
+                              type: array
+                              items:
+                                type: string
+                            step_ref:
+                              type: string
+                            __typename:
+                              type: string
+                          required:
+                            - type
+                            - key
+                            - version_id
+                            - categories
+                            - step_ref
+                            - __typename
+                        inserted_at:
+                          type: string
+                          format: date-time
+                        updated_at:
+                          type: string
+                          format: date-time
+                        tenant:
+                          type: "null"
+                        seen_at:
+                          type: "null"
+                        read_at:
+                          type: "null"
+                        link_clicked_at:
+                          type: "null"
+                        interacted_at:
+                          type: "null"
+                        archived_at:
+                          type: "null"
+                        __typename:
+                          type: string
+                        total_actors:
+                          type: integer
+                        clicked_at:
+                          type: "null"
+                        actors:
+                          type: array
+                          items:
+                            type: object
+                            properties:
+                              id:
+                                type: string
+                              updated_at:
+                                type: string
+                                format: date-time
+                              created_at:
+                                type: "null"
+                              __typename:
+                                type: string
+                              email:
+                                type: string
+                              name:
+                                type: string
+                            required:
+                              - id
+                              - updated_at
+                              - created_at
+                              - __typename
+                              - email
+                              - name
+                        __cursor:
+                          type: string
+                      required:
+                        - data
+                        - id
+                        - blocks
+                        - source
+                        - inserted_at
+                        - updated_at
+                        - tenant
+                        - seen_at
+                        - read_at
+                        - link_clicked_at
+                        - interacted_at
+                        - archived_at
+                        - __typename
+                        - total_actors
+                        - clicked_at
+                        - actors
+                        - __cursor
+                  page_info:
+                    type: object
+                    properties:
+                      after:
+                        type: "null"
+                      before:
+                        type: "null"
+                      page_size:
+                        type: integer
+                      total_count:
+                        type: integer
+                      __typename:
+                        type: string
+                    required:
+                      - after
+                      - before
+                      - page_size
+                      - total_count
+                      - __typename
+                required:
+                  - meta
+                  - vars
+                  - entries
+                  - page_info
+  /api/v2/rum:
+    post:
+      operationId: post_api_v2_rum
+      summary: POST /api/v2/rum (1408 recorded call(s))
+      parameters:
+        - name: ddsource
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: dd-api-key
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: dd-evp-origin-version
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: dd-evp-origin
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: dd-request-id
+          in: query
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: batch_time
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: _dd.api
+          in: query
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                type:
+                  type: string
+                _dd:
+                  type: object
+                  properties:
+                    format_version:
+                      type: integer
+                    drift:
+                      type: integer
+                    configuration:
+                      type: object
+                      properties:
+                        session_sample_rate:
+                          type: integer
+                        session_replay_sample_rate:
+                          type: integer
+                        profiling_sample_rate:
+                          type: integer
+                        trace_sample_rate:
+                          type: integer
+                        beta_encode_cookie_options:
+                          type: boolean
+                        start_session_replay_recording_manually:
+                          type: boolean
+                      required:
+                        - session_sample_rate
+                        - session_replay_sample_rate
+                        - profiling_sample_rate
+                        - trace_sample_rate
+                        - beta_encode_cookie_options
+                    sdk_name:
+                      type: string
+                    discarded:
+                      type: boolean
+                    page_states:
+                      type: array
+                      items:
+                        type: object
+                        properties:
+                          state:
+                            type: string
+                          start:
+                            type: integer
+                        required:
+                          - state
+                          - start
+                    document_version:
+                      type: integer
+                    cls:
+                      type: object
+                      properties:
+                        device_pixel_ratio:
+                          type: number
+                      required:
+                        - device_pixel_ratio
+                    action:
+                      type: object
+                      properties:
+                        target:
+                          type: object
+                          properties:
+                            selector:
+                              type: string
+                            width:
+                              type: integer
+                            height:
+                              type: integer
+                          required:
+                            - selector
+                            - width
+                            - height
+                        position:
+                          type: object
+                          properties:
+                            x:
+                              type: integer
+                            y:
+                              type: integer
+                          required:
+                            - x
+                            - y
+                        name_source:
+                          type: string
+                      required:
+                        - target
+                        - position
+                        - name_source
+                  required:
+                    - format_version
+                    - drift
+                    - configuration
+                    - sdk_name
+                application:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      format: uuid
+                  required:
+                    - id
+                date:
+                  type: integer
+                source:
+                  type: string
+                view:
+                  type: object
+                  properties:
+                    url:
+                      type: string
+                      format: uri
+                    referrer:
+                      type: string
+                      format: uri
+                    id:
+                      type: string
+                      format: uuid
+                    name:
+                      type: string
+                    action:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                    frustration:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                    cumulative_layout_shift:
+                      type: number
+                    cumulative_layout_shift_time:
+                      type: integer
+                    first_byte:
+                      type: integer
+                    dom_complete:
+                      type: integer
+                    dom_content_loaded:
+                      type: integer
+                    dom_interactive:
+                      type: integer
+                    error:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                    interaction_to_next_paint:
+                      type: integer
+                    interaction_to_next_paint_time:
+                      type: integer
+                    interaction_to_next_paint_target_selector:
+                      type: string
+                    is_active:
+                      type: boolean
+                    load_event:
+                      type: integer
+                    loading_type:
+                      type: string
+                    long_task:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                    performance:
+                      type: object
+                      properties:
+                        cls:
+                          type: object
+                          properties:
+                            score:
+                              type: number
+                            timestamp:
+                              type: integer
+                            previous_rect:
+                              type: object
+                              properties:
+                                x:
+                                  type: integer
+                                y:
+                                  type: integer
+                                width:
+                                  type: integer
+                                height:
+                                  type: number
+                              required:
+                                - x
+                                - y
+                                - width
+                                - height
+                            current_rect:
+                              type: object
+                              properties:
+                                x:
+                                  type: integer
+                                y:
+                                  type: integer
+                                width:
+                                  type: integer
+                                height:
+                                  type: integer
+                              required:
+                                - x
+                                - y
+                                - width
+                                - height
+                            target_selector:
+                              type: string
+                          required:
+                            - score
+                            - timestamp
+                            - previous_rect
+                            - current_rect
+                        inp:
+                          type: object
+                          properties:
+                            duration:
+                              type: integer
+                            timestamp:
+                              type: integer
+                            target_selector:
+                              type: string
+                          required:
+                            - duration
+                            - timestamp
+                      required:
+                        - cls
+                        - inp
+                    resource:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                    time_spent:
+                      type: integer
+                    in_foreground:
+                      type: boolean
+                    cumulative_layout_shift_target_selector:
+                      type: string
+                  required:
+                    - url
+                    - referrer
+                    - id
+                    - name
+                session:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      format: uuid
+                    type:
+                      type: string
+                    sampled_for_replay:
+                      type: boolean
+                  required:
+                    - id
+                    - type
+                connectivity:
+                  type: object
+                  properties:
+                    status:
+                      type: string
+                    effective_type:
+                      type: string
+                  required:
+                    - status
+                    - effective_type
+                context:
+                  type: object
+                  properties:
+                    siteId:
+                      type: string
+                    siteKind:
+                      type: string
+                    prefersColorScheme:
+                      type: string
+                    multiplayerConnectionAttempted:
+                      type: boolean
+                    workspaceId:
+                      type: string
+                    canvasType:
+                      type: string
+                    staticPageCount:
+                      type: integer
+                    userComponentsCount:
+                      type: integer
+                    isEnterprise:
+                      type: boolean
+                    staticPageCountTag:
+                      type: string
+                    assetsCount:
+                      type: integer
+                    flags.ff_ast_89_lazy_load_assets:
+                      type: boolean
+                    flags.ff_collab_5170_realtime:
+                      type: boolean
+                    flags.ff_apai_169_copilot:
+                      type: boolean
+                    flags.ff_styl_571_import_from_link:
+                      type: boolean
+                    flags.ff_imize_integration:
+                      type: boolean
+                    flags.ff_styl_ix3_site_branches:
+                      type: boolean
+                    flags.ff_grow_4750_ai_assistant:
+                      type: boolean
+                    flags.ff_aio_227_agent_instructions:
+                      type: boolean
+                    flags.ff_aeo_1193_ai_workflows_m1:
+                      type: boolean
+                    flags.ff_devpl_3664_ai_workflows_ui:
+                      type: boolean
+                    flags.ff_299_plugin_store_conversion:
+                      type: boolean
+                    flags.ff_devpl_3896_app_modes_build_mode:
+                      type: boolean
+                    flags.ff_lif_321_aisb_v2:
+                      type: boolean
+                    flags.ff_cam_26_campaigns:
+                      type: boolean
+                    flags.ff_cam_585_expose_navigator_panel_in_campaigns:
+                      type: boolean
+                    flags.ff_cam_358_internal_campaigns_authoring:
+                      type: boolean
+                    flags.ff_cam_campaign_build_mode_static_editing:
+                      type: boolean
+                    flags.ff_ds_895_designer_light_mode:
+                      type: boolean
+                    flags.ff_ds_3759_global_interface_settings:
+                      type: boolean
+                    flags.ff_shsvs_6249_feature_config_dashboard:
+                      type: boolean
+                    flags.ff_work_2011_multi_user_branching:
+                      type: boolean
+                    flags.ff_wrkf_3428_site_branches:
+                      type: boolean
+                    flags.ff_library_orphaned_content_recovery:
+                      type: boolean
+                    flags.ff_wrkf_4991_prevent_creating_page_branches:
+                      type: boolean
+                    flags.ff_host_588_private_hosting_deploy:
+                      type: boolean
+                    flags.ff_host_586_private_hosting_internal:
+                      type: boolean
+                    flags.ff_desux_8790_multi_select:
+                      type: boolean
+                    flags.ff_cmsauth_4573_dm_canvas_integration:
+                      type: boolean
+                    flags.ff_cont_7043_cms_branch_rich_text_components:
+                      type: boolean
+                    flags.ff_cont_6022_shared_library_components_in_rt:
+                      type: boolean
+                    flags.ff_aeo_112_cms_indexing_bulk_actions:
+                      type: boolean
+                    flags.ff_dsys_7107_popovers:
+                      type: boolean
+                    flags.ff_wfa_2502_analyze_enterprise_integrations:
+                      type: boolean
+                    flags.ff_op_1532_redirect_tests:
+                      type: boolean
+                    flags.ff_op_1740_locale_audience:
+                      type: boolean
+                    flags.ff_op_1535_ai_optimize_playbooks:
+                      type: boolean
+                    flags.ff_op_724_delete_optimization_wrappers:
+                      type: boolean
+                    flags.ff_op_1979_ai_assistant_variations_components:
+                      type: boolean
+                    flags.ff_op_2270_ab_relaunching:
+                      type: boolean
+                    flags.ff_local_1109_corruption_recovery:
+                      type: boolean
+                    flags.ff_local_1111_audit_panel_ui:
+                      type: boolean
+                    flags.ff_prequel_op_3210_data_out:
+                      type: boolean
+                    flags.ff_aeo_251_content_authoring:
+                      type: boolean
+                    flags.ff_aeo_103_analytics_no_entitlements:
+                      type: boolean
+                    flags.ff_aeo_361_site_audit_localization:
+                      type: boolean
+                    flags.ff_aeo_1563_agent_instructions_for_content_recommendations:
+                      type: boolean
+                    flags.ff_aeo_1325_recommendation_feedback:
+                      type: boolean
+                    flags.ff_aeo_24_centralized_control_center:
+                      type: boolean
+                    flags.ff_aeo_64_aeo_measurement:
+                      type: boolean
+                    flags.ff_dsys_7058_memory_crash_observability:
+                      type: boolean
+                    flags.ff_dperf_798_flux_detailed_metrics:
+                      type: boolean
+                    flags.ff_cont_7020_cms_slow_save_measurement:
+                      type: boolean
+                    flags.ff_ext_2118_local_code_library_dev:
+                      type: boolean
+                    flags.ff_local_2217_translation_usage_meter:
+                      type: boolean
+                    flags.ff_canv_2708_site_performance_panel_in_designer:
+                      type: boolean
+                    flags.ff_designer_fast_copy:
+                      type: boolean
+                    flags.ff_ext_2212_aicc_metadata_edits:
+                      type: boolean
+                    flags.ff_loc_3255_bound_prop_translate_reset:
+                      type: boolean
+                    flags.ff_des_8305_component_default_data_reads:
+                      type: boolean
+                    flags.ff_element_styles:
+                      type: boolean
+                    flags.ff_ext_851_combined_aia_filesystem:
+                      type: boolean
+                    flags.ff_ext_162_aia_dock_resize:
+                      type: boolean
+                    flags.ff_dsys_7102_ix2_orphaned_class_cleanup:
+                      type: boolean
+                    flags.ff_apai_3017_aia_panel_relocation:
+                      type: boolean
+                    flags.ff_styl_2185_styles_panel_for_vibe_code_components:
+                      type: boolean
+                    flags.ff_grow_5249_docked_modal:
+                      type: boolean
+                    flags.ff_grow_4795_section_fragments:
+                      type: boolean
+                    flags.ff_ext_1203_code_functions:
+                      type: boolean
+                    flags.ff_ext_1962_source_file_gc:
+                      type: boolean
+                    flags.ff_pymt_5119_checkout_in_designer:
+                      type: boolean
+                    flags.ff_aia_448_trigger_aia_post_aisb:
+                      type: boolean
+                    flags.ff_wfa_2277_campaigns_salesforce_integration:
+                      type: boolean
+                    flags.ff_struct_2896_library_push_updates:
+                      type: boolean
+                    flags.ff_struct_2133_component_canvas:
+                      type: boolean
+                    flags.ff_work_1339_single_page_publishing:
+                      type: boolean
+                    flags.ff_col_7036_legacy_editor_migration_ftu:
+                      type: boolean
+                    flags.ff_pymt_5955_sp_client_ai_credit_usage:
+                      type: boolean
+                    flags.ff_rea_61_realtime_agent_presence:
+                      type: boolean
+                    flags.ff_wfa_1869_analyze_demo_mode:
+                      type: boolean
+                    flags.ff_designer_omit_hidden_elements:
+                      type: boolean
+                    flags.ff_wrkf_3665_designer_publish_favicon_status:
+                      type: boolean
+                    flags.ff_flag_test:
+                      type: boolean
+                    flags.ff_wfa_1862_analyze_compete_growth_ipn:
+                      type: boolean
+                    flags.ff_lif_320_aisb_add_cms:
+                      type: boolean
+                    flags.ff_apai_3258_move_app_gen:
+                      type: boolean
+                    flags.ff_cont_6939_cms_collection_performance_improvements:
+                      type: boolean
+                    flags.ff_col_7018_ipn_seat_nudge_pages_milestone:
+                      type: boolean
+                    flags.work_1938_spp_draft_publish:
+                      type: boolean
+                    flags.ff_styl_2206_workbench_resolver:
+                      type: boolean
+                    flags.ff_apai_2831_vibe_component_element_selection:
+                      type: boolean
+                    flags.ff_ext_2328_aicc_component_templates:
+                      type: boolean
+                    flags.ff_des_7508_share_with_libraries_installed:
+                      type: boolean
+                    flags.ff_lif_316_apps_panel_notification_dot:
+                      type: boolean
+                    flags.ff_grow_3209_growth_ai_help_jun_v1:
+                      type: boolean
+                    flags.ff_new_style_selector_ui:
+                      type: boolean
+                    flags.ff_variable_overrides:
+                      type: boolean
+                    flags.ff_wfa_1934_audience_filtering:
+                      type: boolean
+                    flags.ff_on_canvas_sizing_controls:
+                      type: boolean
+                    flags.ff_cont_6632_cms_item_creation_across_locales:
+                      type: boolean
+                    flags.ff_work_1952_disable_site_backup_submission:
+                      type: boolean
+                    flags.ff_loc_881_hide_component_localization_overlay:
+                      type: boolean
+                    flags.ff_shsvs_7908_connect_to_sprig:
+                      type: boolean
+                    flags.ff_cam_2229_campaigns_onboarding:
+                      type: boolean
+                    flags.ff_wfa_2259_campaigns_analytics_agent:
+                      type: boolean
+                    flags.ff_ds_1682_design_system_inspector:
+                      type: boolean
+                    flags.ff_shsvs_8011_ipn_slot_mechanism:
+                      type: boolean
+                    flags.ff_local_804_upsell_dialog:
+                      type: boolean
+                    flags.ff_sub_440_ent_self_prov_site_settings_tab:
+                      type: boolean
+                    flags.ff_apai_2787_vcc_screenshot:
+                      type: boolean
+                    flags.ff_ext_796_aicc_cms_picker:
+                      type: boolean
+                    flags.ff_code_aicc_clarification:
+                      type: boolean
+                    flags.ff_apai_3365_code_components_text_editing:
+                      type: boolean
+                    flags.ff_ext_965_vcc_instant_text_apply:
+                      type: boolean
+                    flags.ff_ext_1732_vcc_instant_apply_requires_confirm:
+                      type: boolean
+                    flags.ff_ext_1219_vcc_instant_style_apply:
+                      type: boolean
+                    flags.ff_ext_870_autojump_to_relevant_line_in_code:
+                      type: boolean
+                    flags.ff_cont_5981_apollo_batch_tuning:
+                      type: boolean
+                    flags.ff_local_815_log_localization_changes:
+                      type: boolean
+                    flags.ff_desux_7544_safari_drag_and_drop_canvas_logic:
+                      type: boolean
+                    flags.ff_loc_2964_localized_date_formats:
+                      type: boolean
+                    flags.ff_des_8161_incremental_css_rule_map:
+                      type: boolean
+                    flags.ff_shsvs_session_replay_recording_enabled:
+                      type: boolean
+                    flags.ff_shsvs_session_replay_eligible_flags:
+                      type: boolean
+                    flags.ff_canv_2799_responsive_image_styles:
+                      type: boolean
+                    flags.ff_canv_2799_split_measurement:
+                      type: boolean
+                    flags.ff_desux_7544_chrome_drag_and_drop_canvas_logic:
+                      type: boolean
+                    flags.ff_ext_1889_vcc_repeated_element_selection:
+                      type: boolean
+                    flags.ff_ext_2393_vcc_cross_state_style_cascade:
+                      type: boolean
+                    flags.ff_ext_2373_ai_assistant_agent_presence:
+                      type: boolean
+                    flags.ff_grow_4252_aisg_webflow_library_scripts:
+                      type: boolean
+                    flags.ff_core_1983_cloudflare_migration:
+                      type: boolean
+                    flags.ff_core_2419_block_publishing_proxy_ssl_dns:
+                      type: boolean
+                    flags.ff_wrkf_3663_persist_publish_selection:
+                      type: boolean
+                    flags.ff_dp_drop_anonymous_segment_events:
+                      type: boolean
+                    multiplayerConnectionSucceeded:
+                      type: boolean
+                    flags.ff_dsys_4702_component_slot_defaults:
+                      type: boolean
+                    flags.ff_grow_4084_align_tag:
+                      type: boolean
+                    flags.ff_styl_2313_typography_more_options_redesign:
+                      type: boolean
+                    flags.ff_ds_7396_designer_font_picker_installed_only:
+                      type: boolean
+                    flags.ff_aicc_visual_editing_states:
+                      type: boolean
+                    flags.ff_desux_9969_navigator_refactor:
+                      type: boolean
+                    flags.ff_des_7579_navigator_dnd_perf:
+                      type: boolean
+                    flags.op_2313_graduation_flows_release_5:
+                      type: boolean
+                    flags.ff_cmsext_956_cms_selective_publishing:
+                      type: boolean
+                    flags.ff_wfa_1789_growth_on_publish:
+                      type: boolean
+                    flags.ff_per_page_javascript:
+                      type: boolean
+                    flags.ff_per_page_css:
+                      type: boolean
+                    flags.ff_ent_2504_hsts_for_everyone:
+                      type: boolean
+                    flags.ff_rel_2956_cloudflare_custom_domains:
+                      type: boolean
+                    action:
+                      type: string
+                    value:
+                      type: number
+                    lane:
+                      type: integer
+                    laneName:
+                      type: string
+                    metrics:
+                      type: object
+                      properties:
+                        subscriberEffectCount:
+                          type: integer
+                        changedStoresCount:
+                          type: integer
+                        totalRegisteredStores:
+                          type: integer
+                        storeReducersInvokedCount:
+                          type: integer
+                        selectorsInvokedCount:
+                          type: integer
+                        selectorsChangedCount:
+                          type: integer
+                        enginesInvokedCount:
+                          type: integer
+                        totalRegisteredEngines:
+                          type: integer
+                        rootSubscriptionsInvokedCount:
+                          type: integer
+                        batchSize:
+                          type: integer
+                        batchIndex:
+                          type: integer
+                        totalDispatchDuration:
+                          type: number
+                      required:
+                        - subscriberEffectCount
+                        - changedStoresCount
+                        - totalRegisteredStores
+                        - storeReducersInvokedCount
+                        - selectorsInvokedCount
+                        - selectorsChangedCount
+                        - enginesInvokedCount
+                        - totalRegisteredEngines
+                        - rootSubscriptionsInvokedCount
+                        - batchSize
+                        - batchIndex
+                        - totalDispatchDuration
+                    totalDispatchDuration:
+                      type: number
+                    deferredNotifyMs:
+                      type: number
+                    multiplayerDebugContext:
+                      type: object
+                      properties:
+                        multiplayerState:
+                          type: object
+                          properties:
+                            siteSlug:
+                              type: string
+                            isConnected:
+                              type: boolean
+                            multiplayerInitialized:
+                              type: boolean
+                            isTabHidden:
+                              type: boolean
+                            unexpectedMessageFailureCount:
+                              type: integer
+                            wasPreviouslyConnected:
+                              type: boolean
+                            parserConfig:
+                              type: object
+                              properties:
+                                parser:
+                                  type: string
+                                minCompressLength:
+                                  type: integer
+                              required:
+                                - parser
+                                - minCompressLength
+                            messageQueueHeadPrevId:
+                              type: string
+                            catchupRequestCount:
+                              type: integer
+                            catchupDomOnlyAcceptable:
+                              type: boolean
+                            serverInitiatedCatchupRequestCount:
+                              type: integer
+                            nextMessageId:
+                              type: string
+                              format: uuid
+                            hasBlockingTasks:
+                              type: boolean
+                            backendConnectionStatus:
+                              type: string
+                            initErrorReason:
+                              type: "null"
+                            initErrorStatus:
+                              type: "null"
+                            consecutiveSameBackendReinitCount:
+                              type: integer
+                            isStaleClient:
+                              type: boolean
+                            collaborationHealth:
+                              type: object
+                              properties:
+                                available:
+                                  type: boolean
+                              required:
+                                - available
+                            isSyncEnabled:
+                              type: boolean
+                            syncDisabledTaskTypes:
+                              type: array
+                              items: {}
+                            reloadPluginsOnCatchup:
+                              type: boolean
+                            isUserWaitingForChangesToSave:
+                              type: boolean
+                            trimmedMessageQueue:
+                              type: array
+                              items:
+                                type: object
+                                properties:
+                                  type:
+                                    type: string
+                                  status:
+                                    type: string
+                                  payload:
+                                    type: object
+                                    properties:
+                                      messageId:
+                                        type: string
+                                        format: uuid
+                                      pageId:
+                                        type: string
+                                      operationCounts:
+                                        type: object
+                                        properties:
+                                          styles:
+                                            type: integer
+                                          components:
+                                            type: integer
+                                          ix3:
+                                            type: integer
+                                      localeId:
+                                        type: string
+                                      actionType:
+                                        type: string
+                                    required:
+                                      - messageId
+                                      - pageId
+                                      - operationCounts
+                                  queuedAt:
+                                    type: number
+                                required:
+                                  - type
+                                  - status
+                                  - payload
+                            trimmedEphemeralMessageQueue:
+                              type: array
+                              items: {}
+                            totalMessageQueueCount:
+                              type: integer
+                            messageQueueCountByStatus:
+                              type: object
+                              properties:
+                                remote:
+                                  type: integer
+                                queued:
+                                  type: integer
+                                sent:
+                                  type: integer
+                                accepted:
+                                  type: integer
+                            totalEphemeralMessageQueueCount:
+                              type: integer
+                            concurrentBranchCount:
+                              type: integer
+                          required:
+                            - siteSlug
+                            - isConnected
+                            - multiplayerInitialized
+                            - isTabHidden
+                            - unexpectedMessageFailureCount
+                            - wasPreviouslyConnected
+                            - parserConfig
+                            - messageQueueHeadPrevId
+                            - catchupRequestCount
+                            - catchupDomOnlyAcceptable
+                            - serverInitiatedCatchupRequestCount
+                            - nextMessageId
+                            - hasBlockingTasks
+                            - backendConnectionStatus
+                            - initErrorReason
+                            - initErrorStatus
+                            - consecutiveSameBackendReinitCount
+                            - isStaleClient
+                            - collaborationHealth
+                            - isSyncEnabled
+                            - syncDisabledTaskTypes
+                            - reloadPluginsOnCatchup
+                            - isUserWaitingForChangesToSave
+                            - trimmedMessageQueue
+                            - trimmedEphemeralMessageQueue
+                            - totalMessageQueueCount
+                            - messageQueueCountByStatus
+                            - totalEphemeralMessageQueueCount
+                            - concurrentBranchCount
+                      required:
+                        - multiplayerState
+                    visibility:
+                      type: string
+                    queueDurationMs:
+                      type: number
+                    messageId:
+                      type: string
+                      format: uuid
+                    actionType:
+                      type: string
+                    ackTime:
+                      type: number
+                    messageType:
+                      type: string
+                    payloadSize:
+                      type: integer
+                    minCompressionLength:
+                      type: integer
+                    from:
+                      type: string
+                    fpsData:
+                      type: object
+                      properties:
+                        fps:
+                          type: number
+                        durationMs:
+                          type: number
+                        framesCount:
+                          type: integer
+                      required:
+                        - fps
+                        - durationMs
+                        - framesCount
+                    itemNativeIdPath:
+                      type: array
+                      items:
+                        type: string
+                        format: uuid
+                    type:
+                      type: string
+                    activeRightPanel:
+                      type: string
+                    currentSessionLength:
+                      type: number
+                    styleMirror:
+                      type: boolean
+                    path:
+                      type: string
+                    isRemoteAction:
+                      type: boolean
+                    isSiteBranch:
+                      type: boolean
+                    isOpenCanvas:
+                      type: boolean
+                    didUpdate:
+                      type: boolean
+                    totalMs:
+                      type: integer
+                    measureMs:
+                      type: integer
+                    imageNodeCount:
+                      type: integer
+                    samplePointCount:
+                      type: integer
+                    splitMeasurement:
+                      type: boolean
+                    busyMs:
+                      type: integer
+                    maxChunkMs:
+                      type: integer
+                    chunkCount:
+                      type: integer
+                    pinnedBoundRangeCount:
+                      type: integer
+                    builtinCss:
+                      type: string
+                    siteCss:
+                      type: string
+                    canvasHasSiteCss:
+                      type: boolean
+                    measurableImageCount:
+                      type: integer
+                    unloadedPlaceholderCount:
+                      type: integer
+                    lazyImageCount:
+                      type: integer
+                    flags.ff_cmsauth_3236_ai_field_content_generation_quick_mods:
+                      type: boolean
+                    flags.ff_rich_text_asset_library_picker:
+                      type: boolean
+                    flags.ff_style_ix3_navbar_dropdown_triggers:
+                      type: boolean
+                    flags.ff_style_ix3_hover_multi_timeline:
+                      type: boolean
+                    flags.ff_styl_ix3_scroll_split:
+                      type: boolean
+                    flags.ff_styl_ix3_page_intent_triggers:
+                      type: boolean
+                    flags.ff_styl_ix3_timeline_groups:
+                      type: boolean
+                    flags.ff_ix3_conditions:
+                      type: boolean
+                    flags.ff_ast_665_srcset_size_limits:
+                      type: boolean
+                    flags.ff_apai_2412_compact_variables_list:
+                      type: boolean
+                    keyCombination:
+                      type: string
+                    keyboardShortcutLabel:
+                      type: string
+                    flags.ff_devpl_3260_suggested_apps_for_forms:
+                      type: boolean
+                    editType:
+                      type: string
+                    flags.ff_styl_2356_ix3_custom_properties:
+                      type: boolean
+                    siteSlug:
+                      type: string
+                    userId:
+                      type: string
+                    betaFeatures:
+                      type: array
+                      items:
+                        type: string
+                    page:
+                      type: string
+                    selectedNode:
+                      type: string
+                    selectedNodeStyles:
+                      type: string
+                    activeAppId:
+                      type: "null"
+                    currentUserType:
+                      type: string
+                    currentWorkflow:
+                      type: string
+                    currentSiteMode:
+                      type: string
+                    currentBranchMode:
+                      type: string
+                    currentLocaleType:
+                      type: string
+                    currentOptimizationMode:
+                      type: string
+                    team:
+                      type: string
+                    ticket:
+                      type: string
+                      format: uri
+                    currentValue:
+                      type: object
+                      properties:
+                        value:
+                          type: string
+                        unit:
+                          type: "null"
+                      required:
+                        - value
+                        - unit
+                    placeholder:
+                      type: object
+                      properties:
+                        value:
+                          type: integer
+                        unit:
+                          type: string
+                      required:
+                        - value
+                        - unit
+                    unit:
+                      type: "null"
+                    units:
+                      type: array
+                      items:
+                        type: object
+                        properties:
+                          unit:
+                            type: string
+                          range:
+                            type: object
+                            properties:
+                              step:
+                                type: integer
+                              max:
+                                type: integer
+                              min:
+                                type: integer
+                            required:
+                              - step
+                              - max
+                              - min
+                          menuName:
+                            type: string
+                          buttonName:
+                            type: string
+                        required:
+                          - unit
+                          - range
+                          - menuName
+                          - buttonName
+                    error:
+                      type: object
+                      properties: {}
+                  required:
+                    - siteId
+                    - siteKind
+                    - prefersColorScheme
+                    - multiplayerConnectionAttempted
+                    - workspaceId
+                    - canvasType
+                    - staticPageCount
+                    - userComponentsCount
+                    - isEnterprise
+                    - staticPageCountTag
+                    - assetsCount
+                    - flags.ff_ast_89_lazy_load_assets
+                    - flags.ff_collab_5170_realtime
+                    - flags.ff_apai_169_copilot
+                    - flags.ff_styl_571_import_from_link
+                    - flags.ff_imize_integration
+                    - flags.ff_styl_ix3_site_branches
+                    - flags.ff_grow_4750_ai_assistant
+                    - flags.ff_aio_227_agent_instructions
+                    - flags.ff_aeo_1193_ai_workflows_m1
+                    - flags.ff_devpl_3664_ai_workflows_ui
+                    - flags.ff_299_plugin_store_conversion
+                    - flags.ff_devpl_3896_app_modes_build_mode
+                    - flags.ff_lif_321_aisb_v2
+                    - flags.ff_cam_26_campaigns
+                    - flags.ff_cam_585_expose_navigator_panel_in_campaigns
+                    - flags.ff_cam_358_internal_campaigns_authoring
+                    - flags.ff_cam_campaign_build_mode_static_editing
+                    - flags.ff_ds_895_designer_light_mode
+                    - flags.ff_ds_3759_global_interface_settings
+                    - flags.ff_shsvs_6249_feature_config_dashboard
+                    - flags.ff_work_2011_multi_user_branching
+                    - flags.ff_wrkf_3428_site_branches
+                    - flags.ff_library_orphaned_content_recovery
+                    - flags.ff_wrkf_4991_prevent_creating_page_branches
+                    - flags.ff_host_588_private_hosting_deploy
+                    - flags.ff_host_586_private_hosting_internal
+                    - flags.ff_desux_8790_multi_select
+                    - flags.ff_cmsauth_4573_dm_canvas_integration
+                    - flags.ff_cont_7043_cms_branch_rich_text_components
+                    - flags.ff_cont_6022_shared_library_components_in_rt
+                    - flags.ff_aeo_112_cms_indexing_bulk_actions
+                    - flags.ff_dsys_7107_popovers
+                    - flags.ff_wfa_2502_analyze_enterprise_integrations
+                    - flags.ff_op_1532_redirect_tests
+                    - flags.ff_op_1740_locale_audience
+                    - flags.ff_op_1535_ai_optimize_playbooks
+                    - flags.ff_op_724_delete_optimization_wrappers
+                    - flags.ff_op_1979_ai_assistant_variations_components
+                    - flags.ff_op_2270_ab_relaunching
+                    - flags.ff_local_1109_corruption_recovery
+                    - flags.ff_local_1111_audit_panel_ui
+                    - flags.ff_prequel_op_3210_data_out
+                    - flags.ff_aeo_251_content_authoring
+                    - flags.ff_aeo_103_analytics_no_entitlements
+                    - flags.ff_aeo_361_site_audit_localization
+                    - flags.ff_aeo_1563_agent_instructions_for_content_recommendations
+                    - flags.ff_aeo_1325_recommendation_feedback
+                    - flags.ff_aeo_24_centralized_control_center
+                    - flags.ff_aeo_64_aeo_measurement
+                    - flags.ff_dsys_7058_memory_crash_observability
+                    - flags.ff_dperf_798_flux_detailed_metrics
+                    - flags.ff_cont_7020_cms_slow_save_measurement
+                    - flags.ff_ext_2118_local_code_library_dev
+                    - flags.ff_local_2217_translation_usage_meter
+                    - flags.ff_canv_2708_site_performance_panel_in_designer
+                    - flags.ff_designer_fast_copy
+                    - flags.ff_ext_2212_aicc_metadata_edits
+                    - flags.ff_loc_3255_bound_prop_translate_reset
+                    - flags.ff_des_8305_component_default_data_reads
+                    - flags.ff_element_styles
+                    - flags.ff_ext_851_combined_aia_filesystem
+                    - flags.ff_ext_162_aia_dock_resize
+                    - flags.ff_dsys_7102_ix2_orphaned_class_cleanup
+                    - flags.ff_apai_3017_aia_panel_relocation
+                    - flags.ff_styl_2185_styles_panel_for_vibe_code_components
+                    - flags.ff_grow_5249_docked_modal
+                    - flags.ff_grow_4795_section_fragments
+                    - flags.ff_ext_1203_code_functions
+                    - flags.ff_ext_1962_source_file_gc
+                    - flags.ff_pymt_5119_checkout_in_designer
+                    - flags.ff_aia_448_trigger_aia_post_aisb
+                    - flags.ff_wfa_2277_campaigns_salesforce_integration
+                    - flags.ff_struct_2896_library_push_updates
+                    - flags.ff_struct_2133_component_canvas
+                    - flags.ff_work_1339_single_page_publishing
+                    - flags.ff_col_7036_legacy_editor_migration_ftu
+                    - flags.ff_pymt_5955_sp_client_ai_credit_usage
+                    - flags.ff_rea_61_realtime_agent_presence
+                    - flags.ff_wfa_1869_analyze_demo_mode
+                    - flags.ff_designer_omit_hidden_elements
+                    - flags.ff_wrkf_3665_designer_publish_favicon_status
+                    - flags.ff_flag_test
+                    - flags.ff_wfa_1862_analyze_compete_growth_ipn
+                    - flags.ff_lif_320_aisb_add_cms
+                    - flags.ff_apai_3258_move_app_gen
+                    - flags.ff_cont_6939_cms_collection_performance_improvements
+                    - flags.ff_col_7018_ipn_seat_nudge_pages_milestone
+                    - flags.work_1938_spp_draft_publish
+                    - flags.ff_styl_2206_workbench_resolver
+                    - flags.ff_apai_2831_vibe_component_element_selection
+                    - flags.ff_ext_2328_aicc_component_templates
+                    - flags.ff_des_7508_share_with_libraries_installed
+                    - flags.ff_lif_316_apps_panel_notification_dot
+                    - flags.ff_grow_3209_growth_ai_help_jun_v1
+                    - flags.ff_new_style_selector_ui
+                    - flags.ff_variable_overrides
+                    - flags.ff_wfa_1934_audience_filtering
+                    - flags.ff_on_canvas_sizing_controls
+                    - flags.ff_cont_6632_cms_item_creation_across_locales
+                    - flags.ff_work_1952_disable_site_backup_submission
+                    - flags.ff_loc_881_hide_component_localization_overlay
+                    - flags.ff_shsvs_7908_connect_to_sprig
+                    - flags.ff_cam_2229_campaigns_onboarding
+                    - flags.ff_wfa_2259_campaigns_analytics_agent
+                    - flags.ff_ds_1682_design_system_inspector
+                    - flags.ff_shsvs_8011_ipn_slot_mechanism
+                    - flags.ff_local_804_upsell_dialog
+                    - flags.ff_sub_440_ent_self_prov_site_settings_tab
+                    - flags.ff_apai_2787_vcc_screenshot
+                    - flags.ff_ext_796_aicc_cms_picker
+                    - flags.ff_code_aicc_clarification
+                    - flags.ff_apai_3365_code_components_text_editing
+                    - flags.ff_ext_965_vcc_instant_text_apply
+                    - flags.ff_ext_1732_vcc_instant_apply_requires_confirm
+                    - flags.ff_ext_1219_vcc_instant_style_apply
+                    - flags.ff_ext_870_autojump_to_relevant_line_in_code
+                    - flags.ff_cont_5981_apollo_batch_tuning
+                    - flags.ff_local_815_log_localization_changes
+                    - flags.ff_desux_7544_safari_drag_and_drop_canvas_logic
+                    - flags.ff_loc_2964_localized_date_formats
+                    - flags.ff_des_8161_incremental_css_rule_map
+                    - flags.ff_shsvs_session_replay_recording_enabled
+                    - flags.ff_shsvs_session_replay_eligible_flags
+                    - flags.ff_canv_2799_responsive_image_styles
+                    - flags.ff_canv_2799_split_measurement
+                    - flags.ff_desux_7544_chrome_drag_and_drop_canvas_logic
+                    - flags.ff_ext_1889_vcc_repeated_element_selection
+                    - flags.ff_ext_2393_vcc_cross_state_style_cascade
+                    - flags.ff_ext_2373_ai_assistant_agent_presence
+                    - flags.ff_grow_4252_aisg_webflow_library_scripts
+                    - flags.ff_core_1983_cloudflare_migration
+                    - flags.ff_core_2419_block_publishing_proxy_ssl_dns
+                    - flags.ff_wrkf_3663_persist_publish_selection
+                    - flags.ff_dp_drop_anonymous_segment_events
+                    - multiplayerConnectionSucceeded
+                    - flags.ff_dsys_4702_component_slot_defaults
+                    - flags.ff_grow_4084_align_tag
+                    - flags.ff_styl_2313_typography_more_options_redesign
+                    - flags.ff_ds_7396_designer_font_picker_installed_only
+                    - flags.ff_aicc_visual_editing_states
+                    - flags.ff_desux_9969_navigator_refactor
+                    - flags.ff_des_7579_navigator_dnd_perf
+                    - flags.op_2313_graduation_flows_release_5
+                    - flags.ff_cmsext_956_cms_selective_publishing
+                    - flags.ff_wfa_1789_growth_on_publish
+                    - flags.ff_per_page_javascript
+                    - flags.ff_per_page_css
+                    - flags.ff_ent_2504_hsts_for_everyone
+                    - flags.ff_rel_2956_cloudflare_custom_domains
+                usr:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                  required:
+                    - id
+                display:
+                  type: object
+                  properties:
+                    viewport:
+                      type: object
+                      properties:
+                        width:
+                          type: integer
+                        height:
+                          type: integer
+                      required:
+                        - width
+                        - height
+                    scroll:
+                      type: object
+                      properties:
+                        max_depth:
+                          type: integer
+                        max_depth_scroll_top:
+                          type: integer
+                        max_scroll_height:
+                          type: integer
+                        max_scroll_height_time:
+                          type: integer
+                      required:
+                        - max_depth
+                        - max_depth_scroll_top
+                        - max_scroll_height
+                        - max_scroll_height_time
+                  required:
+                    - viewport
+                service:
+                  type: string
+                version:
+                  type: string
+                resource:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      format: uuid
+                    duration:
+                      type: integer
+                    type:
+                      type: string
+                    method:
+                      type: string
+                    status_code:
+                      type: integer
+                    url:
+                      type: string
+                      format: uri
+                    protocol:
+                      type: string
+                    delivery_type:
+                      type: string
+                    response:
+                      type: object
+                      properties:
+                        headers:
+                          type: object
+                          properties:
+                            content-type:
+                              type: string
+                          required:
+                            - content-type
+                      required:
+                        - headers
+                    render_blocking_status:
+                      type: string
+                    size:
+                      type: integer
+                    encoded_body_size:
+                      type: integer
+                    decoded_body_size:
+                      type: integer
+                    transfer_size:
+                      type: integer
+                    download:
+                      type: object
+                      properties:
+                        duration:
+                          type: integer
+                        start:
+                          type: integer
+                      required:
+                        - duration
+                        - start
+                    first_byte:
+                      type: object
+                      properties:
+                        duration:
+                          type: integer
+                        start:
+                          type: integer
+                      required:
+                        - duration
+                        - start
+                    connect:
+                      type: object
+                      properties:
+                        duration:
+                          type: integer
+                        start:
+                          type: integer
+                      required:
+                        - duration
+                        - start
+                    ssl:
+                      type: object
+                      properties:
+                        duration:
+                          type: integer
+                        start:
+                          type: integer
+                      required:
+                        - duration
+                        - start
+                    dns:
+                      type: object
+                      properties:
+                        duration:
+                          type: integer
+                        start:
+                          type: integer
+                      required:
+                        - duration
+                        - start
+                  required:
+                    - id
+                    - duration
+                    - type
+                    - url
+                ddtags:
+                  type: string
+                feature_flags:
+                  type: object
+                  properties:
+                    ff_ast_89_lazy_load_assets:
+                      type: boolean
+                    ff_collab_5170_realtime:
+                      type: boolean
+                    ff_apai_169_copilot:
+                      type: boolean
+                    ff_styl_571_import_from_link:
+                      type: boolean
+                    ff_imize_integration:
+                      type: boolean
+                    ff_styl_ix3_site_branches:
+                      type: boolean
+                    ff_grow_4750_ai_assistant:
+                      type: boolean
+                    ff_aio_227_agent_instructions:
+                      type: boolean
+                    ff_aeo_1193_ai_workflows_m1:
+                      type: boolean
+                    ff_devpl_3664_ai_workflows_ui:
+                      type: boolean
+                    ff_299_plugin_store_conversion:
+                      type: boolean
+                    ff_devpl_3896_app_modes_build_mode:
+                      type: boolean
+                    ff_lif_321_aisb_v2:
+                      type: boolean
+                    ff_cam_26_campaigns:
+                      type: boolean
+                    ff_cam_585_expose_navigator_panel_in_campaigns:
+                      type: boolean
+                    ff_cam_358_internal_campaigns_authoring:
+                      type: boolean
+                    ff_cam_campaign_build_mode_static_editing:
+                      type: boolean
+                    ff_ds_895_designer_light_mode:
+                      type: boolean
+                    ff_ds_3759_global_interface_settings:
+                      type: boolean
+                    ff_shsvs_6249_feature_config_dashboard:
+                      type: boolean
+                    ff_work_2011_multi_user_branching:
+                      type: boolean
+                    ff_wrkf_3428_site_branches:
+                      type: boolean
+                    ff_library_orphaned_content_recovery:
+                      type: boolean
+                    ff_wrkf_4991_prevent_creating_page_branches:
+                      type: boolean
+                    ff_host_588_private_hosting_deploy:
+                      type: boolean
+                    ff_host_586_private_hosting_internal:
+                      type: boolean
+                    ff_desux_8790_multi_select:
+                      type: boolean
+                    ff_cmsauth_4573_dm_canvas_integration:
+                      type: boolean
+                    ff_cont_7043_cms_branch_rich_text_components:
+                      type: boolean
+                    ff_cont_6022_shared_library_components_in_rt:
+                      type: boolean
+                    ff_aeo_112_cms_indexing_bulk_actions:
+                      type: boolean
+                    ff_dsys_7107_popovers:
+                      type: boolean
+                    ff_wfa_2502_analyze_enterprise_integrations:
+                      type: boolean
+                    ff_op_1532_redirect_tests:
+                      type: boolean
+                    ff_op_1740_locale_audience:
+                      type: boolean
+                    ff_op_1535_ai_optimize_playbooks:
+                      type: boolean
+                    ff_op_724_delete_optimization_wrappers:
+                      type: boolean
+                    ff_op_1979_ai_assistant_variations_components:
+                      type: boolean
+                    ff_op_2270_ab_relaunching:
+                      type: boolean
+                    ff_local_1109_corruption_recovery:
+                      type: boolean
+                    ff_local_1111_audit_panel_ui:
+                      type: boolean
+                    ff_prequel_op_3210_data_out:
+                      type: boolean
+                    ff_aeo_251_content_authoring:
+                      type: boolean
+                    ff_aeo_103_analytics_no_entitlements:
+                      type: boolean
+                    ff_aeo_361_site_audit_localization:
+                      type: boolean
+                    ff_aeo_1563_agent_instructions_for_content_recommendations:
+                      type: boolean
+                    ff_aeo_1325_recommendation_feedback:
+                      type: boolean
+                    ff_aeo_24_centralized_control_center:
+                      type: boolean
+                    ff_aeo_64_aeo_measurement:
+                      type: boolean
+                    ff_dsys_7058_memory_crash_observability:
+                      type: boolean
+                    ff_dperf_798_flux_detailed_metrics:
+                      type: boolean
+                    ff_cont_7020_cms_slow_save_measurement:
+                      type: boolean
+                    ff_ext_2118_local_code_library_dev:
+                      type: boolean
+                    ff_local_2217_translation_usage_meter:
+                      type: boolean
+                    ff_canv_2708_site_performance_panel_in_designer:
+                      type: boolean
+                    ff_designer_fast_copy:
+                      type: boolean
+                    ff_ext_2212_aicc_metadata_edits:
+                      type: boolean
+                    ff_loc_3255_bound_prop_translate_reset:
+                      type: boolean
+                    ff_des_8305_component_default_data_reads:
+                      type: boolean
+                    ff_element_styles:
+                      type: boolean
+                    ff_ext_851_combined_aia_filesystem:
+                      type: boolean
+                    ff_ext_162_aia_dock_resize:
+                      type: boolean
+                    ff_dsys_7102_ix2_orphaned_class_cleanup:
+                      type: boolean
+                    ff_apai_3017_aia_panel_relocation:
+                      type: boolean
+                    ff_styl_2185_styles_panel_for_vibe_code_components:
+                      type: boolean
+                    ff_grow_5249_docked_modal:
+                      type: boolean
+                    ff_grow_4795_section_fragments:
+                      type: boolean
+                    ff_ext_1203_code_functions:
+                      type: boolean
+                    ff_ext_1962_source_file_gc:
+                      type: boolean
+                    ff_pymt_5119_checkout_in_designer:
+                      type: boolean
+                    ff_aia_448_trigger_aia_post_aisb:
+                      type: boolean
+                    ff_wfa_2277_campaigns_salesforce_integration:
+                      type: boolean
+                    ff_struct_2896_library_push_updates:
+                      type: boolean
+                    ff_struct_2133_component_canvas:
+                      type: boolean
+                    ff_work_1339_single_page_publishing:
+                      type: boolean
+                    ff_col_7036_legacy_editor_migration_ftu:
+                      type: boolean
+                    ff_pymt_5955_sp_client_ai_credit_usage:
+                      type: boolean
+                    ff_rea_61_realtime_agent_presence:
+                      type: boolean
+                    ff_wfa_1869_analyze_demo_mode:
+                      type: boolean
+                    ff_designer_omit_hidden_elements:
+                      type: boolean
+                    ff_wrkf_3665_designer_publish_favicon_status:
+                      type: boolean
+                    ff_flag_test:
+                      type: boolean
+                    ff_wfa_1862_analyze_compete_growth_ipn:
+                      type: boolean
+                    ff_lif_320_aisb_add_cms:
+                      type: boolean
+                    ff_apai_3258_move_app_gen:
+                      type: boolean
+                    ff_cont_6939_cms_collection_performance_improvements:
+                      type: boolean
+                    ff_col_7018_ipn_seat_nudge_pages_milestone:
+                      type: boolean
+                    work_1938_spp_draft_publish:
+                      type: boolean
+                    ff_styl_2206_workbench_resolver:
+                      type: boolean
+                    ff_apai_2831_vibe_component_element_selection:
+                      type: boolean
+                    ff_ext_2328_aicc_component_templates:
+                      type: boolean
+                    ff_des_7508_share_with_libraries_installed:
+                      type: boolean
+                    ff_lif_316_apps_panel_notification_dot:
+                      type: boolean
+                    ff_grow_3209_growth_ai_help_jun_v1:
+                      type: boolean
+                    ff_new_style_selector_ui:
+                      type: boolean
+                    ff_variable_overrides:
+                      type: boolean
+                    ff_wfa_1934_audience_filtering:
+                      type: boolean
+                    ff_on_canvas_sizing_controls:
+                      type: boolean
+                    ff_cont_6632_cms_item_creation_across_locales:
+                      type: boolean
+                    ff_work_1952_disable_site_backup_submission:
+                      type: boolean
+                    ff_loc_881_hide_component_localization_overlay:
+                      type: boolean
+                    ff_shsvs_7908_connect_to_sprig:
+                      type: boolean
+                    ff_cam_2229_campaigns_onboarding:
+                      type: boolean
+                    ff_wfa_2259_campaigns_analytics_agent:
+                      type: boolean
+                    ff_ds_1682_design_system_inspector:
+                      type: boolean
+                    ff_shsvs_8011_ipn_slot_mechanism:
+                      type: boolean
+                    ff_local_804_upsell_dialog:
+                      type: boolean
+                    ff_sub_440_ent_self_prov_site_settings_tab:
+                      type: boolean
+                    ff_apai_2787_vcc_screenshot:
+                      type: boolean
+                    ff_ext_796_aicc_cms_picker:
+                      type: boolean
+                    ff_code_aicc_clarification:
+                      type: boolean
+                    ff_apai_3365_code_components_text_editing:
+                      type: boolean
+                    ff_ext_965_vcc_instant_text_apply:
+                      type: boolean
+                    ff_ext_1732_vcc_instant_apply_requires_confirm:
+                      type: boolean
+                    ff_ext_1219_vcc_instant_style_apply:
+                      type: boolean
+                    ff_ext_870_autojump_to_relevant_line_in_code:
+                      type: boolean
+                    ff_cont_5981_apollo_batch_tuning:
+                      type: boolean
+                    ff_local_815_log_localization_changes:
+                      type: boolean
+                    ff_desux_7544_safari_drag_and_drop_canvas_logic:
+                      type: boolean
+                    ff_loc_2964_localized_date_formats:
+                      type: boolean
+                    ff_des_8161_incremental_css_rule_map:
+                      type: boolean
+                    ff_shsvs_session_replay_recording_enabled:
+                      type: boolean
+                    ff_shsvs_session_replay_eligible_flags:
+                      type: boolean
+                    ff_canv_2799_responsive_image_styles:
+                      type: boolean
+                    ff_canv_2799_split_measurement:
+                      type: boolean
+                    ff_desux_7544_chrome_drag_and_drop_canvas_logic:
+                      type: boolean
+                    ff_ext_1889_vcc_repeated_element_selection:
+                      type: boolean
+                    ff_ext_2393_vcc_cross_state_style_cascade:
+                      type: boolean
+                    ff_ext_2373_ai_assistant_agent_presence:
+                      type: boolean
+                    ff_grow_4252_aisg_webflow_library_scripts:
+                      type: boolean
+                    ff_core_1983_cloudflare_migration:
+                      type: boolean
+                    ff_core_2419_block_publishing_proxy_ssl_dns:
+                      type: boolean
+                    ff_wrkf_3663_persist_publish_selection:
+                      type: boolean
+                    ff_dp_drop_anonymous_segment_events:
+                      type: boolean
+                    ff_dsys_4702_component_slot_defaults:
+                      type: boolean
+                    ff_grow_4084_align_tag:
+                      type: boolean
+                    ff_styl_2313_typography_more_options_redesign:
+                      type: boolean
+                    ff_ds_7396_designer_font_picker_installed_only:
+                      type: boolean
+                    ff_aicc_visual_editing_states:
+                      type: boolean
+                    ff_desux_9969_navigator_refactor:
+                      type: boolean
+                    ff_des_7579_navigator_dnd_perf:
+                      type: boolean
+                    op_2313_graduation_flows_release_5:
+                      type: boolean
+                    ff_cmsext_956_cms_selective_publishing:
+                      type: boolean
+                    ff_wfa_1789_growth_on_publish:
+                      type: boolean
+                    ff_per_page_javascript:
+                      type: boolean
+                    ff_per_page_css:
+                      type: boolean
+                    ff_ent_2504_hsts_for_everyone:
+                      type: boolean
+                    ff_rel_2956_cloudflare_custom_domains:
+                      type: boolean
+                    ff_cmsauth_3236_ai_field_content_generation_quick_mods:
+                      type: boolean
+                    ff_rich_text_asset_library_picker:
+                      type: boolean
+                    ff_style_ix3_navbar_dropdown_triggers:
+                      type: boolean
+                    ff_style_ix3_hover_multi_timeline:
+                      type: boolean
+                    ff_styl_ix3_scroll_split:
+                      type: boolean
+                    ff_styl_ix3_page_intent_triggers:
+                      type: boolean
+                    ff_styl_ix3_timeline_groups:
+                      type: boolean
+                    ff_ix3_conditions:
+                      type: boolean
+                    ff_ast_665_srcset_size_limits:
+                      type: boolean
+                    ff_apai_2412_compact_variables_list:
+                      type: boolean
+                    ff_devpl_3260_suggested_apps_for_forms:
+                      type: boolean
+                    ff_styl_2356_ix3_custom_properties:
+                      type: boolean
+                  required:
+                    - ff_ast_89_lazy_load_assets
+                    - ff_collab_5170_realtime
+                    - ff_apai_169_copilot
+                    - ff_styl_571_import_from_link
+                    - ff_imize_integration
+                    - ff_styl_ix3_site_branches
+                    - ff_grow_4750_ai_assistant
+                    - ff_aio_227_agent_instructions
+                    - ff_aeo_1193_ai_workflows_m1
+                    - ff_devpl_3664_ai_workflows_ui
+                    - ff_299_plugin_store_conversion
+                    - ff_devpl_3896_app_modes_build_mode
+                    - ff_lif_321_aisb_v2
+                    - ff_cam_26_campaigns
+                    - ff_cam_585_expose_navigator_panel_in_campaigns
+                    - ff_cam_358_internal_campaigns_authoring
+                    - ff_cam_campaign_build_mode_static_editing
+                    - ff_ds_895_designer_light_mode
+                    - ff_ds_3759_global_interface_settings
+                    - ff_shsvs_6249_feature_config_dashboard
+                    - ff_work_2011_multi_user_branching
+                    - ff_wrkf_3428_site_branches
+                    - ff_library_orphaned_content_recovery
+                    - ff_wrkf_4991_prevent_creating_page_branches
+                    - ff_host_588_private_hosting_deploy
+                    - ff_host_586_private_hosting_internal
+                    - ff_desux_8790_multi_select
+                    - ff_cmsauth_4573_dm_canvas_integration
+                    - ff_cont_7043_cms_branch_rich_text_components
+                    - ff_cont_6022_shared_library_components_in_rt
+                    - ff_aeo_112_cms_indexing_bulk_actions
+                    - ff_dsys_7107_popovers
+                    - ff_wfa_2502_analyze_enterprise_integrations
+                    - ff_op_1532_redirect_tests
+                    - ff_op_1740_locale_audience
+                    - ff_op_1535_ai_optimize_playbooks
+                    - ff_op_724_delete_optimization_wrappers
+                    - ff_op_1979_ai_assistant_variations_components
+                    - ff_op_2270_ab_relaunching
+                    - ff_local_1109_corruption_recovery
+                    - ff_local_1111_audit_panel_ui
+                    - ff_prequel_op_3210_data_out
+                    - ff_aeo_251_content_authoring
+                    - ff_aeo_103_analytics_no_entitlements
+                    - ff_aeo_361_site_audit_localization
+                    - ff_aeo_1563_agent_instructions_for_content_recommendations
+                    - ff_aeo_1325_recommendation_feedback
+                    - ff_aeo_24_centralized_control_center
+                    - ff_aeo_64_aeo_measurement
+                    - ff_dsys_7058_memory_crash_observability
+                    - ff_dperf_798_flux_detailed_metrics
+                    - ff_cont_7020_cms_slow_save_measurement
+                    - ff_ext_2118_local_code_library_dev
+                    - ff_local_2217_translation_usage_meter
+                    - ff_canv_2708_site_performance_panel_in_designer
+                    - ff_designer_fast_copy
+                    - ff_ext_2212_aicc_metadata_edits
+                    - ff_loc_3255_bound_prop_translate_reset
+                    - ff_des_8305_component_default_data_reads
+                    - ff_element_styles
+                    - ff_ext_851_combined_aia_filesystem
+                    - ff_ext_162_aia_dock_resize
+                    - ff_dsys_7102_ix2_orphaned_class_cleanup
+                    - ff_apai_3017_aia_panel_relocation
+                    - ff_styl_2185_styles_panel_for_vibe_code_components
+                    - ff_grow_5249_docked_modal
+                    - ff_grow_4795_section_fragments
+                    - ff_ext_1203_code_functions
+                    - ff_ext_1962_source_file_gc
+                    - ff_pymt_5119_checkout_in_designer
+                    - ff_aia_448_trigger_aia_post_aisb
+                    - ff_wfa_2277_campaigns_salesforce_integration
+                    - ff_struct_2896_library_push_updates
+                    - ff_struct_2133_component_canvas
+                    - ff_work_1339_single_page_publishing
+                    - ff_col_7036_legacy_editor_migration_ftu
+                    - ff_pymt_5955_sp_client_ai_credit_usage
+                    - ff_rea_61_realtime_agent_presence
+                    - ff_wfa_1869_analyze_demo_mode
+                    - ff_designer_omit_hidden_elements
+                    - ff_wrkf_3665_designer_publish_favicon_status
+                    - ff_flag_test
+                    - ff_wfa_1862_analyze_compete_growth_ipn
+                    - ff_lif_320_aisb_add_cms
+                    - ff_apai_3258_move_app_gen
+                    - ff_cont_6939_cms_collection_performance_improvements
+                    - ff_col_7018_ipn_seat_nudge_pages_milestone
+                    - work_1938_spp_draft_publish
+                    - ff_styl_2206_workbench_resolver
+                    - ff_apai_2831_vibe_component_element_selection
+                    - ff_ext_2328_aicc_component_templates
+                    - ff_des_7508_share_with_libraries_installed
+                    - ff_lif_316_apps_panel_notification_dot
+                    - ff_grow_3209_growth_ai_help_jun_v1
+                    - ff_new_style_selector_ui
+                    - ff_variable_overrides
+                    - ff_wfa_1934_audience_filtering
+                    - ff_on_canvas_sizing_controls
+                    - ff_cont_6632_cms_item_creation_across_locales
+                    - ff_work_1952_disable_site_backup_submission
+                    - ff_loc_881_hide_component_localization_overlay
+                    - ff_shsvs_7908_connect_to_sprig
+                    - ff_cam_2229_campaigns_onboarding
+                    - ff_wfa_2259_campaigns_analytics_agent
+                    - ff_ds_1682_design_system_inspector
+                    - ff_shsvs_8011_ipn_slot_mechanism
+                    - ff_local_804_upsell_dialog
+                    - ff_sub_440_ent_self_prov_site_settings_tab
+                    - ff_apai_2787_vcc_screenshot
+                    - ff_ext_796_aicc_cms_picker
+                    - ff_code_aicc_clarification
+                    - ff_apai_3365_code_components_text_editing
+                    - ff_ext_965_vcc_instant_text_apply
+                    - ff_ext_1732_vcc_instant_apply_requires_confirm
+                    - ff_ext_1219_vcc_instant_style_apply
+                    - ff_ext_870_autojump_to_relevant_line_in_code
+                    - ff_cont_5981_apollo_batch_tuning
+                    - ff_local_815_log_localization_changes
+                    - ff_desux_7544_safari_drag_and_drop_canvas_logic
+                    - ff_loc_2964_localized_date_formats
+                    - ff_des_8161_incremental_css_rule_map
+                    - ff_shsvs_session_replay_recording_enabled
+                    - ff_shsvs_session_replay_eligible_flags
+                    - ff_canv_2799_responsive_image_styles
+                    - ff_canv_2799_split_measurement
+                    - ff_desux_7544_chrome_drag_and_drop_canvas_logic
+                    - ff_ext_1889_vcc_repeated_element_selection
+                    - ff_ext_2393_vcc_cross_state_style_cascade
+                    - ff_ext_2373_ai_assistant_agent_presence
+                    - ff_grow_4252_aisg_webflow_library_scripts
+                    - ff_core_1983_cloudflare_migration
+                    - ff_core_2419_block_publishing_proxy_ssl_dns
+                    - ff_wrkf_3663_persist_publish_selection
+                    - ff_dp_drop_anonymous_segment_events
+                    - ff_dsys_4702_component_slot_defaults
+                    - ff_grow_4084_align_tag
+                    - ff_styl_2313_typography_more_options_redesign
+                    - ff_ds_7396_designer_font_picker_installed_only
+                    - ff_aicc_visual_editing_states
+                    - ff_desux_9969_navigator_refactor
+                    - ff_des_7579_navigator_dnd_perf
+                    - op_2313_graduation_flows_release_5
+                    - ff_cmsext_956_cms_selective_publishing
+                    - ff_wfa_1789_growth_on_publish
+                    - ff_per_page_javascript
+                    - ff_per_page_css
+                    - ff_ent_2504_hsts_for_everyone
+                    - ff_rel_2956_cloudflare_custom_domains
+                privacy:
+                  type: object
+                  properties:
+                    replay_level:
+                      type: string
+                  required:
+                    - replay_level
+                device:
+                  type: object
+                  properties:
+                    locale:
+                      type: string
+                    locales:
+                      type: array
+                      items:
+                        type: string
+                    time_zone:
+                      type: string
+                  required:
+                    - locale
+                    - locales
+                    - time_zone
+                action:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      format: uuid
+                    target:
+                      type: object
+                      properties:
+                        name:
+                          type: string
+                      required:
+                        - name
+                    type:
+                      type: string
+                    frustration:
+                      type: object
+                      properties:
+                        type:
+                          type: array
+                          items:
+                            type: string
+                      required:
+                        - type
+                    loading_time:
+                      type: integer
+                    error:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                    long_task:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                    resource:
+                      type: object
+                      properties:
+                        count:
+                          type: integer
+                      required:
+                        - count
+                  required:
+                    - id
+                long_task:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      format: uuid
+                    entry_type:
+                      type: string
+                    duration:
+                      type: integer
+                    blocking_duration:
+                      type: integer
+                    first_ui_event_timestamp:
+                      type: integer
+                    render_start:
+                      type: integer
+                    style_and_layout_start:
+                      type: integer
+                    start_time:
+                      type: integer
+                    scripts:
+                      type: array
+                      items:
+                        type: object
+                        properties:
+                          duration:
+                            type: integer
+                          pause_duration:
+                            type: integer
+                          forced_style_and_layout_duration:
+                            type: integer
+                          start_time:
+                            type: integer
+                          execution_start:
+                            type: integer
+                          source_url:
+                            type: string
+                            format: uri
+                          source_function_name:
+                            type: string
+                          source_char_position:
+                            type: integer
+                          invoker:
+                            type: string
+                          invoker_type:
+                            type: string
+                          window_attribution:
+                            type: string
+                        required:
+                          - duration
+                          - pause_duration
+                          - forced_style_and_layout_duration
+                          - start_time
+                          - execution_start
+                          - source_url
+                          - source_function_name
+                          - source_char_position
+                          - invoker
+                          - invoker_type
+                          - window_attribution
+                  required:
+                    - id
+                    - entry_type
+                    - duration
+                    - blocking_duration
+                    - first_ui_event_timestamp
+                    - render_start
+                    - style_and_layout_start
+                    - start_time
+                    - scripts
+                error:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      format: uuid
+                    message:
+                      type: string
+                    source:
+                      type: string
+                    stack:
+                      type: string
+                    handling_stack:
+                      type: string
+                    type:
+                      type: string
+                    handling:
+                      type: string
+                    source_type:
+                      type: string
+                  required:
+                    - id
+                    - message
+                    - source
+                    - stack
+                    - handling_stack
+                    - type
+                    - handling
+                    - source_type
+              required:
+                - type
+                - _dd
+                - application
+                - date
+                - source
+                - view
+                - session
+                - connectivity
+                - context
+                - usr
+                - display
+                - service
+                - version
+                - ddtags
+      responses:
+        "202":
+          description: Observed HTTP 202 response (1404 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  request_id:
+                    type: string
+                    format: uuid
+                required:
+                  - request_id
+  /v1/rgstr:
+    post:
+      operationId: post_v1_rgstr
+      summary: POST /v1/rgstr (29 recorded call(s))
+      parameters:
+        - name: k
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: st
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: sv
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: t
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: sid
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: ec
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: gz
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "202":
+          description: Observed HTTP 202 response (29 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                required:
+                  - success
+  /api/user/designer-active-time:
+    put:
+      operationId: put_api_user_designer_active_time
+      summary: PUT /api/user/designer-active-time (21 recorded call(s))
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                activeTime:
+                  type: integer
+              required:
+                - activeTime
+      responses:
+        "200":
+          description: Observed HTTP 200 response (21 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                required:
+                  - success
+  /b:
+    post:
+      operationId: post_b
+      summary: POST /b (4 recorded call(s))
+      responses:
+        "200":
+          description: Observed HTTP 200 response (0 sample(s))
+  /api/sites/bilals-dynamite-site-223c81/uistate:
+    put:
+      operationId: put_api_sites_bilals_dynamite_site_223c81_uistate
+      summary: PUT /api/sites/bilals-dynamite-site-223c81/uistate (5 recorded call(s))
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                canvasUISettings:
+                  type: object
+                  properties:
+                    canvasBarPosition:
+                      type: string
+                    canvasBarPositionIAIterations:
+                      type: string
+                  required:
+                    - canvasBarPosition
+                    - canvasBarPositionIAIterations
+                selectedIxVersion:
+                  type: string
+                isCustomCodePreviewEnabled:
+                  type: string
+                isFirstTimeCustomCodePreview:
+                  type: boolean
+                embedEditorSettingsLineWrapping:
+                  type: boolean
+                permanentlyDismissedNotifications:
+                  type: array
+                  items:
+                    type: string
+                permanentlyDismissedNotes:
+                  type: array
+                  items:
+                    type: string
+                appearanceSettingsSelectedOption:
+                  type: string
+                globalThemeSelection:
+                  type: string
+                darkThemeStyle:
+                  type: string
+                themesAnnouncement:
+                  type: object
+                  properties:
+                    modalSeenAt:
+                      type: string
+                      format: date-time
+                    firstSurface:
+                      type: string
+                    hasSeenReminderToast:
+                      type: boolean
+                  required:
+                    - modalSeenAt
+                    - firstSurface
+                    - hasSeenReminderToast
+                auditResultsIgnored:
+                  type: array
+                  items: {}
+                auditResultsRead:
+                  type: array
+                  items: {}
+                dockedPanelSettings:
+                  type: object
+                  properties:
+                    navigatorShowing:
+                      type: boolean
+                    navigatorDocked:
+                      type: boolean
+                    navigatorWidth:
+                      type: integer
+                  required:
+                    - navigatorShowing
+                    - navigatorDocked
+                    - navigatorWidth
+                logFluxActionsOption:
+                  type: string
+                logTelemetryOption:
+                  type: string
+                addTabVisibilityStates:
+                  type: object
+                  properties: {}
+                stylePanelVisibilityStates:
+                  type: object
+                  properties:
+                    __focusMode__:
+                      type: boolean
+                    variableModes:
+                      type: boolean
+                    layout:
+                      type: boolean
+                    spacing:
+                      type: boolean
+                    size:
+                      type: boolean
+                    position:
+                      type: boolean
+                    typography:
+                      type: boolean
+                    backgrounds:
+                      type: boolean
+                    borders:
+                      type: boolean
+                    effects:
+                      type: boolean
+                    flexChild:
+                      type: boolean
+                    gridItem:
+                      type: boolean
+                    listItem:
+                      type: boolean
+                    expandedCss:
+                      type: boolean
+                    positionAdvanced:
+                      type: boolean
+                    typographyAdvanced:
+                      type: boolean
+                    flexChildAdvanced:
+                      type: boolean
+                    bordersAdvanced:
+                      type: boolean
+                    gridAlignAdvanced:
+                      type: boolean
+                    flexAlignAdvanced:
+                      type: boolean
+                    sizeAdvanced:
+                      type: boolean
+                  required:
+                    - __focusMode__
+                    - variableModes
+                    - layout
+                    - spacing
+                    - size
+                    - position
+                    - typography
+                    - backgrounds
+                    - borders
+                    - effects
+                    - flexChild
+                    - gridItem
+                    - listItem
+                    - expandedCss
+                    - positionAdvanced
+                    - typographyAdvanced
+                    - flexChildAdvanced
+                    - bordersAdvanced
+                    - gridAlignAdvanced
+                    - flexAlignAdvanced
+                    - sizeAdvanced
+                pageExpandedFolders:
+                  type: array
+                  items: {}
+                enabledProjectCardDashboardV1:
+                  type: boolean
+                purchasedSitePlan:
+                  type: boolean
+                hasCreatedFirstSite:
+                  type: boolean
+                hasInstalledFirstLibrary:
+                  type: boolean
+                numDesignerVisit:
+                  type: integer
+                numSiteVisit:
+                  type: integer
+                recentAppLaunches:
+                  type: object
+                  properties:
+                    65308985ffa130676f41634f:
+                      type: string
+                      format: date-time
+                    65d306dfc71e84a6160b10a9:
+                      type: string
+                      format: date-time
+                    66f857f5e9e4ff2af167a3ae:
+                      type: string
+                      format: date-time
+                    68bb0c61485011b7a16e06ee:
+                      type: string
+                      format: date-time
+                    689e5ba67671442434f3ca39:
+                      type: string
+                      format: date-time
+                  required:
+                    - 65308985ffa130676f41634f
+                    - 65d306dfc71e84a6160b10a9
+                    - 66f857f5e9e4ff2af167a3ae
+                    - 68bb0c61485011b7a16e06ee
+                    - 689e5ba67671442434f3ca39
+                tutorials:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      activeTutorial:
+                        type: string
+                      stepsCompleted:
+                        type: array
+                        items:
+                          type: string
+                      currentStepId:
+                        type: string
+                      resumedCount:
+                        type: integer
+                      status:
+                        type: string
+                      sites:
+                        type: array
+                        items:
+                          type: string
+                    required:
+                      - activeTutorial
+                      - stepsCompleted
+                      - currentStepId
+                      - resumedCount
+                      - status
+                      - sites
+                hasDismissedMergeCellWarning:
+                  type: boolean
+                startDeleteCmsTutorialOnLoad:
+                  type: boolean
+                recentStyleBlockIds:
+                  type: array
+                  items:
+                    type: string
+                    format: uuid
+                landingPageOrionAppId:
+                  type: "null"
+                hasDismissedOrionWelcomeModal:
+                  type: boolean
+                defaultSiteSortByWorkspace:
+                  type: object
+                  properties:
+                    69413e5135fdf9cdb9543386:
+                      type: object
+                      properties:
+                        sort:
+                          type: string
+                        sortOrder:
+                          type: string
+                      required:
+                        - sort
+                        - sortOrder
+                  required:
+                    - 69413e5135fdf9cdb9543386
+                libraryVersions:
+                  type: object
+                  properties:
+                    PrebuiltLayouts:
+                      type: object
+                      properties:
+                        version:
+                          type: string
+                        pluginId:
+                          type: string
+                      required:
+                        - version
+                        - pluginId
+                  required:
+                    - PrebuiltLayouts
+                codeEditorPaneSettings:
+                  type: object
+                  properties:
+                    isVisible:
+                      type: boolean
+                    position:
+                      type: object
+                      properties:
+                        x:
+                          type: integer
+                        y:
+                          type: integer
+                      required:
+                        - x
+                        - y
+                    size:
+                      type: object
+                      properties:
+                        width:
+                          type: integer
+                        height:
+                          type: integer
+                      required:
+                        - width
+                        - height
+                  required:
+                    - isVisible
+                    - position
+                    - size
+              required:
+                - canvasUISettings
+                - selectedIxVersion
+                - isCustomCodePreviewEnabled
+                - isFirstTimeCustomCodePreview
+                - embedEditorSettingsLineWrapping
+                - permanentlyDismissedNotifications
+                - permanentlyDismissedNotes
+                - appearanceSettingsSelectedOption
+                - globalThemeSelection
+                - darkThemeStyle
+                - themesAnnouncement
+                - auditResultsIgnored
+                - auditResultsRead
+                - dockedPanelSettings
+                - logFluxActionsOption
+                - logTelemetryOption
+                - addTabVisibilityStates
+                - stylePanelVisibilityStates
+                - pageExpandedFolders
+                - enabledProjectCardDashboardV1
+                - purchasedSitePlan
+                - hasCreatedFirstSite
+                - hasInstalledFirstLibrary
+                - numDesignerVisit
+                - numSiteVisit
+                - recentAppLaunches
+                - tutorials
+                - hasDismissedMergeCellWarning
+                - startDeleteCmsTutorialOnLoad
+                - recentStyleBlockIds
+                - landingPageOrionAppId
+                - hasDismissedOrionWelcomeModal
+                - defaultSiteSortByWorkspace
+                - libraryVersions
+                - codeEditorPaneSettings
+      responses:
+        "200":
+          description: Observed HTTP 200 response (5 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  state:
+                    type: object
+                    properties:
+                      canvasUISettings:
+                        type: object
+                        properties:
+                          canvasBarPosition:
+                            type: string
+                          canvasBarPositionIAIterations:
+                            type: string
+                        required:
+                          - canvasBarPosition
+                          - canvasBarPositionIAIterations
+                      selectedIxVersion:
+                        type: string
+                      isCustomCodePreviewEnabled:
+                        type: string
+                      isFirstTimeCustomCodePreview:
+                        type: boolean
+                      embedEditorSettingsLineWrapping:
+                        type: boolean
+                      permanentlyDismissedNotifications:
+                        type: array
+                        items:
+                          type: string
+                      permanentlyDismissedNotes:
+                        type: array
+                        items:
+                          type: string
+                      appearanceSettingsSelectedOption:
+                        type: string
+                      globalThemeSelection:
+                        type: string
+                      darkThemeStyle:
+                        type: string
+                      themesAnnouncement:
+                        type: object
+                        properties:
+                          modalSeenAt:
+                            type: string
+                            format: date-time
+                          firstSurface:
+                            type: string
+                          hasSeenReminderToast:
+                            type: boolean
+                        required:
+                          - modalSeenAt
+                          - firstSurface
+                          - hasSeenReminderToast
+                      auditResultsIgnored:
+                        type: array
+                        items: {}
+                      auditResultsRead:
+                        type: array
+                        items: {}
+                      dockedPanelSettings:
+                        type: object
+                        properties:
+                          navigatorShowing:
+                            type: boolean
+                          navigatorDocked:
+                            type: boolean
+                          navigatorWidth:
+                            type: integer
+                        required:
+                          - navigatorShowing
+                          - navigatorDocked
+                          - navigatorWidth
+                      logFluxActionsOption:
+                        type: string
+                      logTelemetryOption:
+                        type: string
+                      addTabVisibilityStates:
+                        type: object
+                        properties: {}
+                      stylePanelVisibilityStates:
+                        type: object
+                        properties:
+                          __focusMode__:
+                            type: boolean
+                          variableModes:
+                            type: boolean
+                          layout:
+                            type: boolean
+                          spacing:
+                            type: boolean
+                          size:
+                            type: boolean
+                          position:
+                            type: boolean
+                          typography:
+                            type: boolean
+                          backgrounds:
+                            type: boolean
+                          borders:
+                            type: boolean
+                          effects:
+                            type: boolean
+                          flexChild:
+                            type: boolean
+                          gridItem:
+                            type: boolean
+                          listItem:
+                            type: boolean
+                          expandedCss:
+                            type: boolean
+                          positionAdvanced:
+                            type: boolean
+                          typographyAdvanced:
+                            type: boolean
+                          flexChildAdvanced:
+                            type: boolean
+                          bordersAdvanced:
+                            type: boolean
+                          gridAlignAdvanced:
+                            type: boolean
+                          flexAlignAdvanced:
+                            type: boolean
+                          sizeAdvanced:
+                            type: boolean
+                        required:
+                          - __focusMode__
+                          - variableModes
+                          - layout
+                          - spacing
+                          - size
+                          - position
+                          - typography
+                          - backgrounds
+                          - borders
+                          - effects
+                          - flexChild
+                          - gridItem
+                          - listItem
+                          - expandedCss
+                          - positionAdvanced
+                          - typographyAdvanced
+                          - flexChildAdvanced
+                          - bordersAdvanced
+                          - gridAlignAdvanced
+                          - flexAlignAdvanced
+                          - sizeAdvanced
+                      pageExpandedFolders:
+                        type: array
+                        items: {}
+                      enabledProjectCardDashboardV1:
+                        type: boolean
+                      purchasedSitePlan:
+                        type: boolean
+                      hasCreatedFirstSite:
+                        type: boolean
+                      hasInstalledFirstLibrary:
+                        type: boolean
+                      numDesignerVisit:
+                        type: integer
+                      numSiteVisit:
+                        type: integer
+                      recentAppLaunches:
+                        type: object
+                        properties:
+                          65308985ffa130676f41634f:
+                            type: string
+                            format: date-time
+                          65d306dfc71e84a6160b10a9:
+                            type: string
+                            format: date-time
+                          66f857f5e9e4ff2af167a3ae:
+                            type: string
+                            format: date-time
+                          68bb0c61485011b7a16e06ee:
+                            type: string
+                            format: date-time
+                          689e5ba67671442434f3ca39:
+                            type: string
+                            format: date-time
+                        required:
+                          - 65308985ffa130676f41634f
+                          - 65d306dfc71e84a6160b10a9
+                          - 66f857f5e9e4ff2af167a3ae
+                          - 68bb0c61485011b7a16e06ee
+                          - 689e5ba67671442434f3ca39
+                      tutorials:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            activeTutorial:
+                              type: string
+                            stepsCompleted:
+                              type: array
+                              items:
+                                type: string
+                            currentStepId:
+                              type: string
+                            resumedCount:
+                              type: integer
+                            status:
+                              type: string
+                            sites:
+                              type: array
+                              items:
+                                type: string
+                          required:
+                            - activeTutorial
+                            - stepsCompleted
+                            - currentStepId
+                            - resumedCount
+                            - status
+                            - sites
+                      hasDismissedMergeCellWarning:
+                        type: boolean
+                      startDeleteCmsTutorialOnLoad:
+                        type: boolean
+                      recentStyleBlockIds:
+                        type: array
+                        items:
+                          type: string
+                          format: uuid
+                      landingPageOrionAppId:
+                        type: "null"
+                      hasDismissedOrionWelcomeModal:
+                        type: boolean
+                      defaultSiteSortByWorkspace:
+                        type: object
+                        properties:
+                          69413e5135fdf9cdb9543386:
+                            type: object
+                            properties:
+                              sort:
+                                type: string
+                              sortOrder:
+                                type: string
+                            required:
+                              - sort
+                              - sortOrder
+                        required:
+                          - 69413e5135fdf9cdb9543386
+                      libraryVersions:
+                        type: object
+                        properties:
+                          PrebuiltLayouts:
+                            type: object
+                            properties:
+                              version:
+                                type: string
+                              pluginId:
+                                type: string
+                            required:
+                              - version
+                              - pluginId
+                        required:
+                          - PrebuiltLayouts
+                      codeEditorPaneSettings:
+                        type: object
+                        properties:
+                          isVisible:
+                            type: boolean
+                          position:
+                            type: object
+                            properties:
+                              x:
+                                type: integer
+                              y:
+                                type: integer
+                            required:
+                              - x
+                              - y
+                          size:
+                            type: object
+                            properties:
+                              width:
+                                type: integer
+                              height:
+                                type: integer
+                            required:
+                              - width
+                              - height
+                        required:
+                          - isVisible
+                          - position
+                          - size
+                    required:
+                      - canvasUISettings
+                      - selectedIxVersion
+                      - isCustomCodePreviewEnabled
+                      - isFirstTimeCustomCodePreview
+                      - embedEditorSettingsLineWrapping
+                      - permanentlyDismissedNotifications
+                      - permanentlyDismissedNotes
+                      - appearanceSettingsSelectedOption
+                      - globalThemeSelection
+                      - darkThemeStyle
+                      - themesAnnouncement
+                      - auditResultsIgnored
+                      - auditResultsRead
+                      - dockedPanelSettings
+                      - logFluxActionsOption
+                      - logTelemetryOption
+                      - addTabVisibilityStates
+                      - stylePanelVisibilityStates
+                      - pageExpandedFolders
+                      - enabledProjectCardDashboardV1
+                      - purchasedSitePlan
+                      - hasCreatedFirstSite
+                      - hasInstalledFirstLibrary
+                      - numDesignerVisit
+                      - numSiteVisit
+                      - recentAppLaunches
+                      - tutorials
+                      - hasDismissedMergeCellWarning
+                      - startDeleteCmsTutorialOnLoad
+                      - recentStyleBlockIds
+                      - landingPageOrionAppId
+                      - hasDismissedOrionWelcomeModal
+                      - defaultSiteSortByWorkspace
+                      - libraryVersions
+                      - codeEditorPaneSettings
+                  errors:
+                    type: object
+                    properties: {}
+                required:
+                  - state
+                  - errors
+  /v1/t:
+    options:
+      operationId: options_v1_t
+      summary: OPTIONS /v1/t (30 recorded call(s))
+      responses:
+        "200":
+          description: Observed HTTP 200 response (0 sample(s))
+    post:
+      operationId: post_v1_t
+      summary: POST /v1/t (65 recorded call(s))
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                timestamp:
+                  type: string
+                  format: date-time
+                integrations:
+                  type: object
+                  properties: {}
+                event:
+                  type: string
+                type:
+                  type: string
+                properties:
+                  type: object
+                  properties:
+                    active tutorials:
+                      type: string
+                    wxp enabled:
+                      type: boolean
+                    wxp version:
+                      type: integer
+                    designer workflow:
+                      type: string
+                    plan type:
+                      type: string
+                    site role:
+                      type: string
+                    simulated site role:
+                      type: "null"
+                    is aisb site:
+                      type: boolean
+                    aisb v2 enabled:
+                      type: boolean
+                    ecommerce enabled:
+                      type: boolean
+                    total collection count:
+                      type: integer
+                    ecommerce item count:
+                      type: integer
+                    project item count:
+                      type: integer
+                    cms item count:
+                      type: integer
+                    styles count:
+                      type: integer
+                    site published:
+                      type: boolean
+                    page count:
+                      type: integer
+                    canvas type:
+                      type: string
+                    canvas symbol id:
+                      type: "null"
+                    canvas page id:
+                      type: string
+                    page id:
+                      type: string
+                    site id:
+                      type: string
+                    tutorial:
+                      type: "null"
+                    mode:
+                      type: string
+                    focused in component:
+                      type: boolean
+                    workspace id:
+                      type: string
+                    workspace plan:
+                      type: "null"
+                    workspace seat count:
+                      type: integer
+                    type:
+                      type: string
+                    state:
+                      type: "null"
+                    selected breakpoint:
+                      type: string
+                    source:
+                      type: string
+                    css properties:
+                      type: array
+                      items:
+                        type: string
+                    orig_variable_modes:
+                      type: array
+                      items: {}
+                    variable_modes:
+                      type: array
+                      items: {}
+                    style categories:
+                      type: string
+                    style attributes:
+                      type: string
+                    font-family:
+                      type: string
+                    action:
+                      type: string
+                    minutes:
+                      type: integer
+                    triggerSource:
+                      type: string
+                    trigger:
+                      type: string
+                    is pinned:
+                      type: boolean
+                    name:
+                      type: string
+                    location:
+                      type: string
+                    visibility value:
+                      type: string
+                    prop id:
+                      type: string
+                    node id:
+                      type: string
+                      format: uuid
+                    version:
+                      type: string
+                    interaction id:
+                      type: string
+                    trigger type:
+                      type: string
+                    trigger target type:
+                      type: string
+                    siteId:
+                      type: string
+                    workspaceId:
+                      type: string
+                    role:
+                      type: string
+                    target type:
+                      type: string
+                    target event:
+                      type: string
+                    target element:
+                      type: string
+                    target scope:
+                      type: string
+                      format: uuid
+                    target scope selector:
+                      type: string
+                    trigger count:
+                      type: integer
+                    action count:
+                      type: integer
+                    page scope count:
+                      type: integer
+                    actions:
+                      type: array
+                      items:
+                        type: string
+                    triggers:
+                      type: array
+                      items:
+                        type: string
+                    field name:
+                      type: string
+                    old value:
+                      type: string
+                    new value:
+                      type: string
+                    breakpoint:
+                      type: string
+                    design mode:
+                      type: string
+                    custom code preview settings value:
+                      type: string
+                    custom code site settings value:
+                      type: string
+                    code_component_count:
+                      type: integer
+                    siteProperties:
+                      type: object
+                      properties:
+                        siteId:
+                          type: string
+                        workspaceId:
+                          type: string
+                        pageId:
+                          type: string
+                      required:
+                        - siteId
+                        - workspaceId
+                        - pageId
+                    nodeProperties:
+                      type: object
+                      properties:
+                        nodeId:
+                          type: string
+                          format: uuid
+                        tagName:
+                          type: string
+                        hasChildren:
+                          type: boolean
+                      required:
+                        - nodeId
+                        - tagName
+                        - hasChildren
+                    node id list:
+                      type: array
+                      items:
+                        type: string
+                        format: uuid
+                    action id:
+                      type: string
+                    target count:
+                      type: integer
+                    targets:
+                      type: array
+                      items: {}
+                    stagger:
+                      type: boolean
+                    action type:
+                      type: string
+                context:
+                  type: object
+                  properties:
+                    webflow_page_id:
+                      type: string
+                    webflow_site_id:
+                      type: string
+                    webflow_locale_id:
+                      type: string
+                    page:
+                      type: object
+                      properties:
+                        path:
+                          type: string
+                        referrer:
+                          type: string
+                          format: uri
+                        search:
+                          type: string
+                        title:
+                          type: string
+                        url:
+                          type: string
+                          format: uri
+                      required:
+                        - path
+                        - referrer
+                        - search
+                        - title
+                        - url
+                    userAgent:
+                      type: string
+                    userAgentData:
+                      type: object
+                      properties:
+                        brands:
+                          type: array
+                          items:
+                            type: object
+                            properties:
+                              brand:
+                                type: string
+                              version:
+                                type: string
+                            required:
+                              - brand
+                              - version
+                        mobile:
+                          type: boolean
+                        platform:
+                          type: string
+                      required:
+                        - brands
+                        - mobile
+                        - platform
+                    locale:
+                      type: string
+                    library:
+                      type: object
+                      properties:
+                        name:
+                          type: string
+                        version:
+                          type: string
+                      required:
+                        - name
+                        - version
+                    campaign:
+                      type: object
+                      properties: {}
+                    timezone:
+                      type: string
+                    destinations:
+                      type: object
+                      properties:
+                        segment:
+                          type: boolean
+                      required:
+                        - segment
+                  required:
+                    - page
+                    - userAgent
+                    - userAgentData
+                    - locale
+                    - library
+                    - campaign
+                    - timezone
+                messageId:
+                  type: string
+                userId:
+                  type: string
+                anonymousId:
+                  type: string
+                  format: uuid
+                writeKey:
+                  type: string
+                sentAt:
+                  type: string
+                  format: date-time
+                _metadata:
+                  type: object
+                  properties:
+                    bundled:
+                      type: array
+                      items:
+                        type: string
+                    unbundled:
+                      type: array
+                      items:
+                        type: string
+                    bundledIds:
+                      type: array
+                      items: {}
+                  required:
+                    - bundled
+                    - unbundled
+                    - bundledIds
+              required:
+                - timestamp
+                - integrations
+                - event
+                - type
+                - properties
+                - context
+                - messageId
+                - userId
+                - anonymousId
+                - writeKey
+                - sentAt
+                - _metadata
+      responses:
+        "200":
+          description: Observed HTTP 200 response (65 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                required:
+                  - success
+  /v1/m:
+    post:
+      operationId: post_v1_m
+      summary: POST /v1/m (4 recorded call(s))
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                series:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      type:
+                        type: string
+                      metric:
+                        type: string
+                      value:
+                        type: integer
+                      tags:
+                        type: object
+                        properties:
+                          library:
+                            type: string
+                          library_version:
+                            type: string
+                        required:
+                          - library
+                          - library_version
+                    required:
+                      - type
+                      - metric
+                      - value
+                      - tags
+              required:
+                - series
+      responses:
+        "200":
+          description: Observed HTTP 200 response (4 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                required:
+                  - success
+  /api/workspaces/{workspaceId}:
+    get:
+      operationId: get_api_workspaces_By_workspaceIdBy_
+      summary: GET /api/workspaces/{workspaceId} (2 recorded call(s))
+      parameters:
+        - name: workspaceId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Observed HTTP 200 response (2 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  workspace:
+                    type: object
+                    properties:
+                      id:
+                        type: string
+                      name:
+                        type: string
+                      slug:
+                        type: string
+                      public:
+                        type: boolean
+                      migratedToProfile:
+                        type: boolean
+                      draft:
+                        type: boolean
+                      smsAllowed:
+                        type: boolean
+                      receipts:
+                        type: boolean
+                      billingTarget:
+                        type: string
+                      templatesPurchased:
+                        type: array
+                        items:
+                          type: string
+                      purchasedExternalTemplateSites:
+                        type: array
+                        items: {}
+                      exportedToStigg:
+                        type: boolean
+                      copilotEnabled:
+                        type: boolean
+                      aiWriteEnabled:
+                        type: boolean
+                      isBillingPlanMigrated:
+                        type: boolean
+                      partnerSandboxWorkspaceIds:
+                        type: array
+                        items: {}
+                      nonAdminReviewerInvitesAllowed:
+                        type: boolean
+                      allowShareLinks:
+                        type: boolean
+                      vip:
+                        type: boolean
+                      foundationsAccelerations:
+                        type: array
+                        items: {}
+                      createdOn:
+                        type: string
+                        format: date-time
+                      updatedOn:
+                        type: string
+                        format: date-time
+                      _id:
+                        type: string
+                      workspaceSegment:
+                        type: string
+                      __v:
+                        type: integer
+                      role:
+                        type: string
+                      siteCount:
+                        type: integer
+                      unhostedSiteCount:
+                        type: integer
+                      totalSeats:
+                        type: integer
+                      usedSeats:
+                        type: integer
+                      guestCount:
+                        type: integer
+                      commenterCount:
+                        type: integer
+                      creditPileBalance:
+                        type: "null"
+                      billingGracePeriod:
+                        type: object
+                        properties:
+                          newPlanExtension:
+                            type: "null"
+                          existingPlanExtension:
+                            type: "null"
+                        required:
+                          - newPlanExtension
+                          - existingPlanExtension
+                      isPnpVIP:
+                        type: boolean
+                      isSSAEnabled:
+                        type: boolean
+                      availableFullAccessSeats:
+                        type: integer
+                      availableLimitedAccessSeats:
+                        type: integer
+                      totalFullAccessSeats:
+                        type: integer
+                      totalLimitedAccessSeats:
+                        type: integer
+                      hasEnterpriseBillingExperience:
+                        type: boolean
+                      hasUpdateDNSSites:
+                        type: boolean
+                      isPartner:
+                        type: boolean
+                    required:
+                      - id
+                      - name
+                      - slug
+                      - public
+                      - migratedToProfile
+                      - draft
+                      - smsAllowed
+                      - receipts
+                      - billingTarget
+                      - templatesPurchased
+                      - purchasedExternalTemplateSites
+                      - exportedToStigg
+                      - copilotEnabled
+                      - aiWriteEnabled
+                      - isBillingPlanMigrated
+                      - partnerSandboxWorkspaceIds
+                      - nonAdminReviewerInvitesAllowed
+                      - allowShareLinks
+                      - vip
+                      - foundationsAccelerations
+                      - createdOn
+                      - updatedOn
+                      - _id
+                      - workspaceSegment
+                      - __v
+                      - role
+                      - siteCount
+                      - unhostedSiteCount
+                      - totalSeats
+                      - usedSeats
+                      - guestCount
+                      - commenterCount
+                      - creditPileBalance
+                      - billingGracePeriod
+                      - isPnpVIP
+                      - isSSAEnabled
+                      - availableFullAccessSeats
+                      - availableLimitedAccessSeats
+                      - totalFullAccessSeats
+                      - totalLimitedAccessSeats
+                      - hasEnterpriseBillingExperience
+                      - hasUpdateDNSSites
+                      - isPartner
+                  profileSlug:
+                    type: "null"
+                required:
+                  - workspace
+                  - profileSlug
+  /api/v1/marketplace/integration-apps:
+    get:
+      operationId: get_api_v1_marketplace_integration_apps
+      summary: GET /api/v1/marketplace/integration-apps (4 recorded call(s))
+      parameters:
+        - name: appIntents
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: includeApp
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Observed HTTP 200 response (4 sample(s))
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    _id:
+                      type: string
+                    name:
+                      type: string
+                    slug:
+                      type: string
+                    thumbnailImage:
+                      type: object
+                      properties:
+                        url:
+                          type: string
+                          format: uri
+                        altText:
+                          type: string
+                      required:
+                        - url
+                        - altText
+                    categories:
+                      type: array
+                      items: {}
+                    status:
+                      type: string
+                    visibility:
+                      type: string
+                    requiredPlans:
+                      type: array
+                      items: {}
+                    languages:
+                      type: array
+                      items:
+                        type: string
+                    termsOfServiceUrl:
+                      type: string
+                      format: uri
+                    privacyPolicyUrl:
+                      type: string
+                      format: uri
+                    numViews:
+                      type: integer
+                    integrationMetadata:
+                      type: object
+                      properties:
+                        installUrl:
+                          type: string
+                          format: uri
+                        shortDescription:
+                          type: string
+                        categories:
+                          type: array
+                          items:
+                            type: string
+                        customOrder:
+                          type: "null"
+                        tags:
+                          type: array
+                          items:
+                            type: string
+                        promoVideoUrl:
+                          type: string
+                        appIntents:
+                          type: object
+                          properties:
+                            form:
+                              type: array
+                              items: {}
+                            image:
+                              type: array
+                              items:
+                                type: string
+                            formSubmission:
+                              type: array
+                              items: {}
+                            dom:
+                              type: array
+                              items: {}
+                            metadata:
+                              type: object
+                              properties:
+                                migrationDate:
+                                  type: string
+                                  format: date-time
+                                migrationSource:
+                                  type: string
+                                originId:
+                                  type: string
+                                originSource:
+                                  type: string
+                              required:
+                                - migrationDate
+                                - migrationSource
+                                - originId
+                                - originSource
+                          required:
+                            - form
+                            - image
+                            - formSubmission
+                            - dom
+                      required:
+                        - installUrl
+                        - shortDescription
+                        - categories
+                        - customOrder
+                        - tags
+                        - promoVideoUrl
+                        - appIntents
+                    authorWorkspace:
+                      type: object
+                      properties:
+                        profileImg:
+                          type: string
+                        _id:
+                          type: string
+                        name:
+                          type: string
+                        slug:
+                          type: string
+                      required:
+                        - profileImg
+                    resource:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                      required:
+                        - id
+                    features:
+                      type: array
+                      items:
+                        type: string
+                    usedCount:
+                      type: integer
+                    createdOn:
+                      type: string
+                      format: date-time
+                    publishedOn:
+                      type: string
+                      format: date-time
+                    metrics:
+                      type: object
+                      properties:
+                        installs:
+                          type: object
+                          properties:
+                            total:
+                              type: integer
+                            last7Days:
+                              type: integer
+                            last30Days:
+                              type: integer
+                            _id:
+                              type: string
+                          required:
+                            - total
+                            - last7Days
+                            - last30Days
+                            - _id
+                        uninstalls:
+                          type: object
+                          properties:
+                            total:
+                              type: integer
+                            last7Days:
+                              type: integer
+                            last30Days:
+                              type: integer
+                            _id:
+                              type: string
+                          required:
+                            - total
+                            - last7Days
+                            - last30Days
+                            - _id
+                        views:
+                          type: object
+                          properties:
+                            total:
+                              type: integer
+                            last7Days:
+                              type: integer
+                            last30Days:
+                              type: integer
+                            _id:
+                              type: string
+                          required:
+                            - total
+                            - last7Days
+                            - last30Days
+                            - _id
+                        likes:
+                          type: object
+                          properties:
+                            total:
+                              type: integer
+                            last7Days:
+                              type: integer
+                            last30Days:
+                              type: integer
+                            _id:
+                              type: string
+                          required:
+                            - total
+                            - last7Days
+                            - last30Days
+                            - _id
+                        _id:
+                          type: string
+                      required:
+                        - installs
+                        - uninstalls
+                        - views
+                        - likes
+                        - _id
+                    app:
+                      type: object
+                      properties:
+                        clientId:
+                          type: string
+                      required:
+                        - clientId
+                    resources:
+                      type: array
+                      items:
+                        type: object
+                        properties:
+                          type:
+                            type: string
+                        required:
+                          - type
+                  required:
+                    - _id
+                    - name
+                    - slug
+                    - thumbnailImage
+                    - categories
+                    - status
+                    - visibility
+                    - requiredPlans
+                    - languages
+                    - termsOfServiceUrl
+                    - privacyPolicyUrl
+                    - numViews
+                    - integrationMetadata
+                    - authorWorkspace
+                    - resource
+                    - features
+                    - usedCount
+                    - createdOn
+                    - publishedOn
+                    - metrics
+                    - app
+                    - resources
+  /api/v2/collector:
+    post:
+      operationId: post_api_v2_collector
+      summary: POST /api/v2/collector (1 recorded call(s))
+      responses:
+        "200":
+          description: Observed HTTP 200 response (1 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  do:
+                    type: "null"
+                  ob:
+                    type: string
+                required:
+                  - do
+                  - ob
+  /api/notifications:
+    get:
+      operationId: get_api_notifications
+      summary: GET /api/notifications (1 recorded call(s))
+      parameters:
+        - name: clientAppVersion
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Observed HTTP 200 response (1 sample(s))
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  notifications:
+                    type: array
+                    items: {}
+                required:
+                  - notifications

@@ -1,0 +1,2 @@
+// Webpack Module ID: delete | Imports: none
+delete(){if(this.m.u||eg(this),this.m.la&&!this.m.ga)throw new Z("Object already scheduled for deletion");el(this);var e=this.m;--e.count.value,0===e.count.value&&(e.D?e.K.O(e.D):e.v.o.O(e.u)),this.m.ga||(this.m.D=void 0,this.m.u=void 0)}

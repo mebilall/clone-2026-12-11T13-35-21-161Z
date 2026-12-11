@@ -1,0 +1,2 @@
+// Webpack Module ID: 794884 | Imports: 64705, 632735, 351296, 398349
+function(e,t,n){"use strict";n.d(t,{U:function(){return l}});var r=n(64705),i=n(632735),a=n(351296),o=n(398349);let l=i.forwardRef((e,t)=>{let n,l,s;let u=(0,r.c)(7);u[0]!==e?({align:l,...n}=e,u[0]=e,u[1]=n,u[2]=l):(n=u[1],l=u[2]);let c=void 0===l?"center":l,d=(0,a.X)(n);return u[3]!==c||u[4]!==t||u[5]!==d?(s=i.createElement(o.zu,{...d,align:c,direction:"row",ref:t}),u[3]=c,u[4]=t,u[5]=d,u[6]=s):s=u[6],s});l.displayName="HStack",l.toString=o.zu.toString}

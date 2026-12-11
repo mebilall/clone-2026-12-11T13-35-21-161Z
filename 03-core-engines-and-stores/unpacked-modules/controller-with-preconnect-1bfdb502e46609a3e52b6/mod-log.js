@@ -1,0 +1,2 @@
+// Webpack Module ID: log | Imports: none
+function(e){for(var t=arguments.length,n=new Array(t>1?t-1:0),r=1;r<t;r++)n[r-1]=arguments[r];var a=n[0],i=void 0===a?{}:a,o=(0,J.A)({frame_width:window.innerWidth},i),s=Zd.has(e)?{priority:"high"}:void 0;Wd?Vd.vF.log(e,o,Wd,s):Vd.vF.logDangerouslyWithoutSchema(e,o,s)}

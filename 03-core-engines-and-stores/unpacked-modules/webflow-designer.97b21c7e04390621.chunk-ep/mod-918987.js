@@ -1,0 +1,2 @@
+// Webpack Module ID: 918987 | Imports: none
+function(er,eo){"use strict";function getScrollX(){let er;let eo=window.visualViewport;return Math.round(er=eo?eo.pageLeft-eo.offsetLeft:void 0!==window.scrollX?window.scrollX:window.pageXOffset||0)}function getScrollY(){let er;let eo=window.visualViewport;return Math.round(er=eo?eo.pageTop-eo.offsetTop:void 0!==window.scrollY?window.scrollY:window.pageYOffset||0)}Object.defineProperty(eo,"__esModule",{value:!0}),eo.getScrollX=getScrollX,eo.getScrollY=getScrollY}

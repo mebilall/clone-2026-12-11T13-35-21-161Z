@@ -1,0 +1,2 @@
+// Webpack Module ID: 616480 | Imports: 821874, 104812, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=getUTCDayOfYear;var eg=eb(ep(104812)),ey=eb(ep(584064));function getUTCDayOfYear(ef){(0,ey.default)(1,arguments);var eh=(0,eg.default)(ef),ep=eh.getTime();return eh.setUTCMonth(0,1),eh.setUTCHours(0,0,0,0),Math.floor((ep-eh.getTime())/864e5)+1}ef.exports=eh.default}

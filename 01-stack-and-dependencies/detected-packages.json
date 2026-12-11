@@ -1,0 +1,137 @@
+{
+  "detectedCount": 15,
+  "packages": [
+    {
+      "name": "@tanstack/react-query",
+      "category": "data_fetching",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature invalidateQueries in webflow-designer.66491368a09bb68d.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "react",
+      "category": "framework",
+      "confidence": "high",
+      "evidence": [
+        "AST/Symbol signature __REACT_DEVTOOLS_GLOBAL_HOOK__ in webflow-designer.97b21c7e04390621.chunk-ep.js",
+        "AST/Symbol signature react\\.element in shared-dbb013e61b219025eeb68c3cfb712223.js"
+      ]
+    },
+    {
+      "name": "gsap",
+      "category": "motion_animation",
+      "confidence": "high",
+      "evidence": [
+        "AST/Symbol signature ScrollTrigger in webflow.js",
+        "Bundle URL match: https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+        "AST/Symbol signature GreenSock in gsap.min.js",
+        "Bundle URL match: https://cdn.prod.website-files.com/gsap/3.15.0/Observer.min.js"
+      ]
+    },
+    {
+      "name": "@xyflow/react",
+      "category": "node_graph_canvas",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature react-flow__node in webflow-designer.f7949314424ddc49.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "prosemirror-view",
+      "category": "rich_text_editor",
+      "confidence": "high",
+      "evidence": [
+        "AST/Symbol signature NodeSelection in webflow-designer.9c871dec6822001d.chunk-ep.js",
+        "AST/Symbol signature NodeSelection in webflow-designer.66491368a09bb68d.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "slate",
+      "category": "rich_text_editor",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature data-slate-editor in webflow-designer.97b21c7e04390621.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "zustand",
+      "category": "state_management",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature useSyncExternalStoreWithSelector in webflow-designer.9c871dec6822001d.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "@reduxjs/toolkit",
+      "category": "state_management",
+      "confidence": "high",
+      "evidence": [
+        "AST/Symbol signature __REDUX_DEVTOOLS_EXTENSION__ in webflow-designer.66491368a09bb68d.chunk-ep.js",
+        "AST/Symbol signature @@redux\\/INIT in webflow.js",
+        "AST/Symbol signature @@redux\\/INIT in controller-with-preconnect-1bfdb502e46609a3e52b6796a35af4e7.js"
+      ]
+    },
+    {
+      "name": "immer",
+      "category": "state_management",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature \\[Immer\\] in webflow-designer.97b21c7e04390621.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-primitive",
+      "category": "ui_primitives",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature data-radix-collection-item in webflow-designer.66491368a09bb68d.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "zod",
+      "category": "validation_schema",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature ZodError in webflow-designer.97b21c7e04390621.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "yup",
+      "category": "validation_schema",
+      "confidence": "high",
+      "evidence": [
+        "AST/Symbol signature ValidationError in webflow-designer.9c871dec6822001d.chunk-ep.js",
+        "AST/Symbol signature ValidationError in webflow-designer.f7949314424ddc49.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "grapesjs",
+      "category": "visual_dom_editor",
+      "confidence": "medium",
+      "evidence": [
+        "AST/Symbol signature StyleManager in webflow-designer.9c871dec6822001d.chunk-ep.js"
+      ]
+    },
+    {
+      "name": "@measured/puck",
+      "category": "visual_dom_editor",
+      "confidence": "high",
+      "evidence": [
+        "AST/Symbol signature Puck in webflow-designer.97b21c7e04390621.chunk-ep.js",
+        "AST/Symbol signature Puck in webflow.js"
+      ]
+    },
+    {
+      "name": "@dnd-kit/core",
+      "category": "visual_dom_editor",
+      "confidence": "high",
+      "evidence": [
+        "AST/Symbol signature DndContext in webflow-designer.97b21c7e04390621.chunk-ep.js",
+        "AST/Symbol signature DndContext in webflow-designer.9c871dec6822001d.chunk-ep.js",
+        "AST/Symbol signature DragOverlay in webflow-designer.9c871dec6822001d.chunk-ep.js"
+      ]
+    }
+  ],
+  "metaFramework": null
+}

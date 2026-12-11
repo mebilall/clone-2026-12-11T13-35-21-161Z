@@ -1,0 +1,2 @@
+// Webpack Module ID: 623180 | Imports: 64705, 632735, 558905
+function(e,t,n){"use strict";n.d(t,{w:function(){return NoteTitle}});var r=n(64705),i=n(632735),a=n(558905);let NoteTitle=e=>{let t;let n=(0,r.c)(2),{children:o}=e;return n[0]!==o?(t=i.createElement(a.Vq,{colorVariant:"primary",font:"heading"},o),n[0]=o,n[1]=t):t=n[1],t}}

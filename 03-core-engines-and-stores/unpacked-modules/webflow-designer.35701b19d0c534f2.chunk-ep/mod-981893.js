@@ -1,0 +1,2 @@
+// Webpack Module ID: 981893 | Imports: 632735, 777698, 561275
+function(e,t,n){n.d(t,{u:function(){return useOptimizationLocationHandler}});var a=n(632735),r=n(777698),o=n(561275);let useOptimizationLocationHandler=()=>{let e=(0,r.oW)();return a.useCallback(()=>{e((0,o.Pp)({workflow:o.TU.OPTIMIZATION,source:"presence topbar"}))},[e])}}

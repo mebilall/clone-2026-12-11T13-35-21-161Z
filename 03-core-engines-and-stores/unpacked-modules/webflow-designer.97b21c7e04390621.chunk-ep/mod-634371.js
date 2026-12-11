@@ -1,0 +1,2 @@
+// Webpack Module ID: 634371 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startSyntheticsContext=startSyntheticsContext;let eu=es(653641);function startSyntheticsContext(er){er.register(0,({eventType:er})=>(0,eu.isSyntheticsTest)()?{type:er,session:{type:"synthetics"},synthetics:{...(0,eu.getSyntheticsContext)(),injected:(0,eu.willSyntheticsInjectRum)()}}:eu.SKIPPED)}}

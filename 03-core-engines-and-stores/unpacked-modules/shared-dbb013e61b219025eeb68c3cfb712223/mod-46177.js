@@ -1,0 +1,2 @@
+// Webpack Module ID: 46177 | Imports: none
+function(e,t,n){"use strict";function a(e){var t=e;if("number"!=typeof(null==t?void 0:t.canaryPercentage))throw new Error('"'.concat(e,'" is not a deploy status'))}n.d(t,{E:function(){return a},w:function(){return r}});var r=function(e,t){e.canaryPercentage;var n,a,r=e.canaryRevision,o=e.deployedRevisions;return 0===(null==r?void 0:r.indexOf(t))?"canary":0===(null==o||null===(n=o[0])||void 0===n?void 0:n.indexOf(t))?"main":0===(null==o||null===(a=o[1])||void 0===a?void 0:a.indexOf(t))?"previous":"other"}}

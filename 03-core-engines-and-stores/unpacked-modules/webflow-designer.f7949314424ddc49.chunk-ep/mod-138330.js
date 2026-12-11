@@ -1,0 +1,2 @@
+// Webpack Module ID: 138330 | Imports: 821874, 764004, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=formatDistanceToNowStrict;var eg=eb(ep(764004)),ey=eb(ep(584064));function formatDistanceToNowStrict(ef,eh){return(0,ey.default)(1,arguments),(0,eg.default)(ef,Date.now(),eh)}ef.exports=eh.default}

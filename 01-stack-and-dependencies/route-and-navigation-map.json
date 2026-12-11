@@ -1,0 +1,557 @@
+{
+  "discoveredRoutes": [
+    "/"
+  ],
+  "visitedRoutes": [
+    "/"
+  ],
+  "unvisitedRoutes": [],
+  "interactiveControls": [
+    {
+      "selector": "button",
+      "label": "Generate a layout",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "File menu button",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Design",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "CMS",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Insights",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Select a locale",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Home",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Bilal Bill (active) on page Home",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button#annotations-button",
+      "label": "Comments (C)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button#preview-mode-button",
+      "label": "Preview (Alt + P)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Share",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span",
+      "label": "Publish",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Publish",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add Elements (A)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Pages (P)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Navigator (Z)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Components (Shift A)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Variables (V)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Style selectors (G)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Interactions (X)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Assets (J)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Libraries (L)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Instructions",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Apps (E)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Localize",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Settings",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Learning Assistant",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Audits (U)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Find anything (CTRL + E)",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Video tutorials",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button#popover-0-root",
+      "label": "More options",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Create component",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Copilot Toggle",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "div",
+      "label": "Variable modes",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add variable mode button",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Open display menu",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button#sp-fontWeight",
+      "label": "400 - Normal",
+      "role": "combobox",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Decoration settings",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add a background image, gradient, or overlay",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "All corners",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Individual corners",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add box shadow, inner or outer glow, or highlights",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add transforms to translate, scale, rotate, or skew elements",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add transitions to make changes between element states less abru",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add filters to blur elements or alter colors",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add backdrop filters to blur elements or alter colors",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Add",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Undo",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Redo",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Body",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Canvas settings. Current viewport width is 992px.",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "1280px and up",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Desktop: Base breakpoint",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Tablet: 991px and down",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Mobile (L): 767px and down",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Mobile: 479px and down",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Larger breakpoints",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Expand canvas",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span#accordion-15-button-0",
+      "label": "Triggers",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span",
+      "label": "Click interaction 4Custom Animation",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Actions",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "New interaction",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button#r3f2",
+      "label": "Interactions with GSAP (new)",
+      "role": "combobox",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Interaction options",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "Close",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "New trigger",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span",
+      "label": "Add an action...",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "info_component",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "info_cards",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button",
+      "label": "info_card-image",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button#:r2ib:-tab-interactions",
+      "label": "InteractionsInteractions",
+      "role": "tab",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "button#:r2ib:-tab-actions",
+      "label": "Action presetsAction presets",
+      "role": "tab",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span#accordion-9-button-0",
+      "label": "On this page",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span",
+      "label": "Click interactionCustom Animation",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span",
+      "label": "Click interaction 2Fade In Action",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span",
+      "label": "Mouse move interactionNo actions",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span",
+      "label": "Click interaction 3No actions",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    },
+    {
+      "selector": "span#accordion-10-button-0",
+      "label": "On other pages",
+      "role": "button",
+      "frameContext": "main",
+      "recorded": false
+    }
+  ]
+}

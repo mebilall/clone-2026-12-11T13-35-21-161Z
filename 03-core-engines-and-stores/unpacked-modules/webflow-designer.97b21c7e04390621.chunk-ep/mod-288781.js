@@ -1,0 +1,2 @@
+// Webpack Module ID: 288781 | Imports: 382168
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.SessionPersistence=eo.SESSION_NOT_TRACKED=eo.SESSION_COOKIE_EXPIRATION_DELAY=eo.SESSION_EXPIRATION_DELAY=eo.SESSION_TIME_OUT_DELAY=void 0;let eu=es(382168);eo.SESSION_TIME_OUT_DELAY=4*eu.ONE_HOUR,eo.SESSION_EXPIRATION_DELAY=15*eu.ONE_MINUTE,eo.SESSION_COOKIE_EXPIRATION_DELAY=eu.ONE_YEAR,eo.SESSION_NOT_TRACKED="0",eo.SessionPersistence={COOKIE:"cookie",MEMORY:"memory",LOCAL_STORAGE:"local-storage"}}

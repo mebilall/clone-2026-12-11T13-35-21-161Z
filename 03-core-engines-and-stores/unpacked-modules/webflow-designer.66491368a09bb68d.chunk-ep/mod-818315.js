@@ -1,0 +1,2 @@
+// Webpack Module ID: 818315 | Imports: 632735
+function(e,t,n){"use strict";n.d(t,{_:function(){return useTabContext},q:function(){return a}});var r=n(632735);let a=r.createContext({density:"compact",isFullWidth:!1,isManual:!1,shouldLoop:!0,focusedValue:"",setFocusedValue:()=>{},selectedValue:"",setSelectedValue:()=>{},getId:()=>"",shouldLazyMount:!1}),useTabContext=()=>r.useContext(a)}

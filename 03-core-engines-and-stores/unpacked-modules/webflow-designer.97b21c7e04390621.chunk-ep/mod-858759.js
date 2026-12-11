@@ -1,0 +1,2 @@
+// Webpack Module ID: 858759 | Imports: none
+function(er,eo){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.AbstractLifeCycle=void 0;let AbstractLifeCycle=class AbstractLifeCycle{constructor(){this.callbacks={}}notify(er,eo){let es=this.callbacks[er];es&&es.forEach(er=>er(eo))}subscribe(er,eo){return this.callbacks[er]||(this.callbacks[er]=[]),this.callbacks[er].push(eo),{unsubscribe:()=>{this.callbacks[er]=this.callbacks[er].filter(er=>eo!==er)}}}};eo.AbstractLifeCycle=AbstractLifeCycle}

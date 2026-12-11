@@ -1,0 +1,2 @@
+// Webpack Module ID: 186264 | Imports: 225139, 247052, 736098
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startBufferingData=startBufferingData;let eu=es(225139),ec=es(247052),ep=es(736098),ef=500;function startBufferingData(){let er=new eu.BufferedObservable(ef),eo=(0,ec.mockable)(ep.trackRuntimeError)().subscribe(eo=>{er.notify({type:0,error:eo})});return{observable:er,stop:()=>{eo.unsubscribe()}}}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 561692 | Imports: 653641, 224426
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startDisplayContext=startDisplayContext;let eu=es(653641),ec=es(224426);function startDisplayContext(er,eo){let es;let ep=requestAnimationFrame((0,eu.monitor)(()=>{es=(0,ec.getViewportDimension)()})),ef=(0,ec.initViewportObservable)(eo).subscribe(er=>{es=er}).unsubscribe;return er.register(0,({eventType:er})=>({type:er,display:es?{viewport:es}:void 0})),{stop:()=>{ef(),ep&&cancelAnimationFrame(ep)}}}}

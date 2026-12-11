@@ -1,0 +1,2 @@
+// Webpack Module ID: 237600 | Imports: 244936
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.getCustomOrDefaultViewName=void 0;let eu=es(244936),getCustomOrDefaultViewName=(er,eo)=>er||(0,eu.getDefaultViewName)(eo);eo.getCustomOrDefaultViewName=getCustomOrDefaultViewName}

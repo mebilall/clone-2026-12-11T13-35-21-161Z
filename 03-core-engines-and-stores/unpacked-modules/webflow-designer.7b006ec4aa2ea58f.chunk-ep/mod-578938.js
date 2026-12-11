@@ -1,0 +1,2 @@
+// Webpack Module ID: 578938 | Imports: 632735, 653944
+function(e,t,n){n.d(t,{F:function(){return FormConnectionsSection}});var l=n(632735),i=n(653944);let FormConnectionsSection=e=>{let{selectedElement:t,location:n}=e;return l.createElement(i.NL,{selectedElement:t,additionalItems:[],additionalCreationOptions:[],location:n})}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 791879 | Imports: 522315
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.isTouchEvent=isTouchEvent,eo.getEventTarget=getEventTarget;let eu=es(522315);function isTouchEvent(er){return!!er.changedTouches}function getEventTarget(er){return!0===er.composed&&(0,eu.isNodeShadowHost)(er.target)?er.composedPath()[0]:er.target}}

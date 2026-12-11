@@ -1,0 +1,2 @@
+// Webpack Module ID: 847913 | Imports: 821874, 104812, 388195, 230788, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=isLastDayOfMonth;var eg=eb(ep(104812)),ey=eb(ep(388195)),ev=eb(ep(230788)),eA=eb(ep(584064));function isLastDayOfMonth(ef){(0,eA.default)(1,arguments);var eh=(0,eg.default)(ef);return(0,ey.default)(eh).getTime()===(0,ev.default)(eh).getTime()}ef.exports=eh.default}

@@ -1,0 +1,2 @@
+// Webpack Module ID: clear | Imports: none
+function(){for(var e=this,t=h(e),n=t.index,r=t.first;r;)r.removed=!0,r.previous&&(r.previous=r.previous.next=void 0),delete n[r.index],r=r.next;t.first=t.last=void 0,u?t.size=0:e.size=0}

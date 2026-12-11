@@ -1,0 +1,2 @@
+// Webpack Module ID: 450938 | Imports: none
+function(ef,eh){"use strict";function buildFormatLongFn(ef){return function(){var eh=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},ep=eh.width?String(eh.width):ef.defaultWidth;return ef.formats[ep]||ef.formats[ef.defaultWidth]}}Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=buildFormatLongFn,ef.exports=eh.default}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 569434 | Imports: 653641, 522315
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startProfilingContext=startProfilingContext;let eu=es(653641),ec=es(522315);function startProfilingContext(er){let eo={status:"starting"};return er.register(0,({eventType:er})=>er!==ec.RumEventType.VIEW&&er!==ec.RumEventType.LONG_TASK&&er!==ec.RumEventType.ACTION&&er!==ec.RumEventType.VITAL?eu.SKIPPED:{type:er,_dd:{profiling:eo}}),{get:()=>eo,set:er=>{eo=er}}}}

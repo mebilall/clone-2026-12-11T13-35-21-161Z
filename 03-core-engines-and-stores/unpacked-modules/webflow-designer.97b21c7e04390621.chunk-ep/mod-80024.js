@@ -1,0 +1,2 @@
+// Webpack Module ID: 80024 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.onBFCacheRestore=onBFCacheRestore;let eu=es(653641);function onBFCacheRestore(er,eo){let{stop:es}=(0,eu.addEventListener)(er,window,"pageshow",er=>{er.persisted&&eo(er)},{capture:!0});return es}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 78244 | Imports: 936070, 854543
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.startGlobalContext=startGlobalContext,eo.buildGlobalContextManager=buildGlobalContextManager;let eu=es(936070),ec=es(854543);function startGlobalContext(er,eo,es,ec){let ep=buildGlobalContextManager();return eo.storeContextsAcrossPages&&(0,eu.storeContextManager)(eo,ep,es,2),er.register(0,()=>{let er=ep.getContext();return ec?{context:er}:er}),ep}function buildGlobalContextManager(){return(0,ec.createContextManager)("global context")}}

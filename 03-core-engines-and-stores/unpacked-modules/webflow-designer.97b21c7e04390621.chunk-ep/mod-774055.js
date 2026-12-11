@@ -1,0 +1,2 @@
+// Webpack Module ID: 774055 | Imports: none
+function(er,eo){"use strict";function createElementsScrollPositions(){let er=new WeakMap;return{set(eo,es){(eo!==document||document.scrollingElement)&&er.set(eo===document?document.scrollingElement:eo,es)},get(eo){return er.get(eo)},has(eo){return er.has(eo)}}}Object.defineProperty(eo,"__esModule",{value:!0}),eo.createElementsScrollPositions=createElementsScrollPositions}

@@ -1,0 +1,2 @@
+// Webpack Module ID: race | Imports: none
+function(e){var t=this,n=K(t),r=n.reject,i=S(function(){var i=O(t.resolve);v(e,function(e){u(i,t,e).then(n.resolve,r)})});return i.error&&r(i.value),n.promise}

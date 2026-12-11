@@ -1,0 +1,2 @@
+// Webpack Module ID: 257773 | Imports: 901313, 160918
+function(ef,eh,ep){"use strict";ep.d(eh,{k:function(){return getBaselineVariationId}});var eb=ep(901313),eg=ep(160918);let getBaselineVariationId=ef=>{let eh=Object.entries(ef.variations),ep=eh.find(([,ef])=>eg.EO(ef))?.[0];switch(ef.type){case"cc":return ep||eb.MN;case"ab":default:return ep;case"rbp":return ep||eh.find(([,ef])=>eg.X3(ef))?.[0]}}}

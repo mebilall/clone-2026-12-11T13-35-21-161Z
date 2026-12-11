@@ -1,0 +1,937 @@
+{
+  "webSocketEndpoints": [
+    {
+      "url": "ws://live-session/realtime",
+      "totalFrames": 138,
+      "protocolsDetected": [
+        "json",
+        "text"
+      ],
+      "messageChannels": [
+        {
+          "eventOrType": "json_message",
+          "direction": "received",
+          "format": "json",
+          "sampleSchema": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "action"
+            ]
+          }
+        },
+        {
+          "eventOrType": "raw_text",
+          "direction": "bidirectional",
+          "format": "text",
+          "sampleSchema": {
+            "type": "string"
+          }
+        },
+        {
+          "eventOrType": "socketio:presence:updated",
+          "direction": "sent",
+          "format": "json",
+          "sampleSchema": {
+            "type": "object",
+            "properties": {
+              "sessionId": {
+                "type": "string"
+              },
+              "userId": {
+                "type": "string"
+              },
+              "pageId": {
+                "type": "string"
+              },
+              "pageItemId": {
+                "type": "null"
+              },
+              "selectedNativeIdPath": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "focusedSymbolNativeIdPath": {
+                "type": "array",
+                "items": {}
+              },
+              "status": {
+                "type": "string"
+              },
+              "idleSince": {
+                "type": "null"
+              },
+              "pageOpenedAt": {
+                "type": "integer"
+              },
+              "siteOpenedAt": {
+                "type": "integer"
+              },
+              "tabFocusedAt": {
+                "type": "integer"
+              },
+              "workflow": {
+                "type": "string"
+              },
+              "currentCollectionId": {
+                "type": "null"
+              },
+              "currentCollectionItemId": {
+                "type": "null"
+              },
+              "currentCollectionItemFieldIdPath": {
+                "type": "null"
+              },
+              "variablesPanelSelectedCollectionId": {
+                "type": "null"
+              },
+              "isDataManagerModalOpen": {
+                "type": "boolean"
+              },
+              "currentLocaleId": {
+                "type": "string"
+              },
+              "presenceColorIndex": {
+                "type": "integer"
+              },
+              "componentCanvasComponentId": {
+                "type": "null"
+              },
+              "componentCanvasSelectedFrameElementId": {
+                "type": "null"
+              },
+              "cmsRtfComponentIdsInUse": {
+                "type": "array",
+                "items": {}
+              },
+              "focusedStyle": {
+                "type": "null"
+              },
+              "focusedVariantId": {
+                "type": "null"
+              },
+              "focusedInteractionId": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "sessionId",
+              "userId",
+              "pageId",
+              "pageItemId",
+              "selectedNativeIdPath",
+              "focusedSymbolNativeIdPath",
+              "status",
+              "idleSince",
+              "pageOpenedAt",
+              "siteOpenedAt",
+              "tabFocusedAt",
+              "workflow",
+              "currentCollectionId",
+              "currentCollectionItemId",
+              "currentCollectionItemFieldIdPath",
+              "variablesPanelSelectedCollectionId",
+              "isDataManagerModalOpen",
+              "currentLocaleId",
+              "presenceColorIndex",
+              "componentCanvasComponentId",
+              "componentCanvasSelectedFrameElementId",
+              "cmsRtfComponentIdsInUse",
+              "focusedStyle",
+              "focusedVariantId",
+              "focusedInteractionId"
+            ]
+          }
+        },
+        {
+          "eventOrType": "socketio:siteData:update",
+          "direction": "sent",
+          "format": "json",
+          "sampleSchema": {
+            "type": "object",
+            "properties": {
+              "messageId": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "pageId": {
+                "type": "string"
+              },
+              "localeId": {
+                "type": "string"
+              },
+              "operations": {
+                "type": "object",
+                "properties": {
+                  "components": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "componentName": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "expressionDiff": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "path": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "in": {
+                                      "type": "string"
+                                    },
+                                    "at": {
+                                      "type": "string"
+                                    },
+                                    "index": {
+                                      "type": "integer"
+                                    }
+                                  },
+                                  "required": [
+                                    "in"
+                                  ]
+                                }
+                              },
+                              "value": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "val": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "val": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "val"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "val"
+                                ]
+                              },
+                              "elementId": {
+                                "type": "string"
+                              },
+                              "oldValue": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "val": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "val": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "val"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "val"
+                                ]
+                              },
+                              "newValue": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "val": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "val": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "val"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "val"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "type",
+                              "path",
+                              "elementId"
+                            ]
+                          }
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "componentName",
+                        "expressionDiff"
+                      ]
+                    }
+                  },
+                  "styles": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "array",
+                              "items": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        },
+                        "path": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "in": {
+                                "type": "string"
+                              },
+                              "at": {
+                                "type": "string"
+                              },
+                              "index": {
+                                "type": "integer"
+                              }
+                            },
+                            "required": [
+                              "in",
+                              "at"
+                            ]
+                          }
+                        },
+                        "oldValue": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "value",
+                        "path"
+                      ]
+                    }
+                  },
+                  "ix3": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "array",
+                              "items": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        },
+                        "path": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "in": {
+                                "type": "string"
+                              },
+                              "at": {
+                                "type": "string"
+                              },
+                              "index": {
+                                "type": "integer"
+                              },
+                              "keyProperty": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "in",
+                              "at"
+                            ]
+                          }
+                        },
+                        "oldValue": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "value": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "value": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "value"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "value"
+                                ]
+                              }
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "value",
+                        "path"
+                      ]
+                    }
+                  }
+                }
+              },
+              "actionType": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "messageId",
+              "pageId",
+              "localeId",
+              "operations",
+              "actionType"
+            ]
+          }
+        },
+        {
+          "eventOrType": "socketio:message",
+          "direction": "received",
+          "format": "json",
+          "sampleSchema": {
+            "type": "array",
+            "items": {}
+          }
+        },
+        {
+          "eventOrType": "socketio:siteData:updateSuccess",
+          "direction": "received",
+          "format": "json",
+          "sampleSchema": {
+            "type": "object",
+            "properties": {
+              "messageId": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "pageId": {
+                "type": "string"
+              },
+              "localeId": {
+                "type": "string"
+              },
+              "operations": {
+                "type": "object",
+                "properties": {
+                  "components": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "componentName": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "expressionDiff": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "path": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "in": {
+                                      "type": "string"
+                                    },
+                                    "at": {
+                                      "type": "string"
+                                    },
+                                    "index": {
+                                      "type": "integer"
+                                    }
+                                  },
+                                  "required": [
+                                    "in"
+                                  ]
+                                }
+                              },
+                              "value": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "val": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "val": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "val"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "val"
+                                ]
+                              },
+                              "elementId": {
+                                "type": "string"
+                              },
+                              "oldValue": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "val": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "val": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "val"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "val"
+                                ]
+                              },
+                              "newValue": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "val": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "val": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "val"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "val"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "type",
+                              "path",
+                              "elementId"
+                            ]
+                          }
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "componentName",
+                        "expressionDiff"
+                      ]
+                    }
+                  },
+                  "styles": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "array",
+                              "items": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        },
+                        "path": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "in": {
+                                "type": "string"
+                              },
+                              "at": {
+                                "type": "string"
+                              },
+                              "index": {
+                                "type": "integer"
+                              }
+                            },
+                            "required": [
+                              "in",
+                              "at"
+                            ]
+                          }
+                        },
+                        "oldValue": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "value",
+                        "path"
+                      ]
+                    }
+                  },
+                  "ix3": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "array",
+                              "items": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        },
+                        "path": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "in": {
+                                "type": "string"
+                              },
+                              "at": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "in",
+                              "at"
+                            ]
+                          }
+                        },
+                        "oldValue": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "value": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "object"
+                                        },
+                                        "value": {
+                                          "type": "object"
+                                        }
+                                      },
+                                      "required": [
+                                        "type",
+                                        "value"
+                                      ]
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "type",
+                                  "value"
+                                ]
+                              }
+                            }
+                          },
+                          "required": [
+                            "type",
+                            "value"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "value",
+                        "path"
+                      ]
+                    }
+                  }
+                }
+              },
+              "actionType": {
+                "type": "string"
+              },
+              "userId": {
+                "type": "string"
+              },
+              "timestamp": {
+                "type": "integer"
+              },
+              "shouldGenerateSALEvents": {
+                "type": "boolean"
+              },
+              "sessionId": {
+                "type": "string"
+              },
+              "prevMessageId": {
+                "type": "string",
+                "format": "uuid"
+              }
+            },
+            "required": [
+              "messageId",
+              "pageId",
+              "operations",
+              "actionType",
+              "userId",
+              "timestamp",
+              "shouldGenerateSALEvents",
+              "sessionId",
+              "prevMessageId"
+            ]
+          }
+        },
+        {
+          "eventOrType": "socketio:interactionLock:updated",
+          "direction": "sent",
+          "format": "json",
+          "sampleSchema": {
+            "type": "object",
+            "properties": {
+              "interactionsVersion": {
+                "type": "integer"
+              },
+              "syncStatus": {
+                "type": "string"
+              },
+              "isInIX2InteractionsTab": {
+                "type": "boolean"
+              },
+              "branchId": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "interactionsVersion",
+              "syncStatus",
+              "isInIX2InteractionsTab",
+              "branchId"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sseStreams": []
+}

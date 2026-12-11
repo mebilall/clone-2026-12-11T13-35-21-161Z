@@ -1,0 +1,2 @@
+// Webpack Module ID: 641281 | Imports: 645314
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.trackBfcacheMetrics=trackBfcacheMetrics;let eu=es(645314);function trackBfcacheMetrics(er,eo,es){(0,eu.trackRestoredFirstContentfulPaint)(er.relative,er=>{eo.firstContentfulPaint=er,eo.largestContentfulPaint={value:er},es()})}}

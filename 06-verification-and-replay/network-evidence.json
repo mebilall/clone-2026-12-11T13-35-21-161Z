@@ -1,0 +1,34 @@
+{
+  "generator": "ExactApp Cloner Desktop v4.0 Built-in Network Analyzer",
+  "generatedAtIso": "2026-12-11T13:36:51.284Z",
+  "totalCapturedExchanges": 1605,
+  "originsObserved": {
+    "https://api.knock.app": 24,
+    "https://browser-intake-datadoghq.com": 1408,
+    "https://prodregistryv2.org": 29,
+    "https://bilals-dynamite-site-223c81.design.webflow.com": 33,
+    "https://r.stripe.com": 9,
+    "https://analytics-api.webflow.com": 99,
+    "https://d3e54v103j8qbb.cloudfront.net": 2,
+    "https://collector-pxtg2vkiqj.px-cloud.net": 1
+  },
+  "readEndpoints": [
+    "GET /v1/users/69413e5035fdf9cdb9543360/feeds/65b56fa7-2278-4321-9d24-47eb395c06ad -> 200",
+    "OPTIONS /v1/t -> 200",
+    "GET /gen/js/webflow-designer.728a0b0ca2c6c0da.chunk-ep.js -> 200",
+    "GET /gen/js/webflow-designer.7b006ec4aa2ea58f.chunk-ep.js -> 200",
+    "GET /api/workspaces/69413e5135fdf9cdb9543386 -> 200",
+    "GET /api/v1/marketplace/integration-apps -> 200",
+    "GET /api/notifications -> 200"
+  ],
+  "mutatingWriteEndpoints": [
+    "POST /api/v2/rum -> 202",
+    "POST /v1/rgstr -> 202",
+    "PUT /api/user/designer-active-time -> 200",
+    "POST /b -> 200",
+    "PUT /api/sites/bilals-dynamite-site-223c81/uistate -> 200",
+    "POST /v1/t -> 200",
+    "POST /v1/m -> 200",
+    "POST /api/v2/collector -> 200"
+  ]
+}

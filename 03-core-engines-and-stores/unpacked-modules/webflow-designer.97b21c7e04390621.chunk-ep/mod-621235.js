@@ -1,0 +1,2 @@
+// Webpack Module ID: 621235 | Imports: none
+function(er,eo){"use strict";function isValidSessionString(er){return!!er&&(-1!==er.indexOf(eo.SESSION_ENTRY_SEPARATOR)||eo.SESSION_ENTRY_REGEXP.test(er))}Object.defineProperty(eo,"__esModule",{value:!0}),eo.SESSION_ENTRY_SEPARATOR=eo.SESSION_ENTRY_REGEXP=void 0,eo.isValidSessionString=isValidSessionString,eo.SESSION_ENTRY_REGEXP=/^([a-zA-Z]+)=([a-z0-9-]+)$/,eo.SESSION_ENTRY_SEPARATOR="&"}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 429354 | Imports: 783759
+function(e,t,n){"use strict";n.d(t,{t:function(){return i}});var r=n(783759);let i=(0,r.r9)("div")({display:"flex",alignItems:"center",background:"$uiInputBackground",borderTop:"$border2",borderBottom:"$border2",borderRight:"$border2",borderRadius:"0 $2 $2 0",fontSize:"$body",lineHeight:"$body",paddingRight:r.TV.ui.numberInput.input.withPrefixOrSuffix.paddingX},{componentName:"NumberInputSuffix",variants:{shouldShowTrailingControls:{true:{borderRadius:"0",borderRight:"none"}}}})}

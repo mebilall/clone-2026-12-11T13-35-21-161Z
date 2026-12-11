@@ -1,0 +1,2 @@
+// Webpack Module ID: 948610 | Imports: none
+function(ef,eh){"use strict";Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=void 0;var ep={lastWeek:"'last' eeee 'at' p",yesterday:"'yesterday at' p",today:"'today at' p",tomorrow:"'tomorrow at' p",nextWeek:"eeee 'at' p",other:"P"};eh.default=function(ef,eh,eb,eg){return ep[ef]},ef.exports=eh.default}

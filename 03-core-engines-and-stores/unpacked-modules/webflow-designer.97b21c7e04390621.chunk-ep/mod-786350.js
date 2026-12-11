@@ -1,0 +1,2 @@
+// Webpack Module ID: 786350 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.discardNegativeDuration=discardNegativeDuration;let eu=es(653641);function discardNegativeDuration(er){return(0,eu.isNumber)(er)&&er<0?void 0:er}}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 149590 | Imports: 821874, 104812, 123435, 847352, 584064
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=getUTCWeek;var eg=eb(ep(104812)),ey=eb(ep(123435)),ev=eb(ep(847352)),eA=eb(ep(584064));function getUTCWeek(ef,eh){(0,eA.default)(1,arguments);var ep=(0,eg.default)(ef);return Math.round(((0,ey.default)(ep,eh).getTime()-(0,ev.default)(ep,eh).getTime())/6048e5)+1}ef.exports=eh.default}

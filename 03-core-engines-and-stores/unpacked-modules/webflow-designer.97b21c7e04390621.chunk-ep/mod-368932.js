@@ -1,0 +1,2 @@
+// Webpack Module ID: 368932 | Imports: none
+function(er,eo){"use strict";function createStringTable(){let er=new Map;return{add(eo){er.set(er.size,eo)},decode(eo){if("string"==typeof eo)return eo;let es=er.get(eo);if(void 0===es)throw Error(`Reference to unknown string: ${eo}`);return es}}}Object.defineProperty(eo,"__esModule",{value:!0}),eo.createStringTable=createStringTable}

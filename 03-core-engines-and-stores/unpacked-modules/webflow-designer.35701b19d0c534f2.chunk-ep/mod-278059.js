@@ -1,0 +1,2 @@
+// Webpack Module ID: 278059 | Imports: none
+function(e,t,n){n.d(t,{a:function(){return getPendingFollowSelection}});let getPendingFollowSelection=e=>e.selectedNativeIdPath?.length?{type:"element",selectedNativeIdPath:e.selectedNativeIdPath}:e.componentCanvasSelectedFrameElementId?{type:"frame",selectedFrameElementId:e.componentCanvasSelectedFrameElementId}:null}

@@ -1,0 +1,2 @@
+// Webpack Module ID: 589943 | Imports: 821874, 743490, 771245
+function(ef,eh,ep){"use strict";var eb=ep(821874).default;Object.defineProperty(eh,"__esModule",{value:!0}),eh.default=getDefaultOptions;var eg=ep(743490),ey=eb(ep(771245));function getDefaultOptions(){return(0,ey.default)({},(0,eg.getDefaultOptions)())}ef.exports=eh.default}

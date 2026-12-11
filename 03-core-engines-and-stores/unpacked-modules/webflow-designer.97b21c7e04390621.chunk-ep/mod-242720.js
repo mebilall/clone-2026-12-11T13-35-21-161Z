@@ -1,0 +1,2 @@
+// Webpack Module ID: 242720 | Imports: 653641
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.trackReportError=trackReportError;let eu=es(653641);function trackReportError(er,eo){let es=(0,eu.initReportObservable)(er,[eu.RawReportType.cspViolation,eu.RawReportType.intervention]).subscribe(er=>eo.notify(er));return{stop:()=>{es.unsubscribe()}}}}

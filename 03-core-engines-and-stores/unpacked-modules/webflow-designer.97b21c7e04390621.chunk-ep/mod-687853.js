@@ -1,0 +1,2 @@
+// Webpack Module ID: 687853 | Imports: 510431, 810109
+function(er,eo,es){"use strict";Object.defineProperty(eo,"__esModule",{value:!0}),eo.isMatchOption=isMatchOption,eo.matchList=matchList;let eu=es(510431),ec=es(810109);function isMatchOption(er){let eo=(0,ec.getType)(er);return"string"===eo||"function"===eo||er instanceof RegExp}function matchList(er,eo,es=!1){return er.some(er=>{try{if("function"==typeof er)return er(eo);if(er instanceof RegExp)return er.test(eo);if("string"==typeof er)return es?eo.startsWith(er):er===eo}catch(er){eu.display.error(er)}return!1})}}
